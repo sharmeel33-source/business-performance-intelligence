@@ -3,7 +3,7 @@
 > **Data notice.** Dashboard pages 1-6, the Excel summary and most reports use **SYNTHETIC** data about a fictional retailer. Nothing from them is a finding about a real company.
 > Page 7 and the sections marked **REAL** use public data: UCI Online Retail II. The two are never combined.
 
-Author: Mohammed Sharmeel
+Owner and maintainer: Mohammed Sharmeel
 
 ## Business problem
 Retail management wants to know which products make the most profit, which regions underperform, which customers bring the most revenue, how sales are moving and what next quarter may bring.
