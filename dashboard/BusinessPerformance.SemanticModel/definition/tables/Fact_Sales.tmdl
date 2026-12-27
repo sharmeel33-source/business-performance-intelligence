@@ -1,0 +1,95 @@
+/// SYNTHETIC. One row per sales line.
+table Fact_Sales
+
+	column transaction_id
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: transaction_id
+
+	column order_id
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: order_id
+
+	column order_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: order_date
+
+	column product_id
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: product_id
+
+	column customer_id
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: customer_id
+
+	column region_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: region_id
+
+	column status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: status
+
+	column is_sale
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: is_sale
+
+	column quantity
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: quantity
+
+	column price
+		dataType: double
+		summarizeBy: none
+		sourceColumn: price
+
+	column cost
+		dataType: double
+		summarizeBy: none
+		sourceColumn: cost
+
+	column discount
+		dataType: double
+		summarizeBy: none
+		sourceColumn: discount
+
+	column delivery_days
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: delivery_days
+
+	partition Fact_Sales = m
+		mode: import
+		source =
+				let
+				    Years = {FirstYear .. LastYear},
+				    AppendedYears = Table.Combine(List.Transform(Years, each fnLoadCsv("synthetic\sales_" & Text.From(_) & ".csv"))),
+				    Orders = Table.Buffer(fnLoadCsv("synthetic\orders.csv")),
+				    MergedOrders = Table.NestedJoin(AppendedYears, {"order_id"}, Orders, {"order_id"}, "o", JoinKind.Inner),
+				    ExpandedOrders = Table.ExpandTableColumn(MergedOrders, "o", {"customer_id", "order_date", "delivery_date", "status"}),
+				    Products = Table.Buffer(fnLoadCsv("synthetic\products.csv")),
+				    MergedProducts = Table.NestedJoin(ExpandedOrders, {"product_id"}, Products, {"product_id"}, "p", JoinKind.Inner),
+				    ExpandedProducts = Table.ExpandTableColumn(MergedProducts, "p", {"price", "cost"}),
+				    Customers = Table.Buffer(fnLoadCsv("synthetic\customers.csv")),
+				    MergedCustomers = Table.NestedJoin(ExpandedProducts, {"customer_id"}, Customers, {"customer_id"}, "c", JoinKind.Inner),
+				    ExpandedCustomers = Table.ExpandTableColumn(MergedCustomers, "c", {"region_id"}),
+				    AddedIsSale = Table.AddColumn(ExpandedCustomers, "is_sale", each [status] = "Delivered" or [status] = "Shipped", type logical),
+				    AddedDeliveryDays = Table.AddColumn(AddedIsSale, "delivery_days", each if [delivery_date] = null or [status] <> "Delivered" then null else Duration.Days(Date.FromText([delivery_date], [Culture = "en-US"]) - Date.FromText([order_date], [Culture = "en-US"])), Int64.Type),
+				    Selected = Table.SelectColumns(AddedDeliveryDays, {"transaction_id", "order_id", "order_date", "product_id", "customer_id", "region_id", "status", "is_sale", "quantity", "price", "cost", "discount", "delivery_days"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"transaction_id", type text}, {"order_id", type text}, {"order_date", type date}, {"product_id", type text}, {"customer_id", type text}, {"region_id", Int64.Type}, {"status", type text}, {"is_sale", type logical}, {"quantity", Int64.Type}, {"price", type number}, {"cost", type number}, {"discount", type number}, {"delivery_days", Int64.Type}}, "en-US")
+				in
+				    Typed

@@ -1,0 +1,32 @@
+[
+ {
+  "action": "Review the Northeast sales plan.",
+  "evidence": "Lowest target attainment: 86.1% over the latest 12 months.",
+  "query": "region_performance"
+ },
+ {
+  "action": "Review discounting and pricing in Electronics.",
+  "evidence": "It brings 36.2% of gross profit; the lowest category margin is 20.7% (Electronics).",
+  "query": "category_comparison"
+ },
+ {
+  "action": "Keep the active, high-spending customers with a loyalty offer.",
+  "evidence": "434 customers (14.9%) bring 44.5% of revenue.",
+  "query": "K-means segments"
+ },
+ {
+  "action": "Run a win-back campaign for high spenders who stopped buying.",
+  "evidence": "923 lapsed high-spend customers were worth 6,086,177 USD of past revenue.",
+  "query": "K-means segments"
+ },
+ {
+  "action": "Review whether the weakest products should stay in the range.",
+  "evidence": "The bottom 10 products earned 4,526 USD gross profit in 12 months.",
+  "query": "top_and_low_products"
+ },
+ {
+  "action": "Plan next quarter's stock around the forecast, with a margin for error.",
+  "evidence": "Forecast revenue for Dec 2026 - Feb 2027: 1,039,916 USD; error on the 6 test months: 4.9%.",
+  "query": "forecast"
+ }
+]

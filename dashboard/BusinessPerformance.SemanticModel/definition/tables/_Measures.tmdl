@@ -1,0 +1,298 @@
+/// All measures, grouped in display folders.
+table _Measures
+
+	/// Delivered and shipped revenue after discount (USD).
+	measure Revenue = SUMX(FILTER(Fact_Sales, Fact_Sales[is_sale]), Fact_Sales[quantity] * Fact_Sales[price] * (1 - Fact_Sales[discount]))
+		formatString: #,0
+		displayFolder: Sales
+
+	/// Cost of goods sold.
+	measure COGS = SUMX(FILTER(Fact_Sales, Fact_Sales[is_sale]), Fact_Sales[quantity] * Fact_Sales[cost])
+		formatString: #,0
+		displayFolder: Sales
+
+	/// Revenue less cost of goods.
+	measure 'Gross Profit' = [Revenue] - [COGS]
+		formatString: #,0
+		displayFolder: Sales
+
+	/// Gross profit / revenue.
+	measure 'Gross Margin %' = DIVIDE([Gross Profit], [Revenue])
+		formatString: 0.0%
+		displayFolder: Sales
+
+	/// Gross profit less marketing. Blank when filtered by product or customer, because marketing has neither.
+	measure 'Net Profit' = IF(NOT ISFILTERED(Dim_Product) && NOT ISFILTERED(Dim_Customer), [Gross Profit] - [Marketing Spend])
+		formatString: #,0
+		displayFolder: Sales
+
+	/// Net profit / revenue.
+	measure 'Net Margin %' = DIVIDE([Net Profit], [Revenue])
+		formatString: 0.0%
+		displayFolder: Sales
+
+	/// Orders with a sale.
+	measure Orders = CALCULATE(DISTINCTCOUNT(Fact_Sales[order_id]), Fact_Sales[is_sale] = TRUE())
+		formatString: #,0
+		displayFolder: Sales
+
+	/// Revenue per order.
+	measure 'Average Order Value' = DIVIDE([Revenue], [Orders])
+		formatString: #,0.0
+		displayFolder: Sales
+
+	/// Units sold.
+	measure Units = SUMX(FILTER(Fact_Sales, Fact_Sales[is_sale]), Fact_Sales[quantity])
+		formatString: #,0
+		displayFolder: Sales
+
+	/// Returned lines / all lines.
+	measure 'Return Rate %' = DIVIDE(CALCULATE(COUNTROWS(Fact_Sales), Fact_Sales[status] = "Returned"), COUNTROWS(Fact_Sales))
+		formatString: 0.0%
+		displayFolder: Sales
+
+	/// Order to delivery, per line.
+	measure 'Avg Delivery Days' = AVERAGEX(FILTER(Fact_Sales, NOT ISBLANK(Fact_Sales[delivery_days])), Fact_Sales[delivery_days])
+		formatString: #,0.0
+		displayFolder: Sales
+
+	/// KPI chosen in the slicer.
+	measure 'Selected KPI' =
+			SWITCH(SELECTEDVALUE(KPI_Selector[KPI], "Revenue"),
+			    "Revenue", [Revenue],
+			    "Gross Profit", [Gross Profit],
+			    "Orders", [Orders],
+			    "Average Order Value", [Average Order Value])
+		formatString: #,0.0
+		displayFolder: Sales
+
+	/// Previous month.
+	measure 'Revenue PM' = IF(HASONEVALUE(Dim_Date[YearMonth]), CALCULATE([Revenue], DATEADD(Dim_Date[Date], -1, MONTH)))
+		formatString: #,0
+		displayFolder: Time comparison
+
+	/// Month-over-month growth.
+	measure 'Revenue MoM %' = IF(NOT ISBLANK([Revenue]) && NOT ISBLANK([Revenue PM]), DIVIDE([Revenue] - [Revenue PM], [Revenue PM]))
+		formatString: 0.0%
+		displayFolder: Time comparison
+
+	/// Same days a year earlier, stopping at the last sale date.
+	measure 'Revenue PY' =
+			VAR LastSale = CALCULATE(MAX(Fact_Sales[order_date]), REMOVEFILTERS())
+			VAR Days = FILTER(VALUES(Dim_Date[Date]), Dim_Date[Date] <= LastSale)
+			RETURN
+			    CALCULATE([Revenue], SAMEPERIODLASTYEAR(Days))
+		formatString: #,0
+		displayFolder: Time comparison
+
+	/// Year-over-year growth.
+	measure 'Revenue YoY %' = DIVIDE([Revenue] - [Revenue PY], [Revenue PY])
+		formatString: 0.0%
+		displayFolder: Time comparison
+
+	/// Running total in the year.
+	measure 'Revenue YTD' = CALCULATE([Revenue], DATESYTD(Dim_Date[Date]))
+		formatString: #,0
+		displayFolder: Time comparison
+
+	/// Running total since the start.
+	measure 'Revenue Running Total' =
+			VAR PeriodEnd = MAX(Dim_Date[Date])
+			RETURN
+			    CALCULATE([Revenue], FILTER(ALL(Dim_Date), Dim_Date[Date] <= PeriodEnd))
+		formatString: #,0
+		displayFolder: Time comparison
+
+	/// 1 = most profitable product.
+	measure 'Product Profit Rank' = IF(HASONEVALUE(Dim_Product[product_name]), RANKX(ALL(Dim_Product[product_name]), [Gross Profit], , DESC))
+		formatString: #,0
+		displayFolder: Products
+
+	/// Gross profit, only for the ten best products.
+	measure 'Top 10 Product Profit' = IF([Product Profit Rank] <= 10, [Gross Profit])
+		formatString: #,0
+		displayFolder: Products
+
+	/// Gross profit, only for the ten weakest products.
+	measure 'Bottom 10 Product Profit' =
+			IF(HASONEVALUE(Dim_Product[product_name])
+			    && RANKX(ALL(Dim_Product[product_name]), [Gross Profit], , ASC) <= 10, [Gross Profit])
+		formatString: #,0
+		displayFolder: Products
+
+	/// Share of all products.
+	measure 'Share of Gross Profit' = DIVIDE([Gross Profit], CALCULATE([Gross Profit], ALL(Dim_Product)))
+		formatString: 0.0%
+		displayFolder: Products
+
+	/// Customers who bought.
+	measure Customers = CALCULATE(DISTINCTCOUNT(Fact_Sales[customer_id]), Fact_Sales[is_sale] = TRUE())
+		formatString: #,0
+		displayFolder: Customers
+
+	/// Average revenue per buying customer.
+	measure 'Revenue per Customer' = DIVIDE([Revenue], [Customers])
+		formatString: #,0.0
+		displayFolder: Customers
+
+	/// Customers with two or more orders.
+	measure 'Repeat Customers' = COUNTROWS(FILTER(CALCULATETABLE(VALUES(Fact_Sales[customer_id]), Fact_Sales[is_sale] = TRUE()), [Orders] >= 2))
+		formatString: #,0
+		displayFolder: Customers
+
+	/// Repeat / all customers.
+	measure 'Repeat Rate %' = DIVIDE([Repeat Customers], [Customers])
+		formatString: 0.0%
+		displayFolder: Customers
+
+	/// Average historical gross profit per customer (not a prediction).
+	measure 'Avg Lifetime Value' = CALCULATE(AVERAGEX(CALCULATETABLE(VALUES(Fact_Sales[customer_id]), Fact_Sales[is_sale] = TRUE()), [Gross Profit]), REMOVEFILTERS(Dim_Date))
+		formatString: #,0.0
+		displayFolder: Customers
+
+	/// Share of last year's customers who bought again. Select a full year.
+	measure 'Retention %' =
+			VAR BuyersNow = CALCULATETABLE(VALUES(Fact_Sales[customer_id]), Fact_Sales[is_sale] = TRUE())
+			VAR BuyersBefore = CALCULATETABLE(CALCULATETABLE(VALUES(Fact_Sales[customer_id]), Fact_Sales[is_sale] = TRUE()), SAMEPERIODLASTYEAR(Dim_Date[Date]))
+			RETURN
+			    DIVIDE(COUNTROWS(INTERSECT(BuyersBefore, BuyersNow)), COUNTROWS(BuyersBefore))
+		formatString: 0.0%
+		displayFolder: Customers
+
+	/// Campaign spend.
+	measure 'Marketing Spend' = SUM(Fact_Marketing[spend])
+		formatString: #,0
+		displayFolder: Marketing and targets
+
+	/// Campaign conversions.
+	measure Conversions = SUM(Fact_Marketing[conversions])
+		formatString: #,0
+		displayFolder: Marketing and targets
+
+	/// Spend / conversions.
+	measure 'Cost per Conversion' = DIVIDE([Marketing Spend], [Conversions])
+		formatString: #,0.0
+		displayFolder: Marketing and targets
+
+	/// Target for the period.
+	measure 'Target Revenue' = IF(NOT ISFILTERED(Dim_Product) && NOT ISFILTERED(Dim_Customer), SUM(Fact_Target[target_revenue]))
+		formatString: #,0
+		displayFolder: Marketing and targets
+
+	/// Target only for days that have happened.
+	measure 'Actual to Date Target' =
+			VAR LastSale = CALCULATE(MAX(Fact_Sales[order_date]), REMOVEFILTERS())
+			VAR Days = FILTER(VALUES(Dim_Date[Date]), Dim_Date[Date] <= LastSale)
+			RETURN
+			    CALCULATE([Target Revenue], KEEPFILTERS(Days))
+		formatString: #,0
+		displayFolder: Marketing and targets
+
+	/// Revenue / target to date.
+	measure 'Target Attainment %' = DIVIDE([Revenue], [Actual to Date Target])
+		formatString: 0.0%
+		displayFolder: Marketing and targets
+
+	/// 1 = best against target.
+	measure 'Region Attainment Rank' = IF(HASONEVALUE(Dim_Region[sales_region]) && NOT ISBLANK([Target Attainment %]), RANKX(ALL(Dim_Region[sales_region]), [Target Attainment %], , DESC))
+		formatString: #,0
+		displayFolder: Marketing and targets
+
+	/// Actual monthly revenue.
+	measure 'Actual Revenue (series)' = SUM(Fact_Forecast[actual])
+		formatString: #,0
+		displayFolder: Forecast
+
+	/// Model forecast.
+	measure 'Forecast Revenue' = SUM(Fact_Forecast[forecast])
+		formatString: #,0
+		displayFolder: Forecast
+
+	/// Lower planning bound.
+	measure 'Forecast Lower' = SUM(Fact_Forecast[lower])
+		formatString: #,0
+		displayFolder: Forecast
+
+	/// Upper planning bound.
+	measure 'Forecast Upper' = SUM(Fact_Forecast[upper])
+		formatString: #,0
+		displayFolder: Forecast
+
+	/// Dec 2026 to Feb 2027.
+	measure 'Next Quarter Forecast' = CALCULATE([Forecast Revenue], Fact_Forecast[period_type] = "Forecast")
+		formatString: #,0
+		displayFolder: Forecast
+
+	/// MAPE on the six test months.
+	measure 'Forecast Error %' =
+			AVERAGEX(
+			    FILTER(Fact_Forecast, Fact_Forecast[period_type] = "Test"),
+			    DIVIDE(ABS(Fact_Forecast[actual] - Fact_Forecast[forecast]), Fact_Forecast[actual]))
+		formatString: 0.0%
+		displayFolder: Forecast
+
+	/// Same month last year.
+	measure 'Baseline Error %' =
+			AVERAGEX(
+			    FILTER(Fact_Forecast, Fact_Forecast[period_type] = "Test"),
+			    DIVIDE(ABS(Fact_Forecast[actual] - Fact_Forecast[baseline]), Fact_Forecast[actual]))
+		formatString: 0.0%
+		displayFolder: Forecast
+
+	/// REAL. Revenue (GBP).
+	measure 'Real Revenue' = SUM(Real_Invoice[revenue])
+		formatString: #,0
+		displayFolder: Real UCI
+
+	/// REAL. Valid invoices.
+	measure 'Real Invoices' = COUNTROWS(Real_Invoice)
+		formatString: #,0
+		displayFolder: Real UCI
+
+	/// REAL. Identified customers.
+	measure 'Real Customers' = DISTINCTCOUNTNOBLANK(Real_Invoice[customer_id])
+		formatString: #,0
+		displayFolder: Real UCI
+
+	/// REAL. Revenue per invoice.
+	measure 'Real Average Invoice' = DIVIDE([Real Revenue], [Real Invoices])
+		formatString: #,0.0
+		displayFolder: Real UCI
+
+	/// REAL. Same period last year.
+	measure 'Real Revenue PY' = CALCULATE([Real Revenue], SAMEPERIODLASTYEAR(Real_Date[Date]))
+		formatString: #,0
+		displayFolder: Real UCI
+
+	/// REAL. Customers in the segment.
+	measure 'Real RFM Customers' = COUNTROWS(Real_RFM)
+		formatString: #,0
+		displayFolder: Real UCI
+
+	/// REAL. Revenue of identified customers.
+	measure 'Real RFM Revenue' = SUM(Real_RFM[monetary])
+		formatString: #,0
+		displayFolder: Real UCI
+
+	/// REAL. Segment share.
+	measure 'Real RFM Revenue Share' = DIVIDE([Real RFM Revenue], CALCULATE([Real RFM Revenue], ALL(Real_RFM)))
+		formatString: 0.0%
+		displayFolder: Real UCI
+
+	/// REAL. Returning share.
+	measure 'Real Retention %' = DIVIDE(SUM(Real_Cohort[customers]), SUM(Real_Cohort[cohort_size]))
+		formatString: 0.0%
+		displayFolder: Real UCI
+
+	column placeholder
+		dataType: string
+		summarizeBy: none
+		sourceColumn: placeholder
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [placeholder = text], {})
+				in
+				    Source

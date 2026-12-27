@@ -1,0 +1,44 @@
+/// REAL UCI. One row per valid invoice (GBP).
+table Real_Invoice
+
+	column invoice
+		dataType: string
+		summarizeBy: none
+		sourceColumn: invoice
+
+	column invoice_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: invoice_date
+
+	column customer_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: customer_id
+
+	column country
+		dataType: string
+		summarizeBy: none
+		sourceColumn: country
+
+	column items
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: items
+
+	column revenue
+		dataType: double
+		summarizeBy: none
+		sourceColumn: revenue
+
+	partition Real_Invoice = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("real\uci_invoices.csv"),
+				    Selected = Table.SelectColumns(Source, {"invoice", "invoice_date", "customer_id", "country", "items", "revenue"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"invoice", type text}, {"invoice_date", type date}, {"customer_id", Int64.Type}, {"country", type text}, {"items", Int64.Type}, {"revenue", type number}}, "en-US")
+				in
+				    Typed

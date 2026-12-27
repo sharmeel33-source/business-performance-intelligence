@@ -1,0 +1,19 @@
+dataset,table,rule,rows,action
+SYNTHETIC,products,duplicate rows,0,removed
+SYNTHETIC,products,category spelling,12,standardised
+SYNTHETIC,customers,duplicate rows,30,removed
+SYNTHETIC,customers,segment spelling,120,standardised
+SYNTHETIC,customers,missing state,45,region set to Unknown
+SYNTHETIC,orders,duplicate rows,0,removed
+SYNTHETIC,orders,unreadable order date,90,order and its lines removed
+SYNTHETIC,orders,delivery before order,80,delivery date blanked
+SYNTHETIC,sales,duplicate rows,400,removed
+SYNTHETIC,sales,missing or non-positive quantity,180,removed
+SYNTHETIC,sales,line without a usable order,224,removed
+REAL,online_retail,rows as downloaded,1067371,sheets appended
+REAL,online_retail,exact duplicate rows,34335,removed
+REAL,online_retail,cancellation lines,19104,removed from sales
+REAL,online_retail,zero or negative quantity or price,6019,removed
+REAL,online_retail,"non-product codes (postage, fees, manual)",4699,removed
+REAL,online_retail,missing customer ID,226637,kept for sales only
+REAL,online_retail,valid sales lines,1003214,used

@@ -1,0 +1,8 @@
+rule,rows,action
+rows as downloaded,1067371,sheets appended
+exact duplicate rows,34335,removed
+cancellation lines,19104,removed from sales
+zero or negative quantity or price,6019,removed
+"non-product codes (postage, fees, manual)",4699,removed
+missing customer ID,226637,kept for sales only
+valid sales lines,1003214,used

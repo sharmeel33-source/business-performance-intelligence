@@ -1,0 +1,48 @@
+/// SYNTHETIC. Forecast produced by the Python pipeline.
+table Fact_Forecast
+
+	column month
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: month
+
+	column actual
+		dataType: double
+		summarizeBy: none
+		sourceColumn: actual
+
+	column forecast
+		dataType: double
+		summarizeBy: none
+		sourceColumn: forecast
+
+	column baseline
+		dataType: double
+		summarizeBy: none
+		sourceColumn: baseline
+
+	column lower
+		dataType: double
+		summarizeBy: none
+		sourceColumn: lower
+
+	column upper
+		dataType: double
+		summarizeBy: none
+		sourceColumn: upper
+
+	column period_type
+		dataType: string
+		summarizeBy: none
+		sourceColumn: period_type
+
+	partition Fact_Forecast = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("synthetic\forecast.csv"),
+				    Selected = Table.SelectColumns(Source, {"month", "actual", "forecast", "baseline", "lower", "upper", "period_type"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"month", type date}, {"actual", type number}, {"forecast", type number}, {"baseline", type number}, {"lower", type number}, {"upper", type number}, {"period_type", type text}}, "en-US")
+				in
+				    Typed

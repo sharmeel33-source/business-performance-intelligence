@@ -1,0 +1,41 @@
+/// REAL UCI. Date table.
+table Real_Date
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: Date
+
+	column Year
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Year
+
+	column MonthNo
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: MonthNo
+
+	column Month
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Month
+		sortByColumn: MonthNo
+
+	column YearMonth
+		dataType: string
+		summarizeBy: none
+		sourceColumn: YearMonth
+
+	partition Real_Date = m
+		mode: import
+		source =
+				let
+				    Source = fnCalendar(#date(2009, 12, 1), #date(2011, 12, 9)),
+				    Selected = Table.SelectColumns(Source, {"Date", "Year", "MonthNo", "Month", "YearMonth"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"Date", type date}, {"Year", Int64.Type}, {"MonthNo", Int64.Type}, {"Month", type text}, {"YearMonth", type text}}, "en-US")
+				in
+				    Typed

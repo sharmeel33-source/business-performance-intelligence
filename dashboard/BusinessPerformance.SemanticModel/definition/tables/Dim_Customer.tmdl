@@ -1,0 +1,33 @@
+/// SYNTHETIC. Customers with their K-means cluster.
+table Dim_Customer
+
+	column customer_id
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: customer_id
+
+	column state
+		dataType: string
+		summarizeBy: none
+		sourceColumn: state
+
+	column segment
+		dataType: string
+		summarizeBy: none
+		sourceColumn: segment
+
+	column cluster_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: cluster_name
+
+	partition Dim_Customer = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("synthetic\customers.csv"),
+				    Selected = Table.SelectColumns(Source, {"customer_id", "state", "segment", "cluster_name"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"customer_id", type text}, {"state", type text}, {"segment", type text}, {"cluster_name", type text}}, "en-US")
+				in
+				    Typed

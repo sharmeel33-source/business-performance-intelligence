@@ -1,0 +1,6 @@
+sales_region,revenue,target,attainment_pct,net_profit,cost_per_conversion,status,attainment_rank
+Midwest,896088.21,864000.0,103.71,199689.59,36.87,On target,1
+Southeast,870650.93,851800.0,102.21,200521.02,34.57,On target,2
+West,939354.87,978200.0,96.03,205891.27,33.66,Slightly below,3
+Canada,490810.23,547700.0,89.61,106895.62,34.1,Underperforming,4
+Northeast,842576.53,978200.0,86.14,176724.26,34.88,Underperforming,5

@@ -1,0 +1,27 @@
+/// REAL UCI. Cleaning log from the pipeline.
+table Real_Quality
+
+	column rule
+		dataType: string
+		summarizeBy: none
+		sourceColumn: rule
+
+	column rows
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: rows
+
+	column action
+		dataType: string
+		summarizeBy: none
+		sourceColumn: action
+
+	partition Real_Quality = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("real\uci_quality.csv"),
+				    Selected = Table.SelectColumns(Source, {"rule", "rows", "action"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"rule", type text}, {"rows", Int64.Type}, {"action", type text}}, "en-US")
+				in
+				    Typed

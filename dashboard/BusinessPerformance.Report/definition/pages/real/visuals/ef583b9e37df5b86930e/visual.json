@@ -1,0 +1,88 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "ef583b9e37df5b86930e",
+  "position": {
+    "x": 852,
+    "y": 392,
+    "z": 10,
+    "width": 412,
+    "height": 316,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Real_Quality"
+                    }
+                  },
+                  "Property": "rule"
+                }
+              },
+              "queryRef": "Real_Quality.rule",
+              "nativeQueryRef": "rule"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Real_Quality"
+                    }
+                  },
+                  "Property": "rows"
+                }
+              },
+              "queryRef": "Real_Quality.rows",
+              "nativeQueryRef": "rows"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Real_Quality"
+                    }
+                  },
+                  "Property": "action"
+                }
+              },
+              "queryRef": "Real_Quality.action",
+              "nativeQueryRef": "action"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Cleaning applied'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

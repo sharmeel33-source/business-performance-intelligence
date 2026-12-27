@@ -1,0 +1,101 @@
+product_id,product_name,category,cost,price
+P001,Electronics 001,Electronics,204.39,277.54
+P002,Home 002,Home and Kitchen,83.49,127.47
+P003,Office 003,Office Supplies,9.89,20.81
+P004,Outdoor 004,Outdoor,12.92,21.16
+P005,Personal 005,Personal Care,18.44,37.09
+P006,Electronics 006,Electronics,129.62,155.15
+P007,Home 007,Home and Kitchen,31.75,51.96
+P008,Office 008,Office Supplies,17.39,32.25
+P009,Outdoor 009,Outdoor,147.05,239.01
+P010,Personal 010,Personal Care,11.57,30.26
+P011,Electronics 011,Electronics,104.08,121.82
+P012,Home 012,Home and Kitchen,71.76,103.82
+P013,Office 013,Office Supplies,3.28,6.0
+P014,Outdoor 014,Outdoor,72.82,122.57
+P015,Personal 015,Personal Care,14.87,30.54
+P016,Electronics 016,Electronics,192.29,228.81
+P017,Home 017,Home and Kitchen,11.05,16.71
+P018,Office 018,Office Supplies,26.07,42.75
+P019,Outdoor 019,Outdoor,75.91,101.3
+P020,Personal 020,Personal Care,21.72,38.37
+P021,Electronics 021,Electronics,104.73,141.69
+P022,Home 022,Home and Kitchen,47.18,88.92
+P023,Office 023,Office Supplies,19.98,39.82
+P024,Outdoor 024,Outdoor,26.41,40.13
+P025,Personal 025,Personal Care,10.53,25.8
+P026,Electronics 026,Electronics,139.04,177.28
+P027,Home 027,Home and Kitchen,14.68,23.59
+P028,Office 028,Office Supplies,13.69,22.09
+P029,Outdoor 029,Outdoor,136.82,199.59
+P030,Personal 030,Personal Care,20.77,44.17
+P031,Electronics 031,Electronics,209.98,269.92
+P032,Home 032,Home and Kitchen,75.75,113.09
+P033,Office 033,Office Supplies,17.26,28.66
+P034,Outdoor 034,Outdoor,79.63,108.55
+P035,Personal 035,Personal Care,24.18,43.75
+P036,Electronics 036,Electronics,245.64,295.27
+P037,Home 037,Home and Kitchen,80.45,141.74
+P038,Office 038,Office Supplies,5.47,11.37
+P039,Outdoor 039,Outdoor,135.9,227.89
+P040,Personal 040,Personal Care,16.03,28.22
+P041,Electronics 041,Electronics,82.77,113.14
+P042,Home 042,Home and Kitchen,63.13,95.09
+P043,Office 043,Office Supplies,27.92,53.51
+P044,Outdoor 044,Outdoor,99.7,145.33
+P045,Personal 045,Personal Care,12.06,22.03
+P046,Electronics 046,Electronics,40.29,54.46
+P047,Home 047,Home and Kitchen,48.9,82.82
+P048,Office 048,Office Supplies,11.01,22.04
+P049,Outdoor 049,Outdoor,17.54,25.54
+P050,Personal 050,Personal Care,4.11,7.18
+P051,Electronics 051,Electronics,315.73,407.52
+P052,Home 052,Home and Kitchen,45.89,77.09
+P053,Office 053,Office Supplies,30.73,52.88
+P054,Outdoor 054,Outdoor,94.98,149.86
+P055,Personal 055,Personal Care,9.65,19.86
+P056,Electronics 056,Electronics,242.98,330.79
+P057,Home 057,Home and Kitchen,18.94,36.9
+P058,Office 058,Office Supplies,2.14,4.29
+P059,Outdoor 059,Outdoor,144.13,198.32
+P060,Personal 060,Personal Care,9.4,22.34
+P061,Electronics 061,Electronics,35.4,45.42
+P062,Home 062,Home and Kitchen,77.66,129.99
+P063,Office 063,Office Supplies,27.0,44.65
+P064,Outdoor 064,Outdoor,43.82,63.67
+P065,Personal 065,Personal Care,6.81,13.0
+P066,Electronics 066,Electronics,315.54,400.29
+P067,Home 067,Home and Kitchen,41.52,64.31
+P068,Office 068,Office Supplies,32.16,57.31
+P069,Outdoor 069,Outdoor,156.11,235.69
+P070,Personal 070,Personal Care,10.6,26.33
+P071,Electronics 071,Electronics,253.64,322.25
+P072,Home 072,Home and Kitchen,40.3,76.86
+P073,Office 073,Office Supplies,12.59,27.05
+P074,Outdoor 074,Outdoor,23.77,35.12
+P075,Personal 075,Personal Care,10.26,26.26
+P076,Electronics 076,Electronics,101.67,135.38
+P077,Home 077,Home and Kitchen,62.94,113.09
+P078,Office 078,Office Supplies,17.89,39.26
+P079,Outdoor 079,Outdoor,63.58,93.19
+P080,Personal 080,Personal Care,8.19,13.91
+P081,Electronics 081,Electronics,88.69,120.91
+P082,Home 082,Home and Kitchen,92.7,136.82
+P083,Office 083,Office Supplies,20.95,37.81
+P084,Outdoor 084,Outdoor,96.22,150.83
+P085,Personal 085,Personal Care,6.98,17.96
+P086,Electronics 086,Electronics,169.17,217.02
+P087,Home 087,Home and Kitchen,71.04,107.11
+P088,Office 088,Office Supplies,4.24,7.46
+P089,Outdoor 089,Outdoor,115.0,188.09
+P090,Personal 090,Personal Care,19.82,34.47
+P091,Electronics 091,Electronics,290.95,387.07
+P092,Home 092,Home and Kitchen,84.7,142.27
+P093,Office 093,Office Supplies,35.42,55.28
+P094,Outdoor 094,Outdoor,19.9,26.66
+P095,Personal 095,Personal Care,8.65,15.86
+P096,Electronics 096,Electronics,87.81,111.25
+P097,Home 097,Home and Kitchen,12.02,20.65
+P098,Office 098,Office Supplies,6.84,13.3
+P099,Outdoor 099,Outdoor,17.18,24.64
+P100,Personal 100,Personal Care,20.51,42.6

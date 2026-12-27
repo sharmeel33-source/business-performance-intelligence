@@ -1,0 +1,4 @@
+segment,customers,repeat_pct,avg_lifetime_revenue,avg_lifetime_profit
+Corporate,312,78.85,8947.73,2577.02
+Small Business,790,79.87,5127.47,1480.13
+Consumer,1809,81.21,4236.79,1225.9

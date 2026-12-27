@@ -1,0 +1,29 @@
+/// SYNTHETIC. Sales regions.
+table Dim_Region
+
+	column region_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: region_id
+
+	column sales_region
+		dataType: string
+		summarizeBy: none
+		sourceColumn: sales_region
+
+	column country
+		dataType: string
+		summarizeBy: none
+		sourceColumn: country
+
+	partition Dim_Region = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("synthetic\regions.csv"),
+				    OneRowPerRegion = Table.Distinct(Source, {"region_id"}),
+				    Selected = Table.SelectColumns(OneRowPerRegion, {"region_id", "sales_region", "country"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"region_id", Int64.Type}, {"sales_region", type text}, {"country", type text}}, "en-US")
+				in
+				    Typed

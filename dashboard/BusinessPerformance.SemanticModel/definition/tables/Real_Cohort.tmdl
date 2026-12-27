@@ -1,0 +1,32 @@
+/// REAL UCI. Customers returning by cohort.
+table Real_Cohort
+
+	column cohort_month
+		dataType: string
+		summarizeBy: none
+		sourceColumn: cohort_month
+
+	column months_since
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: months_since
+
+	column customers
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: customers
+
+	column cohort_size
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: cohort_size
+
+	partition Real_Cohort = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("real\uci_cohort.csv"),
+				    Selected = Table.SelectColumns(Source, {"cohort_month", "months_since", "customers", "cohort_size"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"cohort_month", type text}, {"months_since", Int64.Type}, {"customers", Int64.Type}, {"cohort_size", Int64.Type}}, "en-US")
+				in
+				    Typed

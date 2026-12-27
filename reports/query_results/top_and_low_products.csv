@@ -1,0 +1,21 @@
+list,product_name,category,revenue,gross_profit,profit_rank
+Top 10,Electronics 091,Electronics,281593.43,62508.08,1
+Top 10,Electronics 086,Electronics,296677.19,58655.0,2
+Top 10,Electronics 031,Electronics,250971.62,50440.72,3
+Top 10,Electronics 071,Electronics,252192.85,48266.29,4
+Top 10,Home 052,Home and Kitchen,119755.46,46515.02,5
+Top 10,Electronics 056,Electronics,177766.55,44370.53,6
+Top 10,Electronics 001,Electronics,182107.87,44144.62,7
+Top 10,Outdoor 029,Outdoor,117927.75,34741.19,8
+Top 10,Home 072,Home and Kitchen,70399.92,32477.62,9
+Top 10,Home 092,Home and Kitchen,80311.41,31100.71,10
+Bottom 10,Office 043,Office Supplies,1990.57,929.61,91
+Bottom 10,Office 013,Office Supplies,1863.3,820.26,92
+Bottom 10,Personal 060,Personal Care,1105.83,626.43,93
+Bottom 10,Office 028,Office Supplies,1739.59,617.01,94
+Bottom 10,Personal 065,Personal Care,1021.15,476.35,95
+Bottom 10,Outdoor 094,Outdoor,1519.62,365.42,96
+Bottom 10,Office 088,Office Supplies,854.92,354.6,97
+Bottom 10,Home 012,Home and Kitchen,705.98,203.66,98
+Bottom 10,Office 098,Office Supplies,235.41,112.29,99
+Bottom 10,Personal 050,Personal Care,57.44,20.45,100

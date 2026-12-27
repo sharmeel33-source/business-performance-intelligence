@@ -1,0 +1,38 @@
+/// REAL UCI. Recency, frequency, monetary segments.
+table Real_RFM
+
+	column customer_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: customer_id
+
+	column recency_days
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: recency_days
+
+	column frequency
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: frequency
+
+	column monetary
+		dataType: double
+		summarizeBy: none
+		sourceColumn: monetary
+
+	column segment
+		dataType: string
+		summarizeBy: none
+		sourceColumn: segment
+
+	partition Real_RFM = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("real\uci_rfm.csv"),
+				    Selected = Table.SelectColumns(Source, {"customer_id", "recency_days", "frequency", "monetary", "segment"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"customer_id", Int64.Type}, {"recency_days", Int64.Type}, {"frequency", Int64.Type}, {"monetary", type number}, {"segment", type text}}, "en-US")
+				in
+				    Typed

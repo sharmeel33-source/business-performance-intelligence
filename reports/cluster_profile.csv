@@ -1,0 +1,5 @@
+cluster_name,customers,median_recency_days,median_orders,median_revenue,total_revenue
+"Active, high spend",434,19.0,21.0,11101.66,6459410.68
+"Lapsed, high spend",923,552.0,9.0,4811.92,6086176.77
+"Active, low spend",522,33.0,4.0,1835.99,1089233.68
+"Lapsed, low spend",1032,675.5,1.0,688.76,871926.86

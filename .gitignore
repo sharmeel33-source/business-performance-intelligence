@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+# large raw downloads and rebuilt database
+data/raw/uci/
+data/raw/synthetic/*.tmp
+data/processed/*.db
+# Power BI local cache and user settings
+**/.pbi/
+*.pbix
+tests/dax/*.log

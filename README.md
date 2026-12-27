@@ -1,0 +1,99 @@
+# Business Performance Intelligence System
+
+> **Data notice.** Dashboard pages 1-6, the Excel summary and most reports use **SYNTHETIC** data about a fictional retailer. Nothing from them is a finding about a real company.
+> Page 7 and the sections marked **REAL** use public data: UCI Online Retail II. The two are never combined.
+
+Author: Mohammed Sharmeel
+
+## Business problem
+Retail management wants to know which products make the most profit, which regions underperform, which customers bring the most revenue, how sales are moving and what next quarter may bring.
+
+![Executive summary](screenshots/1_executive_summary.png)
+
+## Architecture
+```mermaid
+flowchart LR
+  G[generate_data.py<br>SYNTHETIC] --> R[(raw CSV and Excel<br>with deliberate errors)]
+  U[UCI Online Retail II<br>REAL] --> C
+  R --> C[Pandas cleaning<br>and validation]
+  C --> DB[(SQLite)]
+  DB --> Q[SQL analysis]
+  DB --> K[K-means segments]
+  DB --> F[Holt-Winters forecast]
+  Q --> O[PDF, Excel,<br>data-quality report]
+  K --> CSV[processed CSVs]
+  F --> CSV
+  C --> CSV
+  CSV --> PQ[Power Query] --> M[Star schema + DAX] --> P[Power BI, 7 pages]
+```
+
+## Features
+- One command from raw files to reports
+- Seven report pages: executive, sales, products, customers, regions, forecast, and the REAL case study
+- KPI switch, previous month and year, year-to-date and running totals
+- Customer segmentation with a justified cluster count
+- Forecast tested on unseen months against a simple baseline
+- [Business insights report (PDF)](reports/business_insights_report.pdf), [Excel summary](reports/business_summary.xlsx), [data-quality report](reports/data_quality.md)
+- 37 KPIs verified three ways: [KPI_VERIFICATION](documentation/KPI_VERIFICATION.md)
+
+## Tech stack
+SQL (SQLite), Python (pandas, NumPy, scikit-learn, statsmodels, matplotlib, ReportLab, openpyxl), Power BI (PBIP, TMDL, PBIR), DAX, Power Query, Excel.
+
+## Data sources
+| Data | Type | Source and terms |
+|---|---|---|
+| Retail sales, customers, products, orders, regions, marketing, targets | SYNTHETIC | `src/generate_data.py`, fixed seed |
+| Online retail transactions, 2009-2011 | REAL | Chen, D. (2012). Online Retail II. UCI Machine Learning Repository. [doi:10.24432/C5CG6D](https://doi.org/10.24432/C5CG6D), CC BY 4.0. Changes: cleaned and aggregated. |
+
+## Key findings: SYNTHETIC
+The patterns were built into the simulation; they show what the system can reveal.
+- January to November 2026: revenue **3.59M USD** (+3.3% on the same days of 2025), net profit 792K, net margin 22.1%.
+- **Northeast** reached 86.1% and Canada 89.6% of target in the latest 12 months; Midwest (103.7%) and Southeast (102.2%) beat it.
+- **Electronics** brought 36.2% of gross profit but had the lowest margin, 20.7%.
+- The "active, high spend" cluster is 14.9% of customers and 44.5% of revenue.
+- Next quarter (Dec 2026 - Feb 2027) forecast: **1.04M USD**. Test error 4.9% against 6.0% for the baseline.
+
+## Key findings: REAL (UCI, GBP)
+- 19.6M GBP revenue from 39,516 invoices; 5,852 identified customers.
+- **Champions** (1,464 customers) bring **69.0%** of identified-customer revenue.
+- 23.0% of customers buy again the month after their first purchase month; 22.4% are active 12 months later.
+- The United Kingdom is 85.5% of revenue.
+
+![Real case study](screenshots/7_real_uci_case_study.png)
+
+## Other pages
+![Sales](screenshots/2_sales_analytics.png)
+![Products](screenshots/3_product_analytics.png)
+![Customers](screenshots/4_customer_analytics.png)
+![Regions](screenshots/5_regional_analytics.png)
+![Forecasting](screenshots/6_forecasting_insights.png)
+
+## Install and run (Windows)
+Needs Python 3.10+, Git, internet for the first run, and Power BI Desktop for the dashboard.
+
+```powershell
+git clone https://github.com/sharmeel33-source/business-performance-intelligence.git
+cd business-performance-intelligence
+python -m venv .venv
+.venv\Scripts\python -m pip install -r requirements.txt
+.venv\Scripts\python src\run_pipeline.py     # downloads UCI (about 45 MB) once, then takes a few minutes
+.venv\Scripts\python src\verify.py           # KPI verification
+.venv\Scripts\python src\build_notebook.py   # re-runs notebooks\eda.ipynb
+.venv\Scripts\python -m pytest -q
+```
+
+Dashboard:
+1. Open `dashboard\BusinessPerformance.pbip` in Power BI Desktop.
+2. **Home > Transform data (arrow) > Edit parameters** and set `DataFolder` to the full path of this repo's `data` folder.
+3. Select **Apply changes**, then **Refresh**.
+
+## Documentation
+[Technical guide](documentation/TECHNICAL_GUIDE.md) · [Data dictionary](documentation/DATA_DICTIONARY.md) · [Decisions](documentation/DECISIONS.md) · [KPI verification](documentation/KPI_VERIFICATION.md) · [EDA notebook](notebooks/eda.ipynb)
+
+## Limitations
+- Synthetic findings are not evidence about any real business.
+- The forecast was tested on one 6-month window that does not include December, the peak month. Its range is approximate.
+- Net profit covers product cost and marketing only, and is blank when filtered by product or customer.
+- Lifetime value is historical profit, not a prediction.
+- In the REAL data, the first cohort (December 2009) includes customers who already bought before the data starts, and lines without a customer ID cannot be used for customer analysis.
+- Slicer interaction on the dashboard has not been tested by hand.

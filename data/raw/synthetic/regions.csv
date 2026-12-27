@@ -1,0 +1,16 @@
+region_id,country,state,sales_region
+1,United States,New York,Northeast
+1,United States,Massachusetts,Northeast
+1,United States,Pennsylvania,Northeast
+2,United States,Florida,Southeast
+2,United States,Georgia,Southeast
+2,United States,North Carolina,Southeast
+3,United States,Illinois,Midwest
+3,United States,Ohio,Midwest
+3,United States,Michigan,Midwest
+4,United States,California,West
+4,United States,Washington,West
+4,United States,Colorado,West
+5,Canada,Ontario,Canada
+5,Canada,Quebec,Canada
+5,Canada,British Columbia,Canada

@@ -1,0 +1,8 @@
+{
+ "holdout_months": 6,
+ "holdout_start": "2026-06-01",
+ "mape_holt_winters": 0.04932512388334658,
+ "mape_seasonal_naive": 0.06036726427371394,
+ "chosen": "holt_winters",
+ "next_quarter_total": 1039916.3400470841
+}

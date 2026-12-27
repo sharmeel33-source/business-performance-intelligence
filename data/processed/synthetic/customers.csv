@@ -1,0 +1,4001 @@
+customer_id,state,segment,region_id,cluster_name
+C00001,Washington,Consumer,4,"Lapsed, low spend"
+C00002,Massachusetts,Consumer,1,"Lapsed, low spend"
+C00003,New York,Corporate,1,"Lapsed, low spend"
+C00004,Colorado,Consumer,4,"Lapsed, low spend"
+C00005,North Carolina,Consumer,2,No purchases
+C00006,Illinois,Small Business,3,"Active, high spend"
+C00007,Georgia,Small Business,2,"Lapsed, high spend"
+C00008,Pennsylvania,Small Business,1,No purchases
+C00009,Quebec,Consumer,5,No purchases
+C00010,California,Consumer,4,"Active, high spend"
+C00011,Massachusetts,Small Business,1,"Active, high spend"
+C00012,Washington,Small Business,4,No purchases
+C00013,Florida,Small Business,2,"Active, high spend"
+C00014,British Columbia,Consumer,5,"Lapsed, low spend"
+C00015,Massachusetts,Consumer,1,No purchases
+C00016,Ohio,Corporate,3,"Lapsed, high spend"
+C00017,Florida,Consumer,2,"Lapsed, high spend"
+C00018,California,Consumer,4,"Active, low spend"
+C00019,North Carolina,Small Business,2,"Lapsed, low spend"
+C00020,California,Consumer,4,"Lapsed, low spend"
+C00021,Georgia,Consumer,2,"Lapsed, low spend"
+C00022,Georgia,Consumer,2,"Lapsed, high spend"
+C00023,Ohio,Small Business,3,"Active, low spend"
+C00024,Illinois,Consumer,3,No purchases
+C00025,New York,Consumer,1,"Lapsed, low spend"
+C00026,Pennsylvania,Consumer,1,No purchases
+C00027,Pennsylvania,Consumer,1,"Active, high spend"
+C00028,North Carolina,Small Business,2,"Lapsed, high spend"
+C00029,Michigan,Consumer,3,"Lapsed, low spend"
+C00030,Ontario,Consumer,5,"Active, high spend"
+C00031,Washington,Small Business,4,"Lapsed, high spend"
+C00032,California,Small Business,4,No purchases
+C00033,Washington,Consumer,4,"Lapsed, high spend"
+C00034,Ohio,Small Business,3,"Lapsed, low spend"
+C00035,New York,Consumer,1,"Active, high spend"
+C00036,California,Corporate,4,No purchases
+C00037,Pennsylvania,Small Business,1,"Lapsed, high spend"
+C00038,California,Small Business,4,"Active, low spend"
+C00039,Quebec,Small Business,5,"Lapsed, high spend"
+C00040,Colorado,Consumer,4,"Lapsed, high spend"
+C00041,California,Small Business,4,"Active, high spend"
+C00042,California,Small Business,4,No purchases
+C00043,Illinois,Consumer,3,"Active, high spend"
+C00044,Massachusetts,Small Business,1,"Lapsed, high spend"
+C00045,Illinois,Consumer,3,"Lapsed, high spend"
+C00046,Washington,Consumer,4,"Active, high spend"
+C00047,California,Consumer,4,"Active, low spend"
+C00048,Pennsylvania,Small Business,1,"Lapsed, high spend"
+C00049,Ontario,Small Business,5,"Lapsed, high spend"
+C00050,California,Corporate,4,"Lapsed, low spend"
+C00051,Massachusetts,Corporate,1,"Lapsed, high spend"
+C00052,New York,Consumer,1,"Active, high spend"
+C00053,Michigan,Small Business,3,"Lapsed, low spend"
+C00054,Massachusetts,Corporate,1,No purchases
+C00055,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C00056,Michigan,Consumer,3,"Lapsed, high spend"
+C00057,Georgia,Small Business,2,"Active, low spend"
+C00058,Illinois,Consumer,3,"Lapsed, high spend"
+C00059,Ontario,Corporate,5,"Lapsed, low spend"
+C00060,North Carolina,Consumer,2,"Lapsed, high spend"
+C00061,Massachusetts,Consumer,1,"Lapsed, low spend"
+C00062,Illinois,Consumer,3,"Lapsed, high spend"
+C00063,Massachusetts,Consumer,1,"Lapsed, high spend"
+C00064,Pennsylvania,Small Business,1,"Lapsed, low spend"
+C00065,Florida,Consumer,2,"Lapsed, low spend"
+C00066,Ohio,Small Business,3,"Lapsed, high spend"
+C00067,Unknown,Small Business,0,"Active, high spend"
+C00068,Washington,Consumer,4,"Active, high spend"
+C00069,Massachusetts,Corporate,1,"Lapsed, low spend"
+C00070,Ontario,Consumer,5,"Lapsed, high spend"
+C00071,British Columbia,Consumer,5,No purchases
+C00072,Illinois,Corporate,3,"Active, high spend"
+C00073,Unknown,Consumer,0,"Lapsed, low spend"
+C00074,New York,Consumer,1,"Lapsed, high spend"
+C00075,Michigan,Small Business,3,"Active, high spend"
+C00076,Colorado,Small Business,4,"Lapsed, high spend"
+C00077,California,Small Business,4,No purchases
+C00078,Colorado,Consumer,4,"Lapsed, high spend"
+C00079,New York,Consumer,1,No purchases
+C00080,British Columbia,Consumer,5,"Lapsed, high spend"
+C00081,North Carolina,Consumer,2,"Lapsed, low spend"
+C00082,Michigan,Consumer,3,"Lapsed, high spend"
+C00083,Quebec,Small Business,5,"Active, high spend"
+C00084,Georgia,Small Business,2,"Active, low spend"
+C00085,Colorado,Corporate,4,"Active, low spend"
+C00086,Ohio,Consumer,3,"Lapsed, low spend"
+C00087,California,Consumer,4,No purchases
+C00088,Colorado,Consumer,4,No purchases
+C00089,Ohio,Consumer,3,"Active, low spend"
+C00090,Colorado,Consumer,4,"Active, low spend"
+C00091,British Columbia,Consumer,5,"Lapsed, low spend"
+C00092,Washington,Consumer,4,"Lapsed, low spend"
+C00093,Colorado,Consumer,4,"Lapsed, high spend"
+C00094,Illinois,Corporate,3,No purchases
+C00095,Pennsylvania,Small Business,1,No purchases
+C00096,Ohio,Consumer,3,"Lapsed, low spend"
+C00097,Illinois,Consumer,3,No purchases
+C00098,California,Consumer,4,"Active, high spend"
+C00099,Michigan,Small Business,3,"Lapsed, high spend"
+C00100,Michigan,Small Business,3,"Active, low spend"
+C00101,Michigan,Small Business,3,No purchases
+C00102,Washington,Small Business,4,"Lapsed, high spend"
+C00103,Florida,Consumer,2,"Active, low spend"
+C00104,Washington,Consumer,4,"Active, low spend"
+C00105,Illinois,Consumer,3,"Lapsed, low spend"
+C00106,North Carolina,Small Business,2,"Lapsed, low spend"
+C00107,Georgia,Small Business,2,No purchases
+C00108,Michigan,Small Business,3,"Lapsed, low spend"
+C00109,Pennsylvania,Small Business,1,No purchases
+C00110,Ohio,Consumer,3,"Lapsed, low spend"
+C00111,Unknown,Consumer,0,"Active, low spend"
+C00112,North Carolina,Consumer,2,"Active, low spend"
+C00113,Georgia,Consumer,2,"Lapsed, low spend"
+C00114,Ontario,Consumer,5,"Active, low spend"
+C00115,Michigan,Consumer,3,"Lapsed, high spend"
+C00116,Quebec,Small Business,5,"Active, low spend"
+C00117,Georgia,Small Business,2,"Active, high spend"
+C00118,Illinois,Small Business,3,No purchases
+C00119,New York,Consumer,1,No purchases
+C00120,Michigan,Consumer,3,"Lapsed, low spend"
+C00121,Florida,Small Business,2,"Active, high spend"
+C00122,Michigan,Small Business,3,"Active, low spend"
+C00123,Michigan,Consumer,3,"Active, high spend"
+C00124,Massachusetts,Consumer,1,"Active, high spend"
+C00125,Colorado,Consumer,4,No purchases
+C00126,Colorado,Small Business,4,"Active, low spend"
+C00127,Illinois,Small Business,3,No purchases
+C00128,Florida,Small Business,2,"Lapsed, low spend"
+C00129,Florida,Consumer,2,No purchases
+C00130,Ohio,Consumer,3,No purchases
+C00131,California,Corporate,4,"Lapsed, low spend"
+C00132,Florida,Consumer,2,"Lapsed, high spend"
+C00133,Georgia,Consumer,2,No purchases
+C00134,California,Small Business,4,"Active, low spend"
+C00135,New York,Consumer,1,No purchases
+C00136,California,Consumer,4,"Lapsed, low spend"
+C00137,Ontario,Small Business,5,No purchases
+C00138,Washington,Small Business,4,"Active, high spend"
+C00139,Florida,Consumer,2,No purchases
+C00140,Illinois,Consumer,3,"Lapsed, low spend"
+C00141,Illinois,Consumer,3,"Active, low spend"
+C00142,Massachusetts,Consumer,1,"Lapsed, high spend"
+C00143,North Carolina,Consumer,2,"Lapsed, low spend"
+C00144,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C00145,Michigan,Consumer,3,No purchases
+C00146,New York,Consumer,1,No purchases
+C00147,Washington,Consumer,4,No purchases
+C00148,Florida,Consumer,2,No purchases
+C00149,Colorado,Corporate,4,No purchases
+C00150,Ontario,Small Business,5,"Active, low spend"
+C00151,New York,Consumer,1,"Lapsed, low spend"
+C00152,Washington,Consumer,4,No purchases
+C00153,Ontario,Consumer,5,No purchases
+C00154,North Carolina,Consumer,2,"Lapsed, low spend"
+C00155,Colorado,Corporate,4,"Active, low spend"
+C00156,Michigan,Small Business,3,No purchases
+C00157,Washington,Corporate,4,No purchases
+C00158,Ohio,Consumer,3,"Active, low spend"
+C00159,Illinois,Small Business,3,"Lapsed, low spend"
+C00160,California,Consumer,4,"Lapsed, low spend"
+C00161,Colorado,Consumer,4,"Lapsed, high spend"
+C00162,Pennsylvania,Consumer,1,No purchases
+C00163,New York,Consumer,1,No purchases
+C00164,Ontario,Consumer,5,No purchases
+C00165,British Columbia,Small Business,5,"Lapsed, high spend"
+C00166,North Carolina,Consumer,2,"Active, low spend"
+C00167,Colorado,Consumer,4,"Lapsed, high spend"
+C00168,California,Small Business,4,"Lapsed, low spend"
+C00169,New York,Corporate,1,No purchases
+C00170,Florida,Small Business,2,"Active, low spend"
+C00171,New York,Consumer,1,"Lapsed, low spend"
+C00172,Michigan,Consumer,3,No purchases
+C00173,Illinois,Consumer,3,"Lapsed, high spend"
+C00174,North Carolina,Small Business,2,No purchases
+C00175,Michigan,Small Business,3,"Lapsed, high spend"
+C00176,Illinois,Small Business,3,"Active, high spend"
+C00177,North Carolina,Small Business,2,"Lapsed, high spend"
+C00178,Colorado,Consumer,4,"Lapsed, low spend"
+C00179,California,Consumer,4,"Lapsed, low spend"
+C00180,Pennsylvania,Corporate,1,"Lapsed, high spend"
+C00181,California,Small Business,4,No purchases
+C00182,Florida,Consumer,2,"Active, high spend"
+C00183,Washington,Consumer,4,"Lapsed, low spend"
+C00184,Georgia,Consumer,2,No purchases
+C00185,Massachusetts,Consumer,1,No purchases
+C00186,New York,Consumer,1,"Active, low spend"
+C00187,Massachusetts,Corporate,1,"Active, low spend"
+C00188,North Carolina,Consumer,2,No purchases
+C00189,Ohio,Consumer,3,"Lapsed, low spend"
+C00190,Ontario,Consumer,5,"Active, high spend"
+C00191,Washington,Consumer,4,"Active, low spend"
+C00192,California,Small Business,4,"Lapsed, low spend"
+C00193,Massachusetts,Consumer,1,No purchases
+C00194,Washington,Consumer,4,"Lapsed, high spend"
+C00195,Florida,Consumer,2,"Lapsed, high spend"
+C00196,Michigan,Corporate,3,No purchases
+C00197,Georgia,Consumer,2,"Active, high spend"
+C00198,New York,Consumer,1,"Active, high spend"
+C00199,Illinois,Consumer,3,No purchases
+C00200,Colorado,Consumer,4,"Active, high spend"
+C00201,Michigan,Consumer,3,"Active, low spend"
+C00202,Colorado,Consumer,4,No purchases
+C00203,Massachusetts,Consumer,1,"Lapsed, low spend"
+C00204,Massachusetts,Consumer,1,"Lapsed, low spend"
+C00205,Washington,Consumer,4,"Active, low spend"
+C00206,California,Consumer,4,No purchases
+C00207,North Carolina,Consumer,2,No purchases
+C00208,Washington,Consumer,4,"Lapsed, low spend"
+C00209,Pennsylvania,Corporate,1,"Active, high spend"
+C00210,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C00211,Massachusetts,Corporate,1,No purchases
+C00212,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C00213,Massachusetts,Corporate,1,No purchases
+C00214,Massachusetts,Consumer,1,"Lapsed, low spend"
+C00215,Michigan,Small Business,3,"Lapsed, low spend"
+C00216,Ohio,Consumer,3,"Lapsed, high spend"
+C00217,Georgia,Small Business,2,No purchases
+C00218,Pennsylvania,Small Business,1,"Lapsed, low spend"
+C00219,North Carolina,Consumer,2,"Lapsed, low spend"
+C00220,Colorado,Consumer,4,"Lapsed, low spend"
+C00221,Ohio,Consumer,3,"Lapsed, low spend"
+C00222,Massachusetts,Consumer,1,No purchases
+C00223,North Carolina,Consumer,2,No purchases
+C00224,New York,Consumer,1,No purchases
+C00225,Georgia,Consumer,2,"Lapsed, low spend"
+C00226,Massachusetts,Consumer,1,No purchases
+C00227,Colorado,Consumer,4,No purchases
+C00228,California,Consumer,4,"Lapsed, low spend"
+C00229,Quebec,Consumer,5,"Lapsed, low spend"
+C00230,Colorado,Consumer,4,"Lapsed, low spend"
+C00231,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C00232,Quebec,Consumer,5,"Active, low spend"
+C00233,Colorado,Consumer,4,"Lapsed, low spend"
+C00234,Quebec,Small Business,5,"Active, low spend"
+C00235,New York,Consumer,1,"Lapsed, high spend"
+C00236,Pennsylvania,Consumer,1,"Active, low spend"
+C00237,British Columbia,Corporate,5,"Lapsed, high spend"
+C00238,Illinois,Consumer,3,"Active, high spend"
+C00239,Michigan,Consumer,3,"Lapsed, high spend"
+C00240,Washington,Small Business,4,"Lapsed, high spend"
+C00241,Quebec,Small Business,5,No purchases
+C00242,Florida,Small Business,2,No purchases
+C00243,Ontario,Consumer,5,"Lapsed, low spend"
+C00244,Michigan,Corporate,3,"Lapsed, high spend"
+C00245,British Columbia,Corporate,5,"Active, low spend"
+C00246,Georgia,Consumer,2,No purchases
+C00247,California,Consumer,4,No purchases
+C00248,Georgia,Consumer,2,"Active, low spend"
+C00249,New York,Small Business,1,"Active, low spend"
+C00250,Illinois,Small Business,3,No purchases
+C00251,Washington,Consumer,4,"Lapsed, high spend"
+C00252,Florida,Consumer,2,No purchases
+C00253,Colorado,Consumer,4,"Active, low spend"
+C00254,Washington,Consumer,4,"Lapsed, low spend"
+C00255,Pennsylvania,Small Business,1,No purchases
+C00256,North Carolina,Small Business,2,"Lapsed, low spend"
+C00257,Pennsylvania,Consumer,1,No purchases
+C00258,Georgia,Consumer,2,"Lapsed, low spend"
+C00259,Michigan,Consumer,3,"Lapsed, low spend"
+C00260,Washington,Consumer,4,"Lapsed, low spend"
+C00261,Ontario,Consumer,5,"Lapsed, high spend"
+C00262,New York,Corporate,1,"Lapsed, high spend"
+C00263,Georgia,Corporate,2,No purchases
+C00264,Quebec,Consumer,5,"Lapsed, low spend"
+C00265,Michigan,Small Business,3,"Lapsed, low spend"
+C00266,Georgia,Consumer,2,No purchases
+C00267,Massachusetts,Consumer,1,"Lapsed, high spend"
+C00268,New York,Consumer,1,"Active, high spend"
+C00269,Georgia,Consumer,2,"Lapsed, low spend"
+C00270,Ontario,Consumer,5,"Lapsed, low spend"
+C00271,Massachusetts,Consumer,1,"Active, low spend"
+C00272,North Carolina,Corporate,2,No purchases
+C00273,Ontario,Consumer,5,"Lapsed, low spend"
+C00274,Georgia,Consumer,2,"Lapsed, high spend"
+C00275,Pennsylvania,Consumer,1,"Active, low spend"
+C00276,California,Consumer,4,No purchases
+C00277,Pennsylvania,Consumer,1,"Active, high spend"
+C00278,North Carolina,Consumer,2,"Lapsed, low spend"
+C00279,Washington,Consumer,4,"Lapsed, low spend"
+C00280,Michigan,Consumer,3,"Active, low spend"
+C00281,Florida,Corporate,2,"Lapsed, high spend"
+C00282,Washington,Small Business,4,"Active, low spend"
+C00283,Illinois,Corporate,3,No purchases
+C00284,New York,Consumer,1,"Active, low spend"
+C00285,Colorado,Small Business,4,"Lapsed, low spend"
+C00286,Michigan,Consumer,3,"Lapsed, low spend"
+C00287,New York,Corporate,1,No purchases
+C00288,North Carolina,Small Business,2,"Lapsed, high spend"
+C00289,North Carolina,Consumer,2,No purchases
+C00290,New York,Consumer,1,No purchases
+C00291,New York,Consumer,1,"Lapsed, high spend"
+C00292,Colorado,Corporate,4,"Lapsed, high spend"
+C00293,North Carolina,Corporate,2,"Lapsed, high spend"
+C00294,Illinois,Consumer,3,"Lapsed, low spend"
+C00295,Massachusetts,Consumer,1,"Lapsed, high spend"
+C00296,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C00297,Ohio,Corporate,3,"Lapsed, low spend"
+C00298,Quebec,Consumer,5,No purchases
+C00299,New York,Small Business,1,"Lapsed, high spend"
+C00300,Ohio,Small Business,3,"Active, low spend"
+C00301,Illinois,Small Business,3,"Lapsed, high spend"
+C00302,New York,Small Business,1,"Lapsed, high spend"
+C00303,New York,Corporate,1,No purchases
+C00304,Ohio,Consumer,3,"Active, low spend"
+C00305,Florida,Consumer,2,"Lapsed, high spend"
+C00306,Georgia,Consumer,2,No purchases
+C00307,Michigan,Consumer,3,"Lapsed, low spend"
+C00308,Georgia,Small Business,2,"Lapsed, low spend"
+C00309,Massachusetts,Corporate,1,"Active, low spend"
+C00310,Michigan,Consumer,3,"Active, low spend"
+C00311,Colorado,Small Business,4,"Lapsed, high spend"
+C00312,Florida,Small Business,2,No purchases
+C00313,Georgia,Corporate,2,"Lapsed, high spend"
+C00314,Massachusetts,Small Business,1,"Lapsed, high spend"
+C00315,Ohio,Consumer,3,"Lapsed, low spend"
+C00316,Massachusetts,Consumer,1,"Lapsed, low spend"
+C00317,Illinois,Small Business,3,"Lapsed, low spend"
+C00318,Ontario,Corporate,5,"Lapsed, high spend"
+C00319,Quebec,Consumer,5,"Active, high spend"
+C00320,British Columbia,Consumer,5,"Lapsed, low spend"
+C00321,California,Small Business,4,"Lapsed, high spend"
+C00322,Michigan,Consumer,3,"Active, high spend"
+C00323,Michigan,Consumer,3,"Lapsed, low spend"
+C00324,New York,Small Business,1,"Active, high spend"
+C00325,British Columbia,Consumer,5,"Lapsed, high spend"
+C00326,Florida,Consumer,2,"Lapsed, low spend"
+C00327,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C00328,Georgia,Consumer,2,"Lapsed, low spend"
+C00329,Washington,Consumer,4,"Lapsed, low spend"
+C00330,Illinois,Corporate,3,No purchases
+C00331,Georgia,Consumer,2,"Lapsed, low spend"
+C00332,British Columbia,Consumer,5,"Lapsed, high spend"
+C00333,Illinois,Small Business,3,"Lapsed, low spend"
+C00334,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C00335,Ontario,Consumer,5,"Active, high spend"
+C00336,Ontario,Consumer,5,"Active, high spend"
+C00337,New York,Consumer,1,No purchases
+C00338,Illinois,Consumer,3,"Active, high spend"
+C00339,Georgia,Small Business,2,"Active, low spend"
+C00340,California,Consumer,4,No purchases
+C00341,New York,Small Business,1,"Lapsed, high spend"
+C00342,Georgia,Small Business,2,"Lapsed, high spend"
+C00343,North Carolina,Consumer,2,"Lapsed, high spend"
+C00344,Ohio,Small Business,3,"Lapsed, low spend"
+C00345,Colorado,Corporate,4,"Lapsed, high spend"
+C00346,California,Consumer,4,"Lapsed, high spend"
+C00347,North Carolina,Consumer,2,"Active, high spend"
+C00348,Colorado,Small Business,4,"Lapsed, low spend"
+C00349,Ohio,Consumer,3,No purchases
+C00350,Michigan,Consumer,3,"Lapsed, high spend"
+C00351,British Columbia,Small Business,5,No purchases
+C00352,Florida,Corporate,2,"Active, high spend"
+C00353,Ontario,Corporate,5,"Lapsed, low spend"
+C00354,Illinois,Consumer,3,"Active, high spend"
+C00355,Illinois,Consumer,3,No purchases
+C00356,New York,Consumer,1,"Lapsed, high spend"
+C00357,North Carolina,Small Business,2,"Lapsed, high spend"
+C00358,Quebec,Consumer,5,"Lapsed, low spend"
+C00359,Ohio,Consumer,3,"Active, high spend"
+C00360,Ontario,Consumer,5,"Lapsed, low spend"
+C00361,Colorado,Consumer,4,"Lapsed, high spend"
+C00362,Washington,Consumer,4,"Lapsed, high spend"
+C00363,British Columbia,Consumer,5,No purchases
+C00364,California,Consumer,4,No purchases
+C00365,Pennsylvania,Consumer,1,No purchases
+C00366,Ohio,Small Business,3,"Lapsed, low spend"
+C00367,Washington,Consumer,4,"Active, high spend"
+C00368,Ontario,Consumer,5,No purchases
+C00369,Colorado,Small Business,4,No purchases
+C00370,Illinois,Small Business,3,No purchases
+C00371,California,Consumer,4,"Lapsed, high spend"
+C00372,Colorado,Consumer,4,"Lapsed, high spend"
+C00373,North Carolina,Consumer,2,No purchases
+C00374,Illinois,Corporate,3,"Active, low spend"
+C00375,Massachusetts,Consumer,1,"Lapsed, high spend"
+C00376,California,Consumer,4,"Lapsed, low spend"
+C00377,Michigan,Small Business,3,"Lapsed, high spend"
+C00378,North Carolina,Consumer,2,"Lapsed, low spend"
+C00379,Ohio,Consumer,3,"Active, high spend"
+C00380,Pennsylvania,Consumer,1,"Active, low spend"
+C00381,Georgia,Consumer,2,"Lapsed, low spend"
+C00382,Quebec,Consumer,5,No purchases
+C00383,Florida,Small Business,2,No purchases
+C00384,Washington,Consumer,4,No purchases
+C00385,California,Corporate,4,"Active, low spend"
+C00386,Georgia,Consumer,2,No purchases
+C00387,Colorado,Small Business,4,"Lapsed, high spend"
+C00388,Illinois,Consumer,3,"Active, low spend"
+C00389,New York,Consumer,1,"Lapsed, low spend"
+C00390,British Columbia,Small Business,5,"Lapsed, high spend"
+C00391,Florida,Small Business,2,"Lapsed, high spend"
+C00392,Illinois,Consumer,3,"Lapsed, high spend"
+C00393,Michigan,Consumer,3,"Lapsed, high spend"
+C00394,California,Corporate,4,"Active, low spend"
+C00395,California,Consumer,4,"Lapsed, low spend"
+C00396,Illinois,Corporate,3,No purchases
+C00397,Pennsylvania,Corporate,1,No purchases
+C00398,Georgia,Consumer,2,No purchases
+C00399,Ohio,Corporate,3,"Active, high spend"
+C00400,New York,Consumer,1,No purchases
+C00401,New York,Consumer,1,"Active, low spend"
+C00402,British Columbia,Corporate,5,"Lapsed, high spend"
+C00403,Ontario,Consumer,5,"Active, high spend"
+C00404,Florida,Corporate,2,"Active, high spend"
+C00405,Washington,Small Business,4,"Lapsed, low spend"
+C00406,Ontario,Corporate,5,No purchases
+C00407,Washington,Small Business,4,No purchases
+C00408,North Carolina,Consumer,2,"Lapsed, low spend"
+C00409,Washington,Consumer,4,"Active, high spend"
+C00410,Ontario,Consumer,5,"Active, high spend"
+C00411,Michigan,Consumer,3,"Lapsed, high spend"
+C00412,British Columbia,Corporate,5,"Lapsed, low spend"
+C00413,North Carolina,Consumer,2,"Lapsed, high spend"
+C00414,Ontario,Consumer,5,No purchases
+C00415,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C00416,Colorado,Small Business,4,"Lapsed, high spend"
+C00417,Pennsylvania,Consumer,1,"Active, low spend"
+C00418,New York,Consumer,1,"Active, low spend"
+C00419,Colorado,Consumer,4,"Active, high spend"
+C00420,Massachusetts,Consumer,1,"Active, high spend"
+C00421,British Columbia,Consumer,5,"Active, high spend"
+C00422,New York,Corporate,1,"Active, high spend"
+C00423,Massachusetts,Consumer,1,"Active, low spend"
+C00424,Washington,Corporate,4,No purchases
+C00425,Colorado,Consumer,4,"Active, high spend"
+C00426,Washington,Corporate,4,"Lapsed, high spend"
+C00427,Massachusetts,Consumer,1,"Lapsed, high spend"
+C00428,Michigan,Consumer,3,"Lapsed, low spend"
+C00429,Ohio,Small Business,3,No purchases
+C00430,North Carolina,Small Business,2,"Lapsed, low spend"
+C00431,Ohio,Consumer,3,"Active, high spend"
+C00432,Ohio,Consumer,3,"Active, high spend"
+C00433,North Carolina,Consumer,2,No purchases
+C00434,Florida,Small Business,2,"Active, high spend"
+C00435,California,Consumer,4,"Active, low spend"
+C00436,Quebec,Consumer,5,"Active, low spend"
+C00437,Ohio,Small Business,3,"Lapsed, low spend"
+C00438,Quebec,Consumer,5,"Lapsed, low spend"
+C00439,British Columbia,Small Business,5,"Lapsed, low spend"
+C00440,Washington,Small Business,4,No purchases
+C00441,North Carolina,Consumer,2,No purchases
+C00442,Michigan,Small Business,3,"Lapsed, low spend"
+C00443,Pennsylvania,Small Business,1,"Active, low spend"
+C00444,California,Small Business,4,"Lapsed, high spend"
+C00445,Florida,Consumer,2,No purchases
+C00446,Washington,Consumer,4,"Active, low spend"
+C00447,Illinois,Consumer,3,No purchases
+C00448,Washington,Consumer,4,"Active, low spend"
+C00449,Washington,Consumer,4,"Active, low spend"
+C00450,Ohio,Small Business,3,No purchases
+C00451,Quebec,Consumer,5,"Lapsed, low spend"
+C00452,Colorado,Consumer,4,"Active, low spend"
+C00453,Washington,Consumer,4,No purchases
+C00454,Ohio,Consumer,3,"Lapsed, high spend"
+C00455,California,Small Business,4,No purchases
+C00456,Georgia,Small Business,2,No purchases
+C00457,Georgia,Consumer,2,"Lapsed, high spend"
+C00458,Ohio,Consumer,3,"Active, low spend"
+C00459,Michigan,Consumer,3,"Lapsed, high spend"
+C00460,New York,Small Business,1,"Lapsed, low spend"
+C00461,Unknown,Consumer,0,"Lapsed, high spend"
+C00462,Ohio,Consumer,3,"Active, low spend"
+C00463,Ontario,Consumer,5,"Lapsed, low spend"
+C00464,Illinois,Consumer,3,No purchases
+C00465,North Carolina,Small Business,2,"Active, high spend"
+C00466,Ontario,Consumer,5,"Lapsed, low spend"
+C00467,Washington,Consumer,4,No purchases
+C00468,Illinois,Consumer,3,No purchases
+C00469,Washington,Consumer,4,No purchases
+C00470,North Carolina,Small Business,2,"Active, high spend"
+C00471,Ontario,Small Business,5,"Lapsed, low spend"
+C00472,Quebec,Small Business,5,"Lapsed, low spend"
+C00473,California,Consumer,4,"Active, high spend"
+C00474,Illinois,Corporate,3,"Lapsed, low spend"
+C00475,Florida,Consumer,2,"Lapsed, high spend"
+C00476,Washington,Consumer,4,No purchases
+C00477,California,Small Business,4,"Lapsed, low spend"
+C00478,California,Consumer,4,"Lapsed, low spend"
+C00479,New York,Small Business,1,"Lapsed, low spend"
+C00480,Massachusetts,Consumer,1,"Lapsed, high spend"
+C00481,Michigan,Small Business,3,"Lapsed, high spend"
+C00482,California,Corporate,4,"Lapsed, low spend"
+C00483,California,Consumer,4,No purchases
+C00484,Washington,Small Business,4,"Lapsed, high spend"
+C00485,Washington,Small Business,4,"Lapsed, low spend"
+C00486,North Carolina,Small Business,2,"Lapsed, low spend"
+C00487,Ohio,Consumer,3,"Lapsed, low spend"
+C00488,Massachusetts,Consumer,1,"Lapsed, low spend"
+C00489,North Carolina,Small Business,2,"Active, low spend"
+C00490,Washington,Small Business,4,"Lapsed, high spend"
+C00491,Quebec,Consumer,5,"Active, low spend"
+C00492,New York,Consumer,1,"Active, low spend"
+C00493,British Columbia,Small Business,5,"Lapsed, low spend"
+C00494,California,Consumer,4,"Lapsed, high spend"
+C00495,Washington,Consumer,4,"Active, low spend"
+C00496,Ohio,Consumer,3,No purchases
+C00497,Florida,Corporate,2,"Lapsed, low spend"
+C00498,Florida,Consumer,2,No purchases
+C00499,Quebec,Corporate,5,"Lapsed, high spend"
+C00500,California,Small Business,4,"Lapsed, high spend"
+C00501,North Carolina,Consumer,2,"Lapsed, low spend"
+C00502,New York,Consumer,1,No purchases
+C00503,Florida,Consumer,2,"Lapsed, low spend"
+C00504,British Columbia,Small Business,5,"Active, low spend"
+C00505,Pennsylvania,Consumer,1,No purchases
+C00506,Massachusetts,Corporate,1,"Active, high spend"
+C00507,North Carolina,Consumer,2,"Lapsed, low spend"
+C00508,California,Consumer,4,"Lapsed, low spend"
+C00509,New York,Consumer,1,No purchases
+C00510,Colorado,Consumer,4,"Lapsed, low spend"
+C00511,Illinois,Small Business,3,"Lapsed, low spend"
+C00512,Quebec,Small Business,5,"Lapsed, high spend"
+C00513,Massachusetts,Consumer,1,"Lapsed, high spend"
+C00514,Massachusetts,Consumer,1,"Lapsed, low spend"
+C00515,Georgia,Small Business,2,"Active, low spend"
+C00516,Colorado,Small Business,4,"Lapsed, high spend"
+C00517,North Carolina,Consumer,2,"Active, high spend"
+C00518,Georgia,Consumer,2,"Lapsed, high spend"
+C00519,Washington,Consumer,4,"Lapsed, high spend"
+C00520,Illinois,Small Business,3,"Lapsed, high spend"
+C00521,California,Consumer,4,"Lapsed, high spend"
+C00522,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C00523,North Carolina,Corporate,2,No purchases
+C00524,Colorado,Consumer,4,"Active, low spend"
+C00525,Florida,Corporate,2,"Lapsed, high spend"
+C00526,Michigan,Consumer,3,"Active, low spend"
+C00527,North Carolina,Small Business,2,"Lapsed, high spend"
+C00528,Georgia,Consumer,2,"Active, high spend"
+C00529,New York,Small Business,1,"Lapsed, high spend"
+C00530,Illinois,Corporate,3,"Active, high spend"
+C00531,Massachusetts,Small Business,1,No purchases
+C00532,Washington,Consumer,4,"Lapsed, high spend"
+C00533,Florida,Small Business,2,"Active, high spend"
+C00534,Ohio,Consumer,3,No purchases
+C00535,Quebec,Small Business,5,No purchases
+C00536,Ohio,Consumer,3,"Active, low spend"
+C00537,Massachusetts,Consumer,1,No purchases
+C00538,New York,Consumer,1,"Lapsed, high spend"
+C00539,Georgia,Small Business,2,"Lapsed, low spend"
+C00540,Massachusetts,Consumer,1,"Active, low spend"
+C00541,California,Consumer,4,"Lapsed, high spend"
+C00542,Georgia,Consumer,2,"Active, low spend"
+C00543,Pennsylvania,Small Business,1,No purchases
+C00544,North Carolina,Consumer,2,"Active, high spend"
+C00545,British Columbia,Small Business,5,"Active, low spend"
+C00546,California,Small Business,4,"Lapsed, high spend"
+C00547,Colorado,Small Business,4,"Lapsed, low spend"
+C00548,Ohio,Consumer,3,"Lapsed, low spend"
+C00549,Ohio,Small Business,3,"Lapsed, high spend"
+C00550,Washington,Consumer,4,No purchases
+C00551,Massachusetts,Consumer,1,"Lapsed, high spend"
+C00552,Quebec,Corporate,5,No purchases
+C00553,Ontario,Small Business,5,"Active, low spend"
+C00554,North Carolina,Consumer,2,No purchases
+C00555,Massachusetts,Consumer,1,"Active, low spend"
+C00556,Pennsylvania,Consumer,1,No purchases
+C00557,Georgia,Consumer,2,"Lapsed, high spend"
+C00558,Pennsylvania,Corporate,1,"Lapsed, high spend"
+C00559,California,Consumer,4,"Lapsed, high spend"
+C00560,Massachusetts,Small Business,1,No purchases
+C00561,Washington,Consumer,4,"Lapsed, high spend"
+C00562,Massachusetts,Consumer,1,No purchases
+C00563,Georgia,Consumer,2,No purchases
+C00564,Illinois,Consumer,3,No purchases
+C00565,Florida,Consumer,2,"Active, low spend"
+C00566,Illinois,Consumer,3,"Active, high spend"
+C00567,New York,Consumer,1,"Lapsed, low spend"
+C00568,Michigan,Small Business,3,No purchases
+C00569,Washington,Small Business,4,"Lapsed, high spend"
+C00570,Colorado,Small Business,4,"Lapsed, low spend"
+C00571,Massachusetts,Consumer,1,No purchases
+C00572,North Carolina,Consumer,2,"Active, low spend"
+C00573,North Carolina,Small Business,2,"Lapsed, low spend"
+C00574,Unknown,Small Business,0,"Active, low spend"
+C00575,New York,Small Business,1,"Lapsed, low spend"
+C00576,Massachusetts,Consumer,1,"Lapsed, low spend"
+C00577,Georgia,Consumer,2,"Active, low spend"
+C00578,Ohio,Consumer,3,"Lapsed, low spend"
+C00579,Colorado,Small Business,4,"Active, high spend"
+C00580,Georgia,Small Business,2,"Lapsed, low spend"
+C00581,Washington,Consumer,4,"Active, high spend"
+C00582,British Columbia,Consumer,5,"Lapsed, low spend"
+C00583,Georgia,Consumer,2,"Lapsed, low spend"
+C00584,Ohio,Consumer,3,"Active, low spend"
+C00585,Georgia,Small Business,2,"Lapsed, high spend"
+C00586,Ohio,Consumer,3,"Active, low spend"
+C00587,Illinois,Consumer,3,"Lapsed, high spend"
+C00588,Ontario,Consumer,5,"Active, low spend"
+C00589,Michigan,Consumer,3,"Lapsed, high spend"
+C00590,Quebec,Corporate,5,No purchases
+C00591,New York,Consumer,1,"Lapsed, high spend"
+C00592,Massachusetts,Small Business,1,No purchases
+C00593,Washington,Small Business,4,"Lapsed, high spend"
+C00594,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C00595,Michigan,Consumer,3,No purchases
+C00596,Michigan,Small Business,3,"Lapsed, high spend"
+C00597,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C00598,Ontario,Consumer,5,"Lapsed, high spend"
+C00599,New York,Small Business,1,"Lapsed, high spend"
+C00600,Massachusetts,Small Business,1,"Active, low spend"
+C00601,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C00602,British Columbia,Consumer,5,No purchases
+C00603,California,Consumer,4,"Lapsed, high spend"
+C00604,Pennsylvania,Consumer,1,No purchases
+C00605,Ohio,Small Business,3,"Lapsed, low spend"
+C00606,Ohio,Consumer,3,"Active, high spend"
+C00607,Illinois,Consumer,3,"Active, high spend"
+C00608,Massachusetts,Consumer,1,"Lapsed, low spend"
+C00609,North Carolina,Small Business,2,"Lapsed, high spend"
+C00610,New York,Consumer,1,"Lapsed, low spend"
+C00611,Michigan,Consumer,3,No purchases
+C00612,Florida,Consumer,2,"Lapsed, low spend"
+C00613,Colorado,Small Business,4,"Lapsed, low spend"
+C00614,North Carolina,Consumer,2,No purchases
+C00615,Georgia,Corporate,2,"Active, high spend"
+C00616,New York,Consumer,1,"Lapsed, high spend"
+C00617,Colorado,Consumer,4,No purchases
+C00618,Quebec,Consumer,5,"Lapsed, high spend"
+C00619,Illinois,Corporate,3,No purchases
+C00620,New York,Consumer,1,"Lapsed, low spend"
+C00621,Quebec,Corporate,5,"Active, low spend"
+C00622,Colorado,Consumer,4,"Active, high spend"
+C00623,Pennsylvania,Consumer,1,No purchases
+C00624,Quebec,Consumer,5,No purchases
+C00625,Florida,Consumer,2,"Active, low spend"
+C00626,Illinois,Consumer,3,No purchases
+C00627,Quebec,Consumer,5,No purchases
+C00628,Colorado,Small Business,4,"Lapsed, low spend"
+C00629,Florida,Corporate,2,"Active, low spend"
+C00630,Michigan,Consumer,3,"Lapsed, low spend"
+C00631,British Columbia,Consumer,5,"Active, low spend"
+C00632,Pennsylvania,Small Business,1,"Lapsed, high spend"
+C00633,Colorado,Consumer,4,No purchases
+C00634,Florida,Corporate,2,"Lapsed, low spend"
+C00635,Florida,Consumer,2,"Lapsed, high spend"
+C00636,Florida,Corporate,2,"Lapsed, high spend"
+C00637,Pennsylvania,Corporate,1,"Lapsed, high spend"
+C00638,Massachusetts,Consumer,1,No purchases
+C00639,Washington,Corporate,4,No purchases
+C00640,California,Consumer,4,"Active, high spend"
+C00641,Ohio,Small Business,3,"Lapsed, high spend"
+C00642,Georgia,Consumer,2,No purchases
+C00643,North Carolina,Consumer,2,"Lapsed, high spend"
+C00644,Ontario,Small Business,5,"Lapsed, low spend"
+C00645,Georgia,Consumer,2,No purchases
+C00646,North Carolina,Consumer,2,"Active, high spend"
+C00647,Ontario,Consumer,5,No purchases
+C00648,Quebec,Consumer,5,No purchases
+C00649,California,Small Business,4,"Lapsed, low spend"
+C00650,California,Small Business,4,No purchases
+C00651,Quebec,Corporate,5,"Active, low spend"
+C00652,North Carolina,Consumer,2,"Lapsed, high spend"
+C00653,Massachusetts,Consumer,1,No purchases
+C00654,California,Small Business,4,"Lapsed, low spend"
+C00655,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C00656,North Carolina,Small Business,2,"Lapsed, low spend"
+C00657,British Columbia,Consumer,5,"Lapsed, low spend"
+C00658,Michigan,Small Business,3,"Lapsed, low spend"
+C00659,Florida,Small Business,2,"Active, high spend"
+C00660,Michigan,Corporate,3,No purchases
+C00661,Florida,Small Business,2,"Lapsed, high spend"
+C00662,North Carolina,Consumer,2,No purchases
+C00663,Ohio,Consumer,3,"Active, high spend"
+C00664,Quebec,Corporate,5,"Lapsed, high spend"
+C00665,New York,Consumer,1,"Active, low spend"
+C00666,Pennsylvania,Small Business,1,"Active, low spend"
+C00667,Ohio,Small Business,3,"Active, low spend"
+C00668,Michigan,Consumer,3,"Lapsed, low spend"
+C00669,Colorado,Corporate,4,No purchases
+C00670,North Carolina,Small Business,2,"Lapsed, low spend"
+C00671,California,Consumer,4,"Lapsed, high spend"
+C00672,Georgia,Consumer,2,No purchases
+C00673,Massachusetts,Consumer,1,"Lapsed, low spend"
+C00674,California,Consumer,4,"Active, high spend"
+C00675,Ohio,Consumer,3,"Active, low spend"
+C00676,California,Consumer,4,"Lapsed, low spend"
+C00677,Michigan,Consumer,3,"Lapsed, high spend"
+C00678,Quebec,Consumer,5,"Active, high spend"
+C00679,Illinois,Consumer,3,"Lapsed, low spend"
+C00680,British Columbia,Consumer,5,"Lapsed, low spend"
+C00681,Georgia,Small Business,2,"Active, high spend"
+C00682,Colorado,Corporate,4,"Lapsed, high spend"
+C00683,Pennsylvania,Small Business,1,No purchases
+C00684,Quebec,Small Business,5,"Lapsed, low spend"
+C00685,Illinois,Consumer,3,"Lapsed, high spend"
+C00686,Ohio,Corporate,3,"Lapsed, high spend"
+C00687,California,Corporate,4,"Lapsed, high spend"
+C00688,Pennsylvania,Small Business,1,"Lapsed, low spend"
+C00689,Ohio,Consumer,3,"Active, low spend"
+C00690,Michigan,Small Business,3,"Active, high spend"
+C00691,Massachusetts,Consumer,1,"Lapsed, high spend"
+C00692,California,Consumer,4,"Lapsed, low spend"
+C00693,California,Consumer,4,"Active, low spend"
+C00694,Illinois,Small Business,3,"Active, high spend"
+C00695,Ontario,Consumer,5,"Lapsed, high spend"
+C00696,Colorado,Small Business,4,"Lapsed, low spend"
+C00697,Georgia,Corporate,2,"Active, high spend"
+C00698,Michigan,Corporate,3,No purchases
+C00699,Pennsylvania,Small Business,1,"Lapsed, high spend"
+C00700,Florida,Consumer,2,"Lapsed, low spend"
+C00701,Illinois,Small Business,3,"Active, low spend"
+C00702,California,Consumer,4,"Lapsed, low spend"
+C00703,Florida,Corporate,2,"Lapsed, high spend"
+C00704,Colorado,Consumer,4,"Active, high spend"
+C00705,Georgia,Consumer,2,No purchases
+C00706,Ohio,Consumer,3,"Active, low spend"
+C00707,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C00708,Ohio,Small Business,3,"Active, low spend"
+C00709,California,Small Business,4,No purchases
+C00710,Colorado,Corporate,4,"Lapsed, high spend"
+C00711,Ohio,Consumer,3,No purchases
+C00712,Michigan,Corporate,3,"Active, low spend"
+C00713,Michigan,Small Business,3,"Active, low spend"
+C00714,Georgia,Small Business,2,No purchases
+C00715,Pennsylvania,Consumer,1,No purchases
+C00716,Florida,Corporate,2,"Lapsed, high spend"
+C00717,Massachusetts,Consumer,1,No purchases
+C00718,California,Small Business,4,No purchases
+C00719,Florida,Small Business,2,No purchases
+C00720,New York,Consumer,1,"Lapsed, high spend"
+C00721,Pennsylvania,Corporate,1,No purchases
+C00722,Washington,Consumer,4,No purchases
+C00723,Ohio,Small Business,3,"Active, high spend"
+C00724,North Carolina,Consumer,2,"Lapsed, low spend"
+C00725,Massachusetts,Small Business,1,No purchases
+C00726,Colorado,Consumer,4,"Active, low spend"
+C00727,Quebec,Corporate,5,"Active, low spend"
+C00728,Ohio,Consumer,3,"Active, high spend"
+C00729,California,Small Business,4,"Lapsed, high spend"
+C00730,Massachusetts,Consumer,1,"Active, low spend"
+C00731,North Carolina,Consumer,2,"Active, high spend"
+C00732,Illinois,Consumer,3,"Lapsed, high spend"
+C00733,Washington,Consumer,4,"Lapsed, low spend"
+C00734,Ontario,Consumer,5,"Lapsed, high spend"
+C00735,Michigan,Consumer,3,"Lapsed, low spend"
+C00736,Florida,Small Business,2,"Lapsed, high spend"
+C00737,Pennsylvania,Corporate,1,"Active, high spend"
+C00738,Michigan,Consumer,3,No purchases
+C00739,New York,Consumer,1,"Lapsed, low spend"
+C00740,California,Consumer,4,No purchases
+C00741,California,Consumer,4,No purchases
+C00742,Pennsylvania,Small Business,1,"Lapsed, low spend"
+C00743,California,Small Business,4,No purchases
+C00744,New York,Consumer,1,"Lapsed, low spend"
+C00745,Massachusetts,Consumer,1,"Lapsed, high spend"
+C00746,Massachusetts,Small Business,1,No purchases
+C00747,Michigan,Small Business,3,"Lapsed, low spend"
+C00748,Ohio,Consumer,3,"Lapsed, low spend"
+C00749,Colorado,Consumer,4,"Active, low spend"
+C00750,Illinois,Consumer,3,"Active, high spend"
+C00751,Pennsylvania,Small Business,1,"Lapsed, low spend"
+C00752,Georgia,Consumer,2,No purchases
+C00753,Massachusetts,Consumer,1,"Lapsed, high spend"
+C00754,Quebec,Consumer,5,"Lapsed, low spend"
+C00755,Ontario,Consumer,5,"Lapsed, high spend"
+C00756,Colorado,Small Business,4,No purchases
+C00757,Washington,Small Business,4,No purchases
+C00758,California,Consumer,4,"Active, low spend"
+C00759,Illinois,Small Business,3,No purchases
+C00760,California,Consumer,4,No purchases
+C00761,Colorado,Consumer,4,"Lapsed, high spend"
+C00762,Michigan,Small Business,3,"Lapsed, low spend"
+C00763,Florida,Corporate,2,"Lapsed, high spend"
+C00764,Washington,Consumer,4,"Lapsed, high spend"
+C00765,Massachusetts,Small Business,1,No purchases
+C00766,California,Small Business,4,"Active, high spend"
+C00767,Ohio,Consumer,3,"Lapsed, low spend"
+C00768,Washington,Consumer,4,No purchases
+C00769,Illinois,Small Business,3,No purchases
+C00770,Massachusetts,Consumer,1,"Lapsed, low spend"
+C00771,Massachusetts,Small Business,1,"Lapsed, high spend"
+C00772,California,Small Business,4,"Active, high spend"
+C00773,Michigan,Consumer,3,"Active, low spend"
+C00774,California,Consumer,4,No purchases
+C00775,Colorado,Consumer,4,No purchases
+C00776,Ohio,Consumer,3,"Lapsed, high spend"
+C00777,North Carolina,Small Business,2,"Lapsed, low spend"
+C00778,Florida,Consumer,2,"Lapsed, low spend"
+C00779,Florida,Consumer,2,"Lapsed, high spend"
+C00780,Michigan,Corporate,3,"Active, low spend"
+C00781,Washington,Consumer,4,"Lapsed, low spend"
+C00782,Colorado,Consumer,4,"Lapsed, low spend"
+C00783,British Columbia,Small Business,5,"Lapsed, low spend"
+C00784,Colorado,Consumer,4,"Lapsed, high spend"
+C00785,Washington,Corporate,4,"Lapsed, high spend"
+C00786,California,Consumer,4,"Lapsed, low spend"
+C00787,North Carolina,Small Business,2,No purchases
+C00788,Massachusetts,Corporate,1,"Lapsed, low spend"
+C00789,Georgia,Small Business,2,"Lapsed, high spend"
+C00790,Michigan,Consumer,3,No purchases
+C00791,New York,Small Business,1,"Active, low spend"
+C00792,California,Corporate,4,No purchases
+C00793,Florida,Consumer,2,"Lapsed, high spend"
+C00794,British Columbia,Corporate,5,"Active, low spend"
+C00795,Massachusetts,Small Business,1,"Lapsed, high spend"
+C00796,Colorado,Small Business,4,"Lapsed, high spend"
+C00797,Illinois,Consumer,3,"Active, high spend"
+C00798,Washington,Corporate,4,"Active, low spend"
+C00799,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C00800,Pennsylvania,Consumer,1,No purchases
+C00801,Michigan,Consumer,3,"Active, high spend"
+C00802,New York,Consumer,1,"Lapsed, low spend"
+C00803,Washington,Consumer,4,"Active, high spend"
+C00804,Illinois,Consumer,3,No purchases
+C00805,Georgia,Corporate,2,No purchases
+C00806,Colorado,Consumer,4,"Lapsed, low spend"
+C00807,Washington,Consumer,4,"Lapsed, low spend"
+C00808,Ohio,Corporate,3,"Lapsed, high spend"
+C00809,Colorado,Consumer,4,"Active, high spend"
+C00810,Quebec,Corporate,5,"Active, low spend"
+C00811,Michigan,Consumer,3,"Lapsed, low spend"
+C00812,California,Consumer,4,"Lapsed, high spend"
+C00813,North Carolina,Consumer,2,"Lapsed, low spend"
+C00814,New York,Consumer,1,No purchases
+C00815,Ontario,Small Business,5,No purchases
+C00816,California,Consumer,4,"Lapsed, low spend"
+C00817,Illinois,Small Business,3,"Active, low spend"
+C00818,California,Small Business,4,No purchases
+C00819,Ohio,Small Business,3,"Active, low spend"
+C00820,Michigan,Small Business,3,"Lapsed, low spend"
+C00821,Florida,Small Business,2,"Lapsed, low spend"
+C00822,British Columbia,Consumer,5,"Lapsed, low spend"
+C00823,Quebec,Consumer,5,"Lapsed, high spend"
+C00824,New York,Consumer,1,"Lapsed, low spend"
+C00825,Washington,Consumer,4,"Lapsed, low spend"
+C00826,New York,Small Business,1,No purchases
+C00827,Massachusetts,Small Business,1,"Lapsed, high spend"
+C00828,Washington,Small Business,4,"Lapsed, low spend"
+C00829,Ontario,Small Business,5,"Active, high spend"
+C00830,California,Small Business,4,No purchases
+C00831,Colorado,Consumer,4,"Active, low spend"
+C00832,California,Consumer,4,"Active, low spend"
+C00833,Florida,Consumer,2,"Lapsed, high spend"
+C00834,New York,Small Business,1,"Lapsed, high spend"
+C00835,Georgia,Consumer,2,"Active, low spend"
+C00836,Michigan,Consumer,3,"Active, low spend"
+C00837,Washington,Consumer,4,No purchases
+C00838,Quebec,Small Business,5,"Lapsed, high spend"
+C00839,Florida,Consumer,2,No purchases
+C00840,British Columbia,Consumer,5,"Lapsed, high spend"
+C00841,Ontario,Small Business,5,No purchases
+C00842,Florida,Consumer,2,"Lapsed, high spend"
+C00843,Washington,Consumer,4,"Active, low spend"
+C00844,New York,Small Business,1,No purchases
+C00845,New York,Consumer,1,No purchases
+C00846,Massachusetts,Corporate,1,"Lapsed, low spend"
+C00847,Ohio,Small Business,3,"Lapsed, high spend"
+C00848,Washington,Consumer,4,No purchases
+C00849,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C00850,Massachusetts,Corporate,1,"Lapsed, high spend"
+C00851,Michigan,Consumer,3,"Active, low spend"
+C00852,Washington,Consumer,4,"Active, high spend"
+C00853,Massachusetts,Corporate,1,"Active, low spend"
+C00854,British Columbia,Small Business,5,No purchases
+C00855,Ohio,Small Business,3,No purchases
+C00856,New York,Consumer,1,"Active, low spend"
+C00857,Pennsylvania,Small Business,1,"Lapsed, high spend"
+C00858,Florida,Small Business,2,"Lapsed, high spend"
+C00859,California,Consumer,4,"Lapsed, low spend"
+C00860,Colorado,Small Business,4,"Active, low spend"
+C00861,Quebec,Consumer,5,"Lapsed, low spend"
+C00862,North Carolina,Consumer,2,No purchases
+C00863,North Carolina,Small Business,2,"Lapsed, high spend"
+C00864,New York,Consumer,1,No purchases
+C00865,Colorado,Consumer,4,"Active, high spend"
+C00866,Ontario,Small Business,5,"Active, high spend"
+C00867,Ohio,Consumer,3,"Active, low spend"
+C00868,Ontario,Small Business,5,No purchases
+C00869,New York,Consumer,1,"Lapsed, high spend"
+C00870,Colorado,Consumer,4,"Lapsed, low spend"
+C00871,Pennsylvania,Consumer,1,No purchases
+C00872,California,Corporate,4,No purchases
+C00873,California,Consumer,4,"Lapsed, high spend"
+C00874,North Carolina,Corporate,2,"Lapsed, high spend"
+C00875,Ontario,Small Business,5,"Lapsed, low spend"
+C00876,Quebec,Corporate,5,"Lapsed, high spend"
+C00877,North Carolina,Consumer,2,"Lapsed, low spend"
+C00878,Ohio,Consumer,3,No purchases
+C00879,Georgia,Small Business,2,"Lapsed, high spend"
+C00880,California,Small Business,4,"Lapsed, high spend"
+C00881,Massachusetts,Consumer,1,No purchases
+C00882,Ontario,Consumer,5,"Lapsed, high spend"
+C00883,Pennsylvania,Corporate,1,No purchases
+C00884,Washington,Corporate,4,"Active, low spend"
+C00885,Georgia,Small Business,2,No purchases
+C00886,Unknown,Small Business,0,"Active, high spend"
+C00887,Florida,Consumer,2,"Lapsed, high spend"
+C00888,California,Corporate,4,"Lapsed, low spend"
+C00889,Georgia,Consumer,2,"Lapsed, high spend"
+C00890,Michigan,Consumer,3,"Lapsed, low spend"
+C00891,Massachusetts,Consumer,1,"Lapsed, high spend"
+C00892,Florida,Consumer,2,"Active, low spend"
+C00893,New York,Consumer,1,"Lapsed, low spend"
+C00894,Michigan,Small Business,3,"Active, low spend"
+C00895,Pennsylvania,Consumer,1,"Active, low spend"
+C00896,Ohio,Corporate,3,"Lapsed, high spend"
+C00897,Colorado,Small Business,4,No purchases
+C00898,Illinois,Small Business,3,"Lapsed, high spend"
+C00899,New York,Small Business,1,"Lapsed, high spend"
+C00900,Washington,Small Business,4,No purchases
+C00901,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C00902,Colorado,Small Business,4,"Lapsed, low spend"
+C00903,North Carolina,Small Business,2,"Lapsed, low spend"
+C00904,Colorado,Consumer,4,"Lapsed, low spend"
+C00905,Michigan,Small Business,3,"Lapsed, high spend"
+C00906,Ontario,Consumer,5,"Lapsed, high spend"
+C00907,Washington,Consumer,4,"Lapsed, high spend"
+C00908,British Columbia,Consumer,5,"Active, high spend"
+C00909,Georgia,Small Business,2,No purchases
+C00910,Florida,Consumer,2,"Active, low spend"
+C00911,Massachusetts,Consumer,1,"Active, low spend"
+C00912,Washington,Small Business,4,"Lapsed, low spend"
+C00913,California,Consumer,4,"Lapsed, high spend"
+C00914,California,Corporate,4,"Lapsed, high spend"
+C00915,California,Small Business,4,"Active, low spend"
+C00916,Michigan,Consumer,3,No purchases
+C00917,Florida,Consumer,2,No purchases
+C00918,Georgia,Consumer,2,No purchases
+C00919,Massachusetts,Consumer,1,"Lapsed, high spend"
+C00920,Washington,Small Business,4,"Lapsed, low spend"
+C00921,Michigan,Consumer,3,No purchases
+C00922,Georgia,Consumer,2,"Lapsed, high spend"
+C00923,California,Consumer,4,No purchases
+C00924,Pennsylvania,Corporate,1,"Lapsed, low spend"
+C00925,Washington,Small Business,4,No purchases
+C00926,Ohio,Corporate,3,No purchases
+C00927,Florida,Small Business,2,"Lapsed, low spend"
+C00928,Massachusetts,Small Business,1,"Lapsed, high spend"
+C00929,North Carolina,Small Business,2,"Active, high spend"
+C00930,North Carolina,Corporate,2,"Lapsed, high spend"
+C00931,Washington,Consumer,4,"Lapsed, low spend"
+C00932,Pennsylvania,Small Business,1,"Active, low spend"
+C00933,Ontario,Corporate,5,No purchases
+C00934,Massachusetts,Corporate,1,"Lapsed, high spend"
+C00935,California,Consumer,4,"Lapsed, high spend"
+C00936,Washington,Consumer,4,"Lapsed, low spend"
+C00937,California,Consumer,4,No purchases
+C00938,North Carolina,Consumer,2,No purchases
+C00939,New York,Consumer,1,"Lapsed, low spend"
+C00940,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C00941,Illinois,Small Business,3,"Active, high spend"
+C00942,Washington,Corporate,4,No purchases
+C00943,Ontario,Consumer,5,"Lapsed, high spend"
+C00944,Quebec,Consumer,5,"Lapsed, low spend"
+C00945,Illinois,Small Business,3,No purchases
+C00946,New York,Consumer,1,"Active, low spend"
+C00947,New York,Consumer,1,"Lapsed, high spend"
+C00948,Colorado,Consumer,4,"Active, high spend"
+C00949,Pennsylvania,Small Business,1,"Active, low spend"
+C00950,Colorado,Corporate,4,"Lapsed, high spend"
+C00951,Michigan,Consumer,3,"Lapsed, low spend"
+C00952,Florida,Consumer,2,No purchases
+C00953,Michigan,Corporate,3,No purchases
+C00954,Washington,Consumer,4,No purchases
+C00955,California,Small Business,4,"Lapsed, high spend"
+C00956,Michigan,Corporate,3,No purchases
+C00957,Michigan,Consumer,3,"Lapsed, high spend"
+C00958,California,Consumer,4,No purchases
+C00959,Georgia,Consumer,2,"Active, low spend"
+C00960,Massachusetts,Consumer,1,"Lapsed, high spend"
+C00961,Colorado,Consumer,4,"Active, high spend"
+C00962,Ontario,Small Business,5,"Lapsed, low spend"
+C00963,Colorado,Corporate,4,No purchases
+C00964,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C00965,British Columbia,Corporate,5,"Active, high spend"
+C00966,Massachusetts,Consumer,1,"Lapsed, high spend"
+C00967,British Columbia,Consumer,5,"Lapsed, low spend"
+C00968,Quebec,Consumer,5,No purchases
+C00969,Quebec,Consumer,5,"Lapsed, high spend"
+C00970,Massachusetts,Consumer,1,"Active, low spend"
+C00971,Michigan,Consumer,3,"Active, high spend"
+C00972,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C00973,Ohio,Consumer,3,No purchases
+C00974,Michigan,Small Business,3,No purchases
+C00975,New York,Corporate,1,"Active, high spend"
+C00976,Florida,Corporate,2,"Lapsed, low spend"
+C00977,Illinois,Consumer,3,No purchases
+C00978,New York,Consumer,1,"Active, low spend"
+C00979,Michigan,Consumer,3,"Lapsed, low spend"
+C00980,Ohio,Consumer,3,"Active, high spend"
+C00981,Georgia,Consumer,2,"Active, high spend"
+C00982,Colorado,Consumer,4,No purchases
+C00983,California,Consumer,4,"Lapsed, low spend"
+C00984,Illinois,Corporate,3,"Lapsed, low spend"
+C00985,Georgia,Consumer,2,"Lapsed, low spend"
+C00986,Ontario,Consumer,5,"Lapsed, low spend"
+C00987,Pennsylvania,Small Business,1,No purchases
+C00988,Ohio,Consumer,3,"Lapsed, high spend"
+C00989,Georgia,Consumer,2,"Lapsed, low spend"
+C00990,Ontario,Consumer,5,"Lapsed, high spend"
+C00991,Massachusetts,Corporate,1,"Lapsed, high spend"
+C00992,Colorado,Consumer,4,"Lapsed, high spend"
+C00993,Massachusetts,Consumer,1,"Lapsed, high spend"
+C00994,Washington,Corporate,4,"Lapsed, high spend"
+C00995,Ontario,Consumer,5,"Lapsed, high spend"
+C00996,Massachusetts,Consumer,1,"Lapsed, high spend"
+C00997,Massachusetts,Consumer,1,"Lapsed, high spend"
+C00998,Florida,Consumer,2,"Active, high spend"
+C00999,Washington,Consumer,4,"Lapsed, low spend"
+C01000,California,Small Business,4,No purchases
+C01001,Colorado,Small Business,4,"Lapsed, low spend"
+C01002,Michigan,Small Business,3,"Lapsed, low spend"
+C01003,New York,Small Business,1,"Lapsed, high spend"
+C01004,New York,Consumer,1,"Lapsed, low spend"
+C01005,North Carolina,Small Business,2,"Active, low spend"
+C01006,Washington,Consumer,4,"Lapsed, low spend"
+C01007,Florida,Small Business,2,"Lapsed, low spend"
+C01008,Michigan,Small Business,3,"Lapsed, high spend"
+C01009,Colorado,Small Business,4,"Active, high spend"
+C01010,British Columbia,Consumer,5,"Lapsed, low spend"
+C01011,California,Consumer,4,"Lapsed, high spend"
+C01012,Michigan,Consumer,3,"Active, low spend"
+C01013,Massachusetts,Small Business,1,No purchases
+C01014,British Columbia,Consumer,5,"Lapsed, low spend"
+C01015,Illinois,Consumer,3,No purchases
+C01016,Colorado,Consumer,4,"Lapsed, high spend"
+C01017,North Carolina,Consumer,2,"Active, low spend"
+C01018,Illinois,Consumer,3,"Lapsed, high spend"
+C01019,California,Consumer,4,No purchases
+C01020,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C01021,British Columbia,Small Business,5,No purchases
+C01022,Florida,Consumer,2,"Lapsed, low spend"
+C01023,Florida,Consumer,2,No purchases
+C01024,Colorado,Consumer,4,"Lapsed, high spend"
+C01025,New York,Small Business,1,"Lapsed, high spend"
+C01026,Illinois,Consumer,3,"Lapsed, low spend"
+C01027,Florida,Corporate,2,No purchases
+C01028,Ohio,Small Business,3,"Lapsed, high spend"
+C01029,Colorado,Consumer,4,"Lapsed, low spend"
+C01030,Washington,Consumer,4,No purchases
+C01031,Washington,Consumer,4,"Active, high spend"
+C01032,California,Consumer,4,"Active, low spend"
+C01033,California,Consumer,4,No purchases
+C01034,Pennsylvania,Small Business,1,"Lapsed, high spend"
+C01035,Colorado,Small Business,4,"Active, high spend"
+C01036,Illinois,Consumer,3,"Active, high spend"
+C01037,New York,Consumer,1,No purchases
+C01038,California,Consumer,4,"Active, low spend"
+C01039,New York,Consumer,1,No purchases
+C01040,Ohio,Small Business,3,"Lapsed, low spend"
+C01041,Quebec,Small Business,5,"Lapsed, high spend"
+C01042,Pennsylvania,Consumer,1,"Active, low spend"
+C01043,Illinois,Consumer,3,"Lapsed, low spend"
+C01044,Michigan,Consumer,3,"Lapsed, high spend"
+C01045,Georgia,Consumer,2,No purchases
+C01046,New York,Consumer,1,"Lapsed, low spend"
+C01047,Illinois,Small Business,3,"Lapsed, high spend"
+C01048,Washington,Corporate,4,No purchases
+C01049,Florida,Consumer,2,"Lapsed, low spend"
+C01050,Colorado,Small Business,4,"Lapsed, low spend"
+C01051,Florida,Small Business,2,"Lapsed, high spend"
+C01052,Massachusetts,Consumer,1,No purchases
+C01053,Massachusetts,Small Business,1,"Lapsed, low spend"
+C01054,Ontario,Corporate,5,"Active, high spend"
+C01055,North Carolina,Consumer,2,"Lapsed, high spend"
+C01056,Illinois,Consumer,3,"Active, low spend"
+C01057,California,Consumer,4,No purchases
+C01058,Michigan,Consumer,3,"Active, low spend"
+C01059,Washington,Corporate,4,No purchases
+C01060,Unknown,Small Business,0,"Lapsed, high spend"
+C01061,New York,Small Business,1,"Lapsed, high spend"
+C01062,Georgia,Consumer,2,"Lapsed, low spend"
+C01063,Massachusetts,Consumer,1,"Active, high spend"
+C01064,New York,Consumer,1,"Lapsed, high spend"
+C01065,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C01066,North Carolina,Small Business,2,No purchases
+C01067,Michigan,Consumer,3,No purchases
+C01068,Illinois,Consumer,3,"Lapsed, high spend"
+C01069,North Carolina,Consumer,2,"Lapsed, low spend"
+C01070,Georgia,Consumer,2,"Active, high spend"
+C01071,Colorado,Consumer,4,No purchases
+C01072,Florida,Small Business,2,"Lapsed, low spend"
+C01073,New York,Consumer,1,"Active, high spend"
+C01074,Washington,Small Business,4,"Lapsed, high spend"
+C01075,Pennsylvania,Small Business,1,"Lapsed, high spend"
+C01076,Pennsylvania,Corporate,1,"Lapsed, high spend"
+C01077,Florida,Consumer,2,"Active, low spend"
+C01078,Michigan,Consumer,3,No purchases
+C01079,Quebec,Consumer,5,"Active, high spend"
+C01080,Pennsylvania,Consumer,1,No purchases
+C01081,North Carolina,Small Business,2,"Lapsed, high spend"
+C01082,North Carolina,Consumer,2,"Active, high spend"
+C01083,Colorado,Small Business,4,"Lapsed, low spend"
+C01084,California,Consumer,4,"Lapsed, high spend"
+C01085,Washington,Consumer,4,"Active, low spend"
+C01086,Georgia,Consumer,2,"Active, low spend"
+C01087,New York,Small Business,1,"Lapsed, high spend"
+C01088,Massachusetts,Consumer,1,"Active, low spend"
+C01089,Ontario,Corporate,5,"Lapsed, high spend"
+C01090,Colorado,Consumer,4,"Active, low spend"
+C01091,Illinois,Consumer,3,"Active, low spend"
+C01092,Georgia,Consumer,2,"Lapsed, low spend"
+C01093,Pennsylvania,Small Business,1,"Active, high spend"
+C01094,Ohio,Consumer,3,"Lapsed, high spend"
+C01095,Colorado,Corporate,4,"Active, high spend"
+C01096,California,Consumer,4,No purchases
+C01097,North Carolina,Consumer,2,"Lapsed, high spend"
+C01098,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C01099,Florida,Consumer,2,"Active, low spend"
+C01100,Massachusetts,Corporate,1,"Lapsed, high spend"
+C01101,Colorado,Small Business,4,"Lapsed, low spend"
+C01102,Illinois,Small Business,3,"Active, low spend"
+C01103,California,Consumer,4,"Lapsed, low spend"
+C01104,British Columbia,Consumer,5,"Lapsed, low spend"
+C01105,Pennsylvania,Consumer,1,No purchases
+C01106,Quebec,Consumer,5,No purchases
+C01107,Massachusetts,Consumer,1,No purchases
+C01108,Colorado,Consumer,4,No purchases
+C01109,Unknown,Consumer,0,"Active, low spend"
+C01110,Michigan,Consumer,3,"Active, high spend"
+C01111,Michigan,Small Business,3,"Active, high spend"
+C01112,New York,Small Business,1,"Lapsed, high spend"
+C01113,Washington,Consumer,4,"Lapsed, low spend"
+C01114,Ontario,Consumer,5,No purchases
+C01115,North Carolina,Consumer,2,"Lapsed, low spend"
+C01116,Florida,Consumer,2,"Active, high spend"
+C01117,Illinois,Small Business,3,"Lapsed, high spend"
+C01118,Michigan,Consumer,3,"Lapsed, high spend"
+C01119,Massachusetts,Small Business,1,"Active, high spend"
+C01120,Ohio,Corporate,3,No purchases
+C01121,New York,Small Business,1,No purchases
+C01122,British Columbia,Corporate,5,"Lapsed, low spend"
+C01123,Massachusetts,Consumer,1,"Lapsed, high spend"
+C01124,Colorado,Corporate,4,"Lapsed, low spend"
+C01125,Ohio,Consumer,3,"Lapsed, low spend"
+C01126,Ohio,Consumer,3,No purchases
+C01127,North Carolina,Corporate,2,"Lapsed, high spend"
+C01128,Washington,Small Business,4,"Active, low spend"
+C01129,New York,Small Business,1,"Lapsed, low spend"
+C01130,Unknown,Corporate,0,No purchases
+C01131,Florida,Consumer,2,"Lapsed, low spend"
+C01132,Ohio,Consumer,3,No purchases
+C01133,North Carolina,Consumer,2,"Lapsed, high spend"
+C01134,Pennsylvania,Consumer,1,"Active, high spend"
+C01135,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C01136,Washington,Consumer,4,No purchases
+C01137,North Carolina,Consumer,2,"Lapsed, high spend"
+C01138,Colorado,Small Business,4,"Lapsed, high spend"
+C01139,Massachusetts,Small Business,1,No purchases
+C01140,Ohio,Small Business,3,No purchases
+C01141,Ontario,Consumer,5,No purchases
+C01142,Colorado,Consumer,4,"Lapsed, low spend"
+C01143,New York,Consumer,1,No purchases
+C01144,Ontario,Consumer,5,"Lapsed, high spend"
+C01145,Georgia,Consumer,2,No purchases
+C01146,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C01147,North Carolina,Small Business,2,"Lapsed, low spend"
+C01148,California,Corporate,4,"Lapsed, low spend"
+C01149,Massachusetts,Small Business,1,No purchases
+C01150,North Carolina,Consumer,2,No purchases
+C01151,Washington,Consumer,4,No purchases
+C01152,California,Consumer,4,"Active, high spend"
+C01153,Illinois,Corporate,3,"Active, low spend"
+C01154,Ohio,Consumer,3,"Active, low spend"
+C01155,Ontario,Small Business,5,"Active, high spend"
+C01156,Massachusetts,Small Business,1,No purchases
+C01157,Unknown,Consumer,0,"Lapsed, low spend"
+C01158,Pennsylvania,Small Business,1,"Active, high spend"
+C01159,British Columbia,Consumer,5,"Lapsed, high spend"
+C01160,New York,Corporate,1,"Lapsed, low spend"
+C01161,New York,Consumer,1,"Active, low spend"
+C01162,Ontario,Consumer,5,No purchases
+C01163,California,Consumer,4,"Lapsed, low spend"
+C01164,Colorado,Consumer,4,"Lapsed, high spend"
+C01165,Michigan,Consumer,3,"Lapsed, high spend"
+C01166,Illinois,Consumer,3,"Lapsed, high spend"
+C01167,Florida,Consumer,2,"Lapsed, low spend"
+C01168,Pennsylvania,Small Business,1,"Lapsed, high spend"
+C01169,Ohio,Consumer,3,"Active, high spend"
+C01170,Illinois,Consumer,3,"Active, low spend"
+C01171,British Columbia,Consumer,5,"Lapsed, low spend"
+C01172,British Columbia,Consumer,5,"Lapsed, low spend"
+C01173,Unknown,Consumer,0,No purchases
+C01174,Pennsylvania,Consumer,1,No purchases
+C01175,California,Consumer,4,No purchases
+C01176,Massachusetts,Consumer,1,"Lapsed, high spend"
+C01177,New York,Small Business,1,"Lapsed, high spend"
+C01178,Illinois,Consumer,3,"Lapsed, high spend"
+C01179,California,Small Business,4,"Lapsed, low spend"
+C01180,Ohio,Small Business,3,No purchases
+C01181,Georgia,Consumer,2,"Lapsed, high spend"
+C01182,North Carolina,Small Business,2,No purchases
+C01183,Pennsylvania,Small Business,1,"Active, low spend"
+C01184,Georgia,Consumer,2,No purchases
+C01185,Ontario,Consumer,5,No purchases
+C01186,Ontario,Consumer,5,"Lapsed, high spend"
+C01187,Florida,Consumer,2,"Active, low spend"
+C01188,British Columbia,Small Business,5,"Lapsed, high spend"
+C01189,Washington,Consumer,4,"Lapsed, low spend"
+C01190,California,Small Business,4,"Active, low spend"
+C01191,Massachusetts,Consumer,1,"Lapsed, high spend"
+C01192,New York,Consumer,1,"Active, low spend"
+C01193,Michigan,Consumer,3,No purchases
+C01194,Massachusetts,Consumer,1,"Lapsed, high spend"
+C01195,North Carolina,Corporate,2,"Active, low spend"
+C01196,Florida,Consumer,2,"Active, high spend"
+C01197,California,Small Business,4,No purchases
+C01198,Colorado,Consumer,4,"Lapsed, high spend"
+C01199,Florida,Small Business,2,"Lapsed, high spend"
+C01200,California,Consumer,4,"Active, high spend"
+C01201,California,Small Business,4,No purchases
+C01202,Georgia,Consumer,2,No purchases
+C01203,Pennsylvania,Small Business,1,"Lapsed, high spend"
+C01204,British Columbia,Small Business,5,"Lapsed, low spend"
+C01205,Washington,Small Business,4,"Active, high spend"
+C01206,Massachusetts,Small Business,1,No purchases
+C01207,Massachusetts,Small Business,1,No purchases
+C01208,Pennsylvania,Small Business,1,"Lapsed, low spend"
+C01209,Colorado,Consumer,4,No purchases
+C01210,Florida,Consumer,2,No purchases
+C01211,Ontario,Consumer,5,"Lapsed, high spend"
+C01212,Unknown,Consumer,0,"Active, high spend"
+C01213,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C01214,New York,Consumer,1,No purchases
+C01215,Colorado,Consumer,4,No purchases
+C01216,Colorado,Small Business,4,"Lapsed, high spend"
+C01217,Colorado,Consumer,4,"Lapsed, low spend"
+C01218,Washington,Consumer,4,"Lapsed, high spend"
+C01219,New York,Consumer,1,No purchases
+C01220,Washington,Consumer,4,No purchases
+C01221,Ontario,Small Business,5,"Active, low spend"
+C01222,Ohio,Consumer,3,"Lapsed, low spend"
+C01223,Pennsylvania,Consumer,1,No purchases
+C01224,Ohio,Consumer,3,No purchases
+C01225,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C01226,Quebec,Consumer,5,No purchases
+C01227,Quebec,Consumer,5,"Lapsed, low spend"
+C01228,Colorado,Consumer,4,"Lapsed, high spend"
+C01229,Michigan,Small Business,3,"Active, high spend"
+C01230,Pennsylvania,Corporate,1,No purchases
+C01231,Pennsylvania,Consumer,1,"Active, low spend"
+C01232,Florida,Consumer,2,No purchases
+C01233,Illinois,Corporate,3,"Lapsed, low spend"
+C01234,Quebec,Consumer,5,"Active, low spend"
+C01235,Georgia,Consumer,2,"Active, high spend"
+C01236,Georgia,Small Business,2,"Lapsed, low spend"
+C01237,Massachusetts,Small Business,1,"Lapsed, high spend"
+C01238,North Carolina,Consumer,2,"Lapsed, high spend"
+C01239,Illinois,Small Business,3,"Lapsed, low spend"
+C01240,Illinois,Consumer,3,"Lapsed, low spend"
+C01241,Washington,Consumer,4,"Lapsed, low spend"
+C01242,Georgia,Consumer,2,"Active, low spend"
+C01243,British Columbia,Consumer,5,"Lapsed, low spend"
+C01244,Ontario,Consumer,5,"Active, low spend"
+C01245,Washington,Consumer,4,"Active, low spend"
+C01246,New York,Small Business,1,No purchases
+C01247,Illinois,Consumer,3,No purchases
+C01248,Florida,Consumer,2,"Active, high spend"
+C01249,Michigan,Consumer,3,"Lapsed, low spend"
+C01250,Pennsylvania,Consumer,1,No purchases
+C01251,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C01252,Colorado,Consumer,4,No purchases
+C01253,Washington,Consumer,4,"Lapsed, high spend"
+C01254,Colorado,Corporate,4,"Lapsed, high spend"
+C01255,Illinois,Consumer,3,No purchases
+C01256,Massachusetts,Small Business,1,"Active, low spend"
+C01257,California,Consumer,4,"Lapsed, high spend"
+C01258,Florida,Small Business,2,"Active, high spend"
+C01259,Florida,Small Business,2,"Active, high spend"
+C01260,British Columbia,Consumer,5,"Lapsed, high spend"
+C01261,Colorado,Consumer,4,No purchases
+C01262,Michigan,Consumer,3,"Active, low spend"
+C01263,Colorado,Small Business,4,"Active, high spend"
+C01264,Florida,Small Business,2,"Lapsed, high spend"
+C01265,Washington,Small Business,4,"Active, low spend"
+C01266,Michigan,Small Business,3,"Lapsed, low spend"
+C01267,New York,Small Business,1,No purchases
+C01268,Ontario,Small Business,5,"Lapsed, low spend"
+C01269,Illinois,Small Business,3,"Active, high spend"
+C01270,Ohio,Consumer,3,"Lapsed, low spend"
+C01271,California,Corporate,4,No purchases
+C01272,Washington,Small Business,4,"Active, low spend"
+C01273,Colorado,Corporate,4,"Lapsed, high spend"
+C01274,Michigan,Consumer,3,"Lapsed, low spend"
+C01275,Washington,Small Business,4,"Active, high spend"
+C01276,Pennsylvania,Consumer,1,"Active, low spend"
+C01277,Michigan,Small Business,3,No purchases
+C01278,North Carolina,Consumer,2,"Lapsed, low spend"
+C01279,Michigan,Consumer,3,"Lapsed, high spend"
+C01280,Illinois,Consumer,3,"Lapsed, high spend"
+C01281,Colorado,Small Business,4,No purchases
+C01282,Florida,Consumer,2,"Lapsed, low spend"
+C01283,Colorado,Corporate,4,"Lapsed, low spend"
+C01284,Ontario,Corporate,5,No purchases
+C01285,New York,Small Business,1,No purchases
+C01286,Washington,Consumer,4,"Lapsed, low spend"
+C01287,New York,Consumer,1,"Active, low spend"
+C01288,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C01289,Washington,Small Business,4,"Lapsed, low spend"
+C01290,Washington,Consumer,4,No purchases
+C01291,Quebec,Corporate,5,No purchases
+C01292,Colorado,Consumer,4,"Active, low spend"
+C01293,North Carolina,Consumer,2,No purchases
+C01294,Michigan,Small Business,3,"Lapsed, high spend"
+C01295,Washington,Small Business,4,"Active, high spend"
+C01296,Michigan,Small Business,3,"Lapsed, high spend"
+C01297,Georgia,Corporate,2,No purchases
+C01298,California,Small Business,4,"Lapsed, high spend"
+C01299,Pennsylvania,Corporate,1,"Active, high spend"
+C01300,Ontario,Consumer,5,No purchases
+C01301,Ohio,Consumer,3,"Lapsed, low spend"
+C01302,California,Consumer,4,"Lapsed, high spend"
+C01303,Washington,Consumer,4,"Active, low spend"
+C01304,Colorado,Consumer,4,"Lapsed, high spend"
+C01305,Pennsylvania,Consumer,1,No purchases
+C01306,Quebec,Small Business,5,"Lapsed, low spend"
+C01307,Pennsylvania,Corporate,1,"Lapsed, high spend"
+C01308,Illinois,Consumer,3,"Lapsed, high spend"
+C01309,Florida,Consumer,2,"Lapsed, high spend"
+C01310,Michigan,Consumer,3,No purchases
+C01311,California,Consumer,4,"Lapsed, low spend"
+C01312,Illinois,Small Business,3,"Lapsed, low spend"
+C01313,North Carolina,Consumer,2,"Lapsed, low spend"
+C01314,Illinois,Small Business,3,"Active, low spend"
+C01315,Massachusetts,Consumer,1,"Lapsed, low spend"
+C01316,Massachusetts,Consumer,1,"Active, low spend"
+C01317,Georgia,Corporate,2,"Active, low spend"
+C01318,New York,Consumer,1,"Lapsed, high spend"
+C01319,Ohio,Consumer,3,No purchases
+C01320,Washington,Consumer,4,"Lapsed, low spend"
+C01321,Florida,Corporate,2,"Active, low spend"
+C01322,British Columbia,Consumer,5,"Lapsed, high spend"
+C01323,California,Consumer,4,No purchases
+C01324,British Columbia,Consumer,5,"Lapsed, low spend"
+C01325,California,Consumer,4,No purchases
+C01326,New York,Corporate,1,"Lapsed, high spend"
+C01327,New York,Consumer,1,"Lapsed, high spend"
+C01328,North Carolina,Consumer,2,No purchases
+C01329,British Columbia,Small Business,5,"Lapsed, low spend"
+C01330,Florida,Corporate,2,"Lapsed, high spend"
+C01331,Washington,Consumer,4,"Lapsed, high spend"
+C01332,New York,Consumer,1,"Active, high spend"
+C01333,New York,Consumer,1,"Lapsed, high spend"
+C01334,North Carolina,Consumer,2,"Lapsed, high spend"
+C01335,Quebec,Consumer,5,No purchases
+C01336,New York,Consumer,1,No purchases
+C01337,North Carolina,Consumer,2,"Active, high spend"
+C01338,Georgia,Small Business,2,"Active, high spend"
+C01339,Florida,Consumer,2,"Lapsed, high spend"
+C01340,Florida,Small Business,2,"Lapsed, low spend"
+C01341,New York,Consumer,1,No purchases
+C01342,Florida,Small Business,2,"Lapsed, high spend"
+C01343,Florida,Consumer,2,"Active, high spend"
+C01344,Washington,Consumer,4,No purchases
+C01345,Colorado,Consumer,4,"Lapsed, high spend"
+C01346,Pennsylvania,Small Business,1,"Lapsed, low spend"
+C01347,Florida,Consumer,2,"Lapsed, high spend"
+C01348,Illinois,Corporate,3,No purchases
+C01349,British Columbia,Consumer,5,"Active, low spend"
+C01350,Quebec,Small Business,5,No purchases
+C01351,Quebec,Small Business,5,No purchases
+C01352,Colorado,Consumer,4,"Lapsed, low spend"
+C01353,Florida,Corporate,2,"Lapsed, low spend"
+C01354,Ontario,Consumer,5,No purchases
+C01355,Pennsylvania,Consumer,1,"Active, low spend"
+C01356,Florida,Consumer,2,"Lapsed, low spend"
+C01357,Massachusetts,Small Business,1,"Lapsed, high spend"
+C01358,Massachusetts,Consumer,1,No purchases
+C01359,North Carolina,Consumer,2,No purchases
+C01360,Georgia,Small Business,2,No purchases
+C01361,Florida,Small Business,2,"Active, low spend"
+C01362,California,Small Business,4,No purchases
+C01363,New York,Consumer,1,No purchases
+C01364,Ontario,Small Business,5,"Lapsed, low spend"
+C01365,Michigan,Corporate,3,No purchases
+C01366,New York,Consumer,1,"Lapsed, high spend"
+C01367,Washington,Small Business,4,"Lapsed, low spend"
+C01368,North Carolina,Consumer,2,"Lapsed, high spend"
+C01369,Ontario,Consumer,5,"Lapsed, high spend"
+C01370,Massachusetts,Small Business,1,"Active, high spend"
+C01371,Washington,Consumer,4,"Lapsed, low spend"
+C01372,Washington,Corporate,4,"Lapsed, high spend"
+C01373,Ohio,Small Business,3,"Lapsed, high spend"
+C01374,Colorado,Consumer,4,No purchases
+C01375,New York,Small Business,1,No purchases
+C01376,British Columbia,Consumer,5,"Active, low spend"
+C01377,New York,Small Business,1,"Lapsed, high spend"
+C01378,Massachusetts,Consumer,1,"Lapsed, low spend"
+C01379,Florida,Consumer,2,"Lapsed, low spend"
+C01380,Pennsylvania,Small Business,1,No purchases
+C01381,North Carolina,Consumer,2,"Lapsed, low spend"
+C01382,Georgia,Consumer,2,"Active, low spend"
+C01383,Georgia,Consumer,2,"Lapsed, low spend"
+C01384,Washington,Corporate,4,"Lapsed, low spend"
+C01385,Illinois,Corporate,3,No purchases
+C01386,New York,Consumer,1,No purchases
+C01387,Michigan,Consumer,3,No purchases
+C01388,Ohio,Small Business,3,"Active, high spend"
+C01389,Illinois,Consumer,3,"Lapsed, high spend"
+C01390,Florida,Consumer,2,No purchases
+C01391,Illinois,Consumer,3,"Lapsed, low spend"
+C01392,Washington,Small Business,4,"Lapsed, low spend"
+C01393,California,Corporate,4,"Lapsed, low spend"
+C01394,Massachusetts,Small Business,1,No purchases
+C01395,North Carolina,Small Business,2,No purchases
+C01396,Washington,Corporate,4,"Lapsed, high spend"
+C01397,California,Consumer,4,No purchases
+C01398,California,Consumer,4,"Lapsed, low spend"
+C01399,Ohio,Consumer,3,"Active, high spend"
+C01400,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C01401,North Carolina,Consumer,2,"Active, high spend"
+C01402,California,Consumer,4,"Lapsed, low spend"
+C01403,Michigan,Consumer,3,"Lapsed, high spend"
+C01404,Ontario,Consumer,5,"Active, low spend"
+C01405,Quebec,Small Business,5,No purchases
+C01406,Washington,Consumer,4,"Lapsed, low spend"
+C01407,Pennsylvania,Consumer,1,No purchases
+C01408,Georgia,Consumer,2,"Active, low spend"
+C01409,North Carolina,Consumer,2,No purchases
+C01410,Georgia,Consumer,2,"Lapsed, low spend"
+C01411,Washington,Corporate,4,"Lapsed, high spend"
+C01412,Illinois,Corporate,3,"Active, low spend"
+C01413,Massachusetts,Consumer,1,"Lapsed, high spend"
+C01414,Ontario,Consumer,5,"Active, low spend"
+C01415,Washington,Consumer,4,"Lapsed, low spend"
+C01416,North Carolina,Consumer,2,"Lapsed, high spend"
+C01417,Illinois,Consumer,3,No purchases
+C01418,British Columbia,Consumer,5,"Active, high spend"
+C01419,Georgia,Consumer,2,"Lapsed, high spend"
+C01420,Colorado,Consumer,4,"Active, high spend"
+C01421,Ohio,Consumer,3,No purchases
+C01422,California,Consumer,4,"Active, high spend"
+C01423,Georgia,Corporate,2,No purchases
+C01424,Pennsylvania,Corporate,1,No purchases
+C01425,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C01426,Georgia,Consumer,2,"Lapsed, high spend"
+C01427,Michigan,Small Business,3,"Lapsed, high spend"
+C01428,Quebec,Consumer,5,No purchases
+C01429,Massachusetts,Consumer,1,No purchases
+C01430,Georgia,Consumer,2,"Active, low spend"
+C01431,Colorado,Corporate,4,"Active, high spend"
+C01432,Colorado,Consumer,4,No purchases
+C01433,Quebec,Consumer,5,"Lapsed, low spend"
+C01434,British Columbia,Consumer,5,"Lapsed, low spend"
+C01435,Washington,Corporate,4,No purchases
+C01436,Colorado,Corporate,4,"Lapsed, low spend"
+C01437,Pennsylvania,Consumer,1,"Active, high spend"
+C01438,Illinois,Consumer,3,"Lapsed, high spend"
+C01439,Unknown,Consumer,0,"Active, low spend"
+C01440,Florida,Small Business,2,"Lapsed, low spend"
+C01441,Michigan,Small Business,3,"Active, low spend"
+C01442,Michigan,Consumer,3,"Lapsed, high spend"
+C01443,New York,Consumer,1,No purchases
+C01444,Florida,Consumer,2,No purchases
+C01445,Unknown,Small Business,0,"Lapsed, high spend"
+C01446,Illinois,Consumer,3,"Lapsed, low spend"
+C01447,Georgia,Consumer,2,"Active, high spend"
+C01448,Illinois,Consumer,3,"Active, high spend"
+C01449,Pennsylvania,Consumer,1,"Active, high spend"
+C01450,Colorado,Consumer,4,No purchases
+C01451,Illinois,Consumer,3,No purchases
+C01452,Illinois,Consumer,3,No purchases
+C01453,Washington,Consumer,4,"Lapsed, low spend"
+C01454,Florida,Small Business,2,"Lapsed, low spend"
+C01455,Colorado,Consumer,4,"Active, low spend"
+C01456,Washington,Small Business,4,"Active, low spend"
+C01457,Georgia,Small Business,2,No purchases
+C01458,North Carolina,Consumer,2,"Active, low spend"
+C01459,Illinois,Consumer,3,"Active, high spend"
+C01460,Illinois,Corporate,3,"Lapsed, low spend"
+C01461,Massachusetts,Consumer,1,"Lapsed, low spend"
+C01462,Ontario,Consumer,5,No purchases
+C01463,Colorado,Consumer,4,"Lapsed, low spend"
+C01464,New York,Small Business,1,No purchases
+C01465,North Carolina,Consumer,2,No purchases
+C01466,Massachusetts,Consumer,1,"Lapsed, low spend"
+C01467,Georgia,Consumer,2,No purchases
+C01468,Illinois,Consumer,3,"Lapsed, high spend"
+C01469,Colorado,Consumer,4,"Lapsed, high spend"
+C01470,Washington,Small Business,4,No purchases
+C01471,Michigan,Consumer,3,"Lapsed, high spend"
+C01472,New York,Consumer,1,"Active, low spend"
+C01473,Massachusetts,Consumer,1,"Lapsed, low spend"
+C01474,Washington,Consumer,4,"Active, low spend"
+C01475,Washington,Consumer,4,No purchases
+C01476,Michigan,Consumer,3,No purchases
+C01477,Florida,Consumer,2,"Active, low spend"
+C01478,California,Consumer,4,No purchases
+C01479,Pennsylvania,Small Business,1,"Lapsed, low spend"
+C01480,Illinois,Consumer,3,"Lapsed, low spend"
+C01481,Illinois,Small Business,3,"Active, low spend"
+C01482,Michigan,Consumer,3,No purchases
+C01483,Michigan,Consumer,3,"Lapsed, high spend"
+C01484,Michigan,Small Business,3,No purchases
+C01485,New York,Small Business,1,"Lapsed, low spend"
+C01486,Ontario,Consumer,5,"Lapsed, low spend"
+C01487,Pennsylvania,Consumer,1,"Active, high spend"
+C01488,New York,Consumer,1,No purchases
+C01489,Washington,Small Business,4,"Lapsed, high spend"
+C01490,Florida,Consumer,2,"Active, low spend"
+C01491,Florida,Consumer,2,No purchases
+C01492,Massachusetts,Consumer,1,"Active, low spend"
+C01493,Georgia,Consumer,2,"Lapsed, high spend"
+C01494,Georgia,Small Business,2,No purchases
+C01495,British Columbia,Small Business,5,"Active, high spend"
+C01496,Illinois,Consumer,3,"Lapsed, high spend"
+C01497,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C01498,Pennsylvania,Small Business,1,No purchases
+C01499,California,Consumer,4,"Lapsed, high spend"
+C01500,North Carolina,Consumer,2,"Lapsed, low spend"
+C01501,Pennsylvania,Corporate,1,"Lapsed, low spend"
+C01502,Massachusetts,Consumer,1,No purchases
+C01503,North Carolina,Consumer,2,"Lapsed, high spend"
+C01504,Ontario,Consumer,5,No purchases
+C01505,Washington,Consumer,4,No purchases
+C01506,British Columbia,Small Business,5,"Lapsed, low spend"
+C01507,Unknown,Consumer,0,"Active, low spend"
+C01508,New York,Corporate,1,No purchases
+C01509,California,Consumer,4,"Lapsed, high spend"
+C01510,New York,Small Business,1,"Lapsed, high spend"
+C01511,Michigan,Small Business,3,"Lapsed, low spend"
+C01512,Pennsylvania,Consumer,1,No purchases
+C01513,Illinois,Consumer,3,No purchases
+C01514,Pennsylvania,Consumer,1,No purchases
+C01515,Florida,Consumer,2,"Active, low spend"
+C01516,Florida,Consumer,2,No purchases
+C01517,British Columbia,Consumer,5,"Lapsed, low spend"
+C01518,Michigan,Small Business,3,"Lapsed, low spend"
+C01519,New York,Consumer,1,"Active, high spend"
+C01520,Georgia,Consumer,2,"Lapsed, high spend"
+C01521,Washington,Consumer,4,"Active, low spend"
+C01522,Illinois,Consumer,3,"Lapsed, high spend"
+C01523,British Columbia,Consumer,5,"Active, low spend"
+C01524,California,Consumer,4,"Active, high spend"
+C01525,Colorado,Consumer,4,"Lapsed, low spend"
+C01526,California,Consumer,4,"Lapsed, low spend"
+C01527,California,Consumer,4,No purchases
+C01528,California,Consumer,4,"Lapsed, low spend"
+C01529,Massachusetts,Small Business,1,"Active, low spend"
+C01530,Florida,Consumer,2,No purchases
+C01531,Colorado,Small Business,4,"Lapsed, low spend"
+C01532,Quebec,Consumer,5,"Lapsed, high spend"
+C01533,California,Consumer,4,"Lapsed, high spend"
+C01534,Massachusetts,Consumer,1,No purchases
+C01535,Massachusetts,Consumer,1,"Lapsed, low spend"
+C01536,Pennsylvania,Small Business,1,No purchases
+C01537,Michigan,Consumer,3,"Lapsed, low spend"
+C01538,Ohio,Corporate,3,"Lapsed, high spend"
+C01539,Michigan,Consumer,3,"Lapsed, low spend"
+C01540,Ohio,Small Business,3,No purchases
+C01541,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C01542,California,Consumer,4,No purchases
+C01543,Unknown,Consumer,0,"Lapsed, high spend"
+C01544,Quebec,Consumer,5,No purchases
+C01545,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C01546,Florida,Consumer,2,No purchases
+C01547,California,Small Business,4,"Active, high spend"
+C01548,New York,Consumer,1,"Active, low spend"
+C01549,Ontario,Consumer,5,"Lapsed, low spend"
+C01550,British Columbia,Consumer,5,"Lapsed, low spend"
+C01551,Florida,Consumer,2,No purchases
+C01552,Washington,Consumer,4,"Lapsed, high spend"
+C01553,Massachusetts,Consumer,1,No purchases
+C01554,British Columbia,Consumer,5,"Lapsed, low spend"
+C01555,Florida,Consumer,2,"Lapsed, low spend"
+C01556,Illinois,Consumer,3,"Lapsed, high spend"
+C01557,Massachusetts,Small Business,1,"Lapsed, low spend"
+C01558,Massachusetts,Consumer,1,No purchases
+C01559,New York,Consumer,1,"Active, low spend"
+C01560,Florida,Small Business,2,"Active, high spend"
+C01561,New York,Small Business,1,"Lapsed, low spend"
+C01562,Georgia,Consumer,2,"Active, low spend"
+C01563,Florida,Consumer,2,"Lapsed, high spend"
+C01564,Ontario,Consumer,5,"Active, low spend"
+C01565,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C01566,Michigan,Consumer,3,No purchases
+C01567,Pennsylvania,Consumer,1,"Active, high spend"
+C01568,North Carolina,Small Business,2,No purchases
+C01569,Florida,Consumer,2,"Active, high spend"
+C01570,Michigan,Consumer,3,"Lapsed, low spend"
+C01571,Illinois,Consumer,3,"Active, high spend"
+C01572,Michigan,Small Business,3,"Active, high spend"
+C01573,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C01574,Georgia,Consumer,2,"Lapsed, low spend"
+C01575,Michigan,Corporate,3,"Lapsed, low spend"
+C01576,Colorado,Corporate,4,"Lapsed, low spend"
+C01577,Colorado,Consumer,4,"Lapsed, high spend"
+C01578,New York,Consumer,1,"Lapsed, high spend"
+C01579,Unknown,Small Business,0,No purchases
+C01580,Michigan,Consumer,3,"Active, low spend"
+C01581,Michigan,Corporate,3,"Active, high spend"
+C01582,New York,Consumer,1,"Lapsed, low spend"
+C01583,Ohio,Small Business,3,No purchases
+C01584,Illinois,Consumer,3,No purchases
+C01585,Pennsylvania,Consumer,1,"Active, low spend"
+C01586,Florida,Consumer,2,"Active, high spend"
+C01587,Illinois,Small Business,3,"Active, high spend"
+C01588,California,Small Business,4,"Lapsed, low spend"
+C01589,Quebec,Consumer,5,"Lapsed, low spend"
+C01590,Michigan,Consumer,3,"Active, low spend"
+C01591,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C01592,New York,Consumer,1,No purchases
+C01593,California,Consumer,4,No purchases
+C01594,Florida,Consumer,2,"Lapsed, low spend"
+C01595,Washington,Consumer,4,No purchases
+C01596,New York,Consumer,1,"Active, high spend"
+C01597,Washington,Consumer,4,No purchases
+C01598,Illinois,Consumer,3,"Lapsed, high spend"
+C01599,Pennsylvania,Consumer,1,"Active, high spend"
+C01600,Colorado,Consumer,4,No purchases
+C01601,California,Consumer,4,"Lapsed, low spend"
+C01602,Illinois,Small Business,3,"Lapsed, low spend"
+C01603,Pennsylvania,Consumer,1,No purchases
+C01604,Ohio,Consumer,3,No purchases
+C01605,Illinois,Small Business,3,"Lapsed, high spend"
+C01606,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C01607,Georgia,Consumer,2,"Lapsed, low spend"
+C01608,Quebec,Consumer,5,"Lapsed, low spend"
+C01609,British Columbia,Consumer,5,"Active, low spend"
+C01610,New York,Consumer,1,"Lapsed, high spend"
+C01611,Colorado,Corporate,4,No purchases
+C01612,North Carolina,Consumer,2,"Lapsed, low spend"
+C01613,Illinois,Consumer,3,No purchases
+C01614,Colorado,Consumer,4,"Lapsed, low spend"
+C01615,Washington,Corporate,4,"Lapsed, low spend"
+C01616,Washington,Consumer,4,"Lapsed, low spend"
+C01617,Illinois,Consumer,3,No purchases
+C01618,New York,Consumer,1,"Active, low spend"
+C01619,Georgia,Consumer,2,"Lapsed, low spend"
+C01620,Ontario,Consumer,5,"Active, high spend"
+C01621,Quebec,Consumer,5,"Lapsed, low spend"
+C01622,Quebec,Consumer,5,"Lapsed, low spend"
+C01623,Illinois,Small Business,3,No purchases
+C01624,Massachusetts,Consumer,1,No purchases
+C01625,Georgia,Small Business,2,"Lapsed, low spend"
+C01626,Illinois,Consumer,3,"Lapsed, low spend"
+C01627,Quebec,Consumer,5,No purchases
+C01628,Ohio,Consumer,3,"Lapsed, high spend"
+C01629,Florida,Consumer,2,No purchases
+C01630,Unknown,Consumer,0,"Lapsed, high spend"
+C01631,British Columbia,Consumer,5,No purchases
+C01632,New York,Consumer,1,"Active, high spend"
+C01633,Florida,Corporate,2,No purchases
+C01634,North Carolina,Small Business,2,"Active, low spend"
+C01635,Florida,Consumer,2,"Lapsed, low spend"
+C01636,Quebec,Consumer,5,"Lapsed, high spend"
+C01637,Washington,Small Business,4,"Lapsed, low spend"
+C01638,New York,Consumer,1,No purchases
+C01639,California,Consumer,4,No purchases
+C01640,California,Consumer,4,"Lapsed, high spend"
+C01641,Illinois,Consumer,3,No purchases
+C01642,Illinois,Consumer,3,"Lapsed, high spend"
+C01643,Washington,Small Business,4,"Lapsed, high spend"
+C01644,North Carolina,Consumer,2,"Lapsed, high spend"
+C01645,California,Small Business,4,"Lapsed, low spend"
+C01646,Michigan,Consumer,3,No purchases
+C01647,Washington,Consumer,4,No purchases
+C01648,Ontario,Consumer,5,"Lapsed, low spend"
+C01649,British Columbia,Consumer,5,No purchases
+C01650,Illinois,Small Business,3,"Active, low spend"
+C01651,Florida,Consumer,2,"Lapsed, high spend"
+C01652,Colorado,Consumer,4,"Lapsed, high spend"
+C01653,Florida,Small Business,2,No purchases
+C01654,Illinois,Small Business,3,"Active, low spend"
+C01655,Massachusetts,Corporate,1,"Lapsed, high spend"
+C01656,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C01657,Colorado,Small Business,4,"Active, high spend"
+C01658,Pennsylvania,Consumer,1,"Active, low spend"
+C01659,New York,Consumer,1,"Active, low spend"
+C01660,Georgia,Consumer,2,"Lapsed, high spend"
+C01661,Georgia,Consumer,2,"Lapsed, high spend"
+C01662,California,Consumer,4,No purchases
+C01663,Ontario,Corporate,5,No purchases
+C01664,Colorado,Consumer,4,"Lapsed, high spend"
+C01665,Pennsylvania,Consumer,1,"Active, low spend"
+C01666,New York,Corporate,1,No purchases
+C01667,Quebec,Consumer,5,No purchases
+C01668,Colorado,Small Business,4,No purchases
+C01669,North Carolina,Consumer,2,"Lapsed, low spend"
+C01670,Florida,Small Business,2,No purchases
+C01671,New York,Consumer,1,No purchases
+C01672,Quebec,Consumer,5,"Active, low spend"
+C01673,Washington,Small Business,4,"Active, low spend"
+C01674,California,Small Business,4,"Lapsed, high spend"
+C01675,California,Consumer,4,No purchases
+C01676,New York,Consumer,1,"Lapsed, low spend"
+C01677,Pennsylvania,Consumer,1,"Active, high spend"
+C01678,Pennsylvania,Small Business,1,"Lapsed, low spend"
+C01679,California,Consumer,4,"Lapsed, high spend"
+C01680,Pennsylvania,Small Business,1,"Lapsed, low spend"
+C01681,Georgia,Consumer,2,"Lapsed, low spend"
+C01682,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C01683,California,Consumer,4,"Lapsed, low spend"
+C01684,Ohio,Consumer,3,No purchases
+C01685,New York,Consumer,1,No purchases
+C01686,Georgia,Consumer,2,"Lapsed, low spend"
+C01687,Michigan,Consumer,3,"Lapsed, low spend"
+C01688,Quebec,Corporate,5,No purchases
+C01689,Massachusetts,Consumer,1,No purchases
+C01690,Georgia,Consumer,2,"Lapsed, high spend"
+C01691,Massachusetts,Consumer,1,No purchases
+C01692,California,Consumer,4,"Lapsed, low spend"
+C01693,British Columbia,Consumer,5,No purchases
+C01694,Colorado,Corporate,4,"Active, high spend"
+C01695,Massachusetts,Consumer,1,"Active, high spend"
+C01696,Georgia,Consumer,2,"Lapsed, high spend"
+C01697,Massachusetts,Consumer,1,"Lapsed, low spend"
+C01698,Georgia,Corporate,2,No purchases
+C01699,North Carolina,Corporate,2,"Lapsed, high spend"
+C01700,Illinois,Consumer,3,"Lapsed, high spend"
+C01701,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C01702,Ohio,Consumer,3,"Lapsed, high spend"
+C01703,Pennsylvania,Small Business,1,No purchases
+C01704,British Columbia,Consumer,5,"Lapsed, low spend"
+C01705,North Carolina,Consumer,2,"Lapsed, low spend"
+C01706,Florida,Consumer,2,"Active, low spend"
+C01707,Florida,Small Business,2,"Lapsed, high spend"
+C01708,Illinois,Small Business,3,No purchases
+C01709,New York,Corporate,1,"Lapsed, low spend"
+C01710,New York,Consumer,1,"Lapsed, low spend"
+C01711,Ohio,Consumer,3,"Lapsed, low spend"
+C01712,Illinois,Consumer,3,"Active, low spend"
+C01713,New York,Consumer,1,"Lapsed, high spend"
+C01714,Washington,Consumer,4,"Lapsed, high spend"
+C01715,New York,Consumer,1,No purchases
+C01716,Washington,Corporate,4,"Lapsed, low spend"
+C01717,North Carolina,Consumer,2,"Lapsed, high spend"
+C01718,British Columbia,Consumer,5,"Active, high spend"
+C01719,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C01720,New York,Corporate,1,"Lapsed, high spend"
+C01721,Washington,Small Business,4,"Active, high spend"
+C01722,Georgia,Small Business,2,"Active, low spend"
+C01723,Washington,Consumer,4,"Lapsed, low spend"
+C01724,Massachusetts,Consumer,1,No purchases
+C01725,Georgia,Corporate,2,"Lapsed, low spend"
+C01726,Florida,Consumer,2,"Lapsed, low spend"
+C01727,Massachusetts,Small Business,1,"Lapsed, low spend"
+C01728,Massachusetts,Corporate,1,"Active, high spend"
+C01729,New York,Small Business,1,"Lapsed, high spend"
+C01730,Florida,Small Business,2,"Lapsed, high spend"
+C01731,Massachusetts,Small Business,1,"Lapsed, high spend"
+C01732,California,Small Business,4,"Lapsed, low spend"
+C01733,Georgia,Consumer,2,No purchases
+C01734,Washington,Consumer,4,No purchases
+C01735,Washington,Consumer,4,"Active, high spend"
+C01736,North Carolina,Consumer,2,"Active, high spend"
+C01737,British Columbia,Consumer,5,No purchases
+C01738,Quebec,Consumer,5,"Lapsed, high spend"
+C01739,British Columbia,Consumer,5,No purchases
+C01740,New York,Small Business,1,"Lapsed, low spend"
+C01741,North Carolina,Consumer,2,"Active, low spend"
+C01742,Colorado,Consumer,4,"Active, low spend"
+C01743,Illinois,Consumer,3,No purchases
+C01744,Michigan,Small Business,3,No purchases
+C01745,Quebec,Consumer,5,"Active, low spend"
+C01746,Washington,Consumer,4,No purchases
+C01747,British Columbia,Consumer,5,"Lapsed, low spend"
+C01748,Colorado,Consumer,4,"Active, high spend"
+C01749,Washington,Consumer,4,"Lapsed, low spend"
+C01750,British Columbia,Consumer,5,"Active, high spend"
+C01751,Florida,Consumer,2,No purchases
+C01752,Washington,Consumer,4,"Lapsed, high spend"
+C01753,Washington,Consumer,4,"Lapsed, low spend"
+C01754,Unknown,Small Business,0,"Active, low spend"
+C01755,Colorado,Consumer,4,"Active, high spend"
+C01756,California,Consumer,4,"Active, low spend"
+C01757,California,Small Business,4,"Active, high spend"
+C01758,Georgia,Small Business,2,No purchases
+C01759,Ontario,Consumer,5,No purchases
+C01760,Michigan,Consumer,3,"Active, low spend"
+C01761,Georgia,Corporate,2,"Lapsed, high spend"
+C01762,Washington,Consumer,4,"Lapsed, high spend"
+C01763,California,Consumer,4,No purchases
+C01764,Colorado,Small Business,4,No purchases
+C01765,British Columbia,Corporate,5,"Active, high spend"
+C01766,Ontario,Consumer,5,"Lapsed, low spend"
+C01767,California,Consumer,4,"Lapsed, low spend"
+C01768,California,Small Business,4,No purchases
+C01769,Colorado,Consumer,4,"Lapsed, low spend"
+C01770,California,Consumer,4,"Lapsed, low spend"
+C01771,Pennsylvania,Small Business,1,"Lapsed, low spend"
+C01772,Illinois,Small Business,3,"Lapsed, low spend"
+C01773,California,Small Business,4,"Lapsed, high spend"
+C01774,British Columbia,Consumer,5,"Lapsed, high spend"
+C01775,Georgia,Consumer,2,"Active, low spend"
+C01776,Washington,Small Business,4,"Lapsed, low spend"
+C01777,North Carolina,Small Business,2,No purchases
+C01778,California,Consumer,4,No purchases
+C01779,Massachusetts,Consumer,1,"Active, high spend"
+C01780,Florida,Consumer,2,"Active, low spend"
+C01781,Pennsylvania,Consumer,1,"Active, high spend"
+C01782,New York,Consumer,1,"Lapsed, low spend"
+C01783,Ohio,Small Business,3,"Active, high spend"
+C01784,North Carolina,Consumer,2,No purchases
+C01785,North Carolina,Consumer,2,No purchases
+C01786,Michigan,Small Business,3,"Lapsed, low spend"
+C01787,Colorado,Consumer,4,"Lapsed, low spend"
+C01788,North Carolina,Consumer,2,"Lapsed, low spend"
+C01789,Illinois,Consumer,3,No purchases
+C01790,Massachusetts,Consumer,1,"Active, high spend"
+C01791,Pennsylvania,Consumer,1,"Active, high spend"
+C01792,Ontario,Consumer,5,"Lapsed, high spend"
+C01793,Colorado,Consumer,4,"Lapsed, low spend"
+C01794,Massachusetts,Consumer,1,"Lapsed, low spend"
+C01795,California,Consumer,4,"Lapsed, low spend"
+C01796,Quebec,Small Business,5,No purchases
+C01797,Florida,Consumer,2,No purchases
+C01798,Massachusetts,Consumer,1,"Lapsed, high spend"
+C01799,Georgia,Consumer,2,No purchases
+C01800,British Columbia,Consumer,5,"Lapsed, low spend"
+C01801,Georgia,Corporate,2,"Lapsed, low spend"
+C01802,California,Consumer,4,"Active, high spend"
+C01803,Ohio,Consumer,3,"Lapsed, low spend"
+C01804,Georgia,Corporate,2,No purchases
+C01805,New York,Consumer,1,No purchases
+C01806,Colorado,Consumer,4,"Active, low spend"
+C01807,Ohio,Small Business,3,"Lapsed, high spend"
+C01808,Massachusetts,Consumer,1,"Lapsed, low spend"
+C01809,Unknown,Consumer,0,"Lapsed, low spend"
+C01810,New York,Small Business,1,"Active, low spend"
+C01811,British Columbia,Consumer,5,No purchases
+C01812,Georgia,Consumer,2,"Lapsed, low spend"
+C01813,New York,Consumer,1,"Lapsed, high spend"
+C01814,Ontario,Consumer,5,"Lapsed, low spend"
+C01815,Illinois,Consumer,3,"Lapsed, low spend"
+C01816,California,Consumer,4,No purchases
+C01817,New York,Consumer,1,"Lapsed, high spend"
+C01818,Pennsylvania,Corporate,1,No purchases
+C01819,Massachusetts,Consumer,1,"Lapsed, low spend"
+C01820,Michigan,Consumer,3,"Active, high spend"
+C01821,Georgia,Corporate,2,"Active, high spend"
+C01822,Pennsylvania,Small Business,1,"Active, high spend"
+C01823,New York,Consumer,1,"Active, high spend"
+C01824,California,Small Business,4,No purchases
+C01825,Washington,Consumer,4,"Active, high spend"
+C01826,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C01827,Illinois,Consumer,3,"Lapsed, low spend"
+C01828,Michigan,Corporate,3,No purchases
+C01829,California,Consumer,4,No purchases
+C01830,Pennsylvania,Small Business,1,"Lapsed, low spend"
+C01831,Florida,Consumer,2,"Lapsed, low spend"
+C01832,British Columbia,Consumer,5,No purchases
+C01833,Washington,Consumer,4,"Lapsed, high spend"
+C01834,Colorado,Small Business,4,No purchases
+C01835,Ohio,Consumer,3,"Lapsed, low spend"
+C01836,New York,Consumer,1,"Active, low spend"
+C01837,Washington,Small Business,4,"Lapsed, low spend"
+C01838,North Carolina,Consumer,2,"Lapsed, high spend"
+C01839,California,Consumer,4,"Active, low spend"
+C01840,North Carolina,Consumer,2,"Lapsed, high spend"
+C01841,British Columbia,Corporate,5,No purchases
+C01842,California,Consumer,4,"Active, low spend"
+C01843,California,Small Business,4,No purchases
+C01844,Georgia,Corporate,2,No purchases
+C01845,Michigan,Consumer,3,"Lapsed, low spend"
+C01846,North Carolina,Corporate,2,"Lapsed, high spend"
+C01847,Pennsylvania,Corporate,1,"Lapsed, high spend"
+C01848,Colorado,Consumer,4,"Active, high spend"
+C01849,Michigan,Consumer,3,"Lapsed, high spend"
+C01850,Colorado,Small Business,4,"Lapsed, low spend"
+C01851,Washington,Small Business,4,"Active, high spend"
+C01852,Massachusetts,Consumer,1,"Active, high spend"
+C01853,New York,Consumer,1,"Lapsed, high spend"
+C01854,British Columbia,Consumer,5,No purchases
+C01855,Pennsylvania,Consumer,1,"Active, low spend"
+C01856,Pennsylvania,Small Business,1,"Active, high spend"
+C01857,Pennsylvania,Consumer,1,No purchases
+C01858,Colorado,Consumer,4,"Active, low spend"
+C01859,Ontario,Corporate,5,"Active, high spend"
+C01860,Florida,Consumer,2,"Lapsed, low spend"
+C01861,California,Small Business,4,"Lapsed, high spend"
+C01862,Washington,Consumer,4,"Lapsed, high spend"
+C01863,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C01864,Michigan,Consumer,3,"Lapsed, low spend"
+C01865,British Columbia,Corporate,5,"Lapsed, low spend"
+C01866,New York,Small Business,1,"Lapsed, high spend"
+C01867,British Columbia,Small Business,5,"Lapsed, high spend"
+C01868,Florida,Consumer,2,"Lapsed, low spend"
+C01869,Illinois,Consumer,3,No purchases
+C01870,British Columbia,Consumer,5,"Lapsed, low spend"
+C01871,Florida,Consumer,2,No purchases
+C01872,Georgia,Consumer,2,No purchases
+C01873,New York,Small Business,1,"Lapsed, high spend"
+C01874,Florida,Small Business,2,"Lapsed, high spend"
+C01875,Illinois,Consumer,3,"Active, low spend"
+C01876,Massachusetts,Corporate,1,"Active, high spend"
+C01877,Ohio,Consumer,3,"Lapsed, high spend"
+C01878,California,Small Business,4,"Lapsed, high spend"
+C01879,Colorado,Consumer,4,"Lapsed, high spend"
+C01880,Colorado,Consumer,4,No purchases
+C01881,California,Small Business,4,No purchases
+C01882,New York,Consumer,1,No purchases
+C01883,California,Consumer,4,"Lapsed, low spend"
+C01884,Pennsylvania,Consumer,1,"Active, low spend"
+C01885,California,Consumer,4,No purchases
+C01886,North Carolina,Consumer,2,"Active, high spend"
+C01887,Ontario,Consumer,5,"Lapsed, low spend"
+C01888,California,Corporate,4,No purchases
+C01889,Washington,Consumer,4,"Active, high spend"
+C01890,Illinois,Corporate,3,No purchases
+C01891,California,Consumer,4,No purchases
+C01892,California,Consumer,4,No purchases
+C01893,Colorado,Corporate,4,No purchases
+C01894,Colorado,Consumer,4,"Lapsed, low spend"
+C01895,Unknown,Consumer,0,"Lapsed, low spend"
+C01896,California,Small Business,4,No purchases
+C01897,Washington,Consumer,4,"Lapsed, low spend"
+C01898,North Carolina,Consumer,2,No purchases
+C01899,Illinois,Small Business,3,"Lapsed, low spend"
+C01900,Michigan,Consumer,3,"Active, low spend"
+C01901,Washington,Small Business,4,"Lapsed, low spend"
+C01902,North Carolina,Consumer,2,"Active, low spend"
+C01903,Michigan,Consumer,3,No purchases
+C01904,North Carolina,Consumer,2,"Active, low spend"
+C01905,Pennsylvania,Small Business,1,No purchases
+C01906,California,Consumer,4,"Lapsed, high spend"
+C01907,Florida,Small Business,2,"Lapsed, low spend"
+C01908,Illinois,Consumer,3,No purchases
+C01909,Michigan,Consumer,3,No purchases
+C01910,British Columbia,Consumer,5,"Lapsed, low spend"
+C01911,North Carolina,Corporate,2,No purchases
+C01912,Pennsylvania,Small Business,1,"Active, high spend"
+C01913,Ohio,Small Business,3,"Lapsed, low spend"
+C01914,Washington,Consumer,4,"Lapsed, low spend"
+C01915,Michigan,Small Business,3,No purchases
+C01916,Michigan,Small Business,3,"Lapsed, high spend"
+C01917,Massachusetts,Consumer,1,"Lapsed, high spend"
+C01918,Illinois,Consumer,3,"Active, high spend"
+C01919,Colorado,Consumer,4,"Active, high spend"
+C01920,North Carolina,Consumer,2,"Active, high spend"
+C01921,Illinois,Consumer,3,"Lapsed, high spend"
+C01922,North Carolina,Small Business,2,No purchases
+C01923,Florida,Consumer,2,"Lapsed, low spend"
+C01924,Ohio,Consumer,3,No purchases
+C01925,Colorado,Consumer,4,No purchases
+C01926,Washington,Consumer,4,"Active, high spend"
+C01927,Washington,Small Business,4,"Lapsed, low spend"
+C01928,Georgia,Consumer,2,"Lapsed, high spend"
+C01929,Quebec,Corporate,5,No purchases
+C01930,Michigan,Small Business,3,No purchases
+C01931,Washington,Corporate,4,"Lapsed, low spend"
+C01932,Washington,Consumer,4,No purchases
+C01933,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C01934,Washington,Consumer,4,"Active, high spend"
+C01935,California,Consumer,4,"Lapsed, high spend"
+C01936,North Carolina,Small Business,2,"Active, high spend"
+C01937,Washington,Small Business,4,"Lapsed, low spend"
+C01938,New York,Consumer,1,"Lapsed, low spend"
+C01939,British Columbia,Small Business,5,"Active, high spend"
+C01940,Illinois,Corporate,3,"Active, high spend"
+C01941,Washington,Small Business,4,No purchases
+C01942,California,Consumer,4,"Lapsed, high spend"
+C01943,California,Consumer,4,"Lapsed, low spend"
+C01944,Florida,Consumer,2,"Lapsed, low spend"
+C01945,British Columbia,Consumer,5,"Active, low spend"
+C01946,Illinois,Small Business,3,"Active, low spend"
+C01947,British Columbia,Small Business,5,"Lapsed, high spend"
+C01948,Massachusetts,Small Business,1,"Lapsed, high spend"
+C01949,Pennsylvania,Consumer,1,No purchases
+C01950,Pennsylvania,Small Business,1,No purchases
+C01951,Michigan,Consumer,3,"Lapsed, low spend"
+C01952,Quebec,Consumer,5,No purchases
+C01953,Washington,Small Business,4,"Active, high spend"
+C01954,Florida,Consumer,2,"Active, high spend"
+C01955,Ohio,Corporate,3,"Lapsed, low spend"
+C01956,Pennsylvania,Small Business,1,No purchases
+C01957,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C01958,Florida,Small Business,2,"Active, low spend"
+C01959,Illinois,Small Business,3,"Active, high spend"
+C01960,Quebec,Small Business,5,"Lapsed, low spend"
+C01961,Washington,Consumer,4,"Active, high spend"
+C01962,British Columbia,Consumer,5,"Lapsed, high spend"
+C01963,New York,Consumer,1,"Lapsed, low spend"
+C01964,North Carolina,Consumer,2,"Lapsed, high spend"
+C01965,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C01966,Massachusetts,Consumer,1,"Lapsed, low spend"
+C01967,Illinois,Small Business,3,"Active, high spend"
+C01968,Florida,Consumer,2,No purchases
+C01969,California,Consumer,4,No purchases
+C01970,Georgia,Consumer,2,"Active, high spend"
+C01971,Massachusetts,Consumer,1,No purchases
+C01972,New York,Small Business,1,"Lapsed, low spend"
+C01973,Massachusetts,Consumer,1,"Active, low spend"
+C01974,Florida,Consumer,2,"Active, high spend"
+C01975,Michigan,Small Business,3,"Active, high spend"
+C01976,Michigan,Small Business,3,No purchases
+C01977,Washington,Small Business,4,"Active, low spend"
+C01978,Georgia,Small Business,2,"Active, high spend"
+C01979,Ohio,Small Business,3,"Lapsed, low spend"
+C01980,Pennsylvania,Small Business,1,"Active, low spend"
+C01981,New York,Consumer,1,"Lapsed, low spend"
+C01982,Washington,Consumer,4,"Lapsed, low spend"
+C01983,California,Consumer,4,"Active, low spend"
+C01984,Georgia,Small Business,2,"Lapsed, low spend"
+C01985,Massachusetts,Consumer,1,No purchases
+C01986,Pennsylvania,Consumer,1,"Active, high spend"
+C01987,New York,Corporate,1,"Active, high spend"
+C01988,British Columbia,Consumer,5,No purchases
+C01989,Washington,Consumer,4,"Lapsed, high spend"
+C01990,Washington,Consumer,4,No purchases
+C01991,Massachusetts,Consumer,1,"Active, low spend"
+C01992,Colorado,Consumer,4,"Lapsed, low spend"
+C01993,Massachusetts,Consumer,1,"Lapsed, high spend"
+C01994,Massachusetts,Consumer,1,No purchases
+C01995,North Carolina,Consumer,2,No purchases
+C01996,Ontario,Small Business,5,"Lapsed, high spend"
+C01997,Colorado,Small Business,4,No purchases
+C01998,California,Consumer,4,"Lapsed, high spend"
+C01999,Massachusetts,Consumer,1,"Active, low spend"
+C02000,Florida,Small Business,2,"Lapsed, high spend"
+C02001,Ohio,Corporate,3,"Lapsed, high spend"
+C02002,Michigan,Consumer,3,"Lapsed, high spend"
+C02003,North Carolina,Consumer,2,"Lapsed, low spend"
+C02004,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C02005,Colorado,Small Business,4,"Lapsed, high spend"
+C02006,Colorado,Consumer,4,"Active, low spend"
+C02007,Massachusetts,Consumer,1,"Lapsed, high spend"
+C02008,Washington,Consumer,4,"Lapsed, low spend"
+C02009,Massachusetts,Consumer,1,"Lapsed, low spend"
+C02010,Michigan,Consumer,3,"Lapsed, low spend"
+C02011,British Columbia,Small Business,5,No purchases
+C02012,California,Consumer,4,No purchases
+C02013,Massachusetts,Consumer,1,"Lapsed, low spend"
+C02014,California,Consumer,4,"Lapsed, low spend"
+C02015,Ontario,Consumer,5,"Lapsed, low spend"
+C02016,Massachusetts,Consumer,1,"Lapsed, low spend"
+C02017,Quebec,Consumer,5,"Lapsed, high spend"
+C02018,Colorado,Small Business,4,"Lapsed, low spend"
+C02019,Florida,Small Business,2,"Active, high spend"
+C02020,Ontario,Corporate,5,"Lapsed, high spend"
+C02021,Georgia,Consumer,2,"Active, low spend"
+C02022,New York,Corporate,1,"Active, high spend"
+C02023,Georgia,Consumer,2,"Lapsed, low spend"
+C02024,British Columbia,Consumer,5,"Lapsed, low spend"
+C02025,Colorado,Small Business,4,"Lapsed, high spend"
+C02026,Massachusetts,Consumer,1,"Lapsed, high spend"
+C02027,Florida,Corporate,2,No purchases
+C02028,Colorado,Consumer,4,No purchases
+C02029,Massachusetts,Small Business,1,"Active, low spend"
+C02030,Michigan,Small Business,3,"Active, low spend"
+C02031,Pennsylvania,Small Business,1,"Lapsed, low spend"
+C02032,Washington,Consumer,4,"Lapsed, low spend"
+C02033,Washington,Small Business,4,"Lapsed, high spend"
+C02034,Pennsylvania,Corporate,1,No purchases
+C02035,New York,Small Business,1,"Active, low spend"
+C02036,Illinois,Consumer,3,"Lapsed, high spend"
+C02037,Washington,Consumer,4,"Active, high spend"
+C02038,Massachusetts,Small Business,1,No purchases
+C02039,Colorado,Consumer,4,"Active, high spend"
+C02040,California,Consumer,4,"Lapsed, low spend"
+C02041,Massachusetts,Corporate,1,"Active, high spend"
+C02042,Washington,Consumer,4,"Lapsed, low spend"
+C02043,Colorado,Consumer,4,"Active, low spend"
+C02044,North Carolina,Consumer,2,"Lapsed, high spend"
+C02045,Florida,Consumer,2,"Active, low spend"
+C02046,Washington,Small Business,4,No purchases
+C02047,Illinois,Small Business,3,No purchases
+C02048,British Columbia,Small Business,5,"Lapsed, low spend"
+C02049,Washington,Small Business,4,"Lapsed, low spend"
+C02050,Colorado,Small Business,4,"Lapsed, high spend"
+C02051,Georgia,Consumer,2,"Lapsed, low spend"
+C02052,Quebec,Corporate,5,"Active, high spend"
+C02053,Ohio,Consumer,3,No purchases
+C02054,Quebec,Small Business,5,No purchases
+C02055,Ontario,Consumer,5,"Lapsed, low spend"
+C02056,Washington,Small Business,4,"Active, high spend"
+C02057,California,Consumer,4,"Active, low spend"
+C02058,Quebec,Consumer,5,"Lapsed, high spend"
+C02059,Colorado,Small Business,4,"Active, low spend"
+C02060,Massachusetts,Consumer,1,"Lapsed, low spend"
+C02061,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C02062,Quebec,Corporate,5,"Active, low spend"
+C02063,Pennsylvania,Consumer,1,No purchases
+C02064,Colorado,Consumer,4,"Active, low spend"
+C02065,Colorado,Consumer,4,"Lapsed, low spend"
+C02066,Florida,Consumer,2,"Lapsed, high spend"
+C02067,Georgia,Consumer,2,"Lapsed, high spend"
+C02068,Ohio,Small Business,3,No purchases
+C02069,Colorado,Small Business,4,"Active, high spend"
+C02070,North Carolina,Consumer,2,No purchases
+C02071,Illinois,Consumer,3,"Lapsed, low spend"
+C02072,New York,Consumer,1,"Lapsed, high spend"
+C02073,Massachusetts,Consumer,1,"Lapsed, low spend"
+C02074,Massachusetts,Consumer,1,No purchases
+C02075,Quebec,Consumer,5,"Lapsed, high spend"
+C02076,Ohio,Small Business,3,"Lapsed, high spend"
+C02077,Pennsylvania,Consumer,1,"Active, low spend"
+C02078,Ohio,Small Business,3,"Lapsed, low spend"
+C02079,New York,Consumer,1,"Lapsed, high spend"
+C02080,Illinois,Consumer,3,"Lapsed, high spend"
+C02081,Ohio,Small Business,3,"Active, low spend"
+C02082,Colorado,Consumer,4,"Active, high spend"
+C02083,Ohio,Consumer,3,"Lapsed, low spend"
+C02084,New York,Consumer,1,"Lapsed, low spend"
+C02085,British Columbia,Consumer,5,No purchases
+C02086,Colorado,Consumer,4,"Lapsed, low spend"
+C02087,Florida,Corporate,2,"Active, high spend"
+C02088,Michigan,Small Business,3,"Lapsed, low spend"
+C02089,Florida,Consumer,2,No purchases
+C02090,Pennsylvania,Consumer,1,No purchases
+C02091,Colorado,Corporate,4,No purchases
+C02092,Massachusetts,Small Business,1,No purchases
+C02093,British Columbia,Consumer,5,"Lapsed, high spend"
+C02094,Pennsylvania,Consumer,1,No purchases
+C02095,Florida,Consumer,2,"Lapsed, low spend"
+C02096,Michigan,Consumer,3,No purchases
+C02097,California,Small Business,4,"Lapsed, low spend"
+C02098,Illinois,Consumer,3,No purchases
+C02099,Colorado,Consumer,4,No purchases
+C02100,Ohio,Consumer,3,"Lapsed, high spend"
+C02101,North Carolina,Small Business,2,"Active, low spend"
+C02102,Colorado,Consumer,4,"Lapsed, low spend"
+C02103,Washington,Corporate,4,No purchases
+C02104,New York,Corporate,1,"Lapsed, high spend"
+C02105,California,Small Business,4,"Lapsed, high spend"
+C02106,Quebec,Consumer,5,"Active, low spend"
+C02107,Washington,Small Business,4,No purchases
+C02108,New York,Small Business,1,"Lapsed, low spend"
+C02109,Pennsylvania,Small Business,1,No purchases
+C02110,Georgia,Corporate,2,"Lapsed, low spend"
+C02111,Illinois,Corporate,3,"Lapsed, low spend"
+C02112,New York,Consumer,1,"Lapsed, low spend"
+C02113,Ontario,Consumer,5,"Lapsed, low spend"
+C02114,Pennsylvania,Consumer,1,No purchases
+C02115,Florida,Consumer,2,"Lapsed, high spend"
+C02116,New York,Consumer,1,No purchases
+C02117,Washington,Consumer,4,"Lapsed, high spend"
+C02118,Florida,Small Business,2,No purchases
+C02119,Ohio,Small Business,3,"Active, low spend"
+C02120,Ohio,Corporate,3,No purchases
+C02121,Michigan,Small Business,3,"Lapsed, low spend"
+C02122,Colorado,Consumer,4,"Lapsed, high spend"
+C02123,Michigan,Small Business,3,"Lapsed, low spend"
+C02124,California,Small Business,4,"Lapsed, high spend"
+C02125,Pennsylvania,Small Business,1,"Lapsed, low spend"
+C02126,California,Consumer,4,"Lapsed, high spend"
+C02127,New York,Consumer,1,"Lapsed, low spend"
+C02128,New York,Consumer,1,"Lapsed, low spend"
+C02129,Massachusetts,Consumer,1,No purchases
+C02130,New York,Consumer,1,"Lapsed, low spend"
+C02131,Colorado,Consumer,4,"Lapsed, high spend"
+C02132,Ohio,Consumer,3,"Lapsed, high spend"
+C02133,New York,Corporate,1,"Lapsed, low spend"
+C02134,California,Consumer,4,"Lapsed, low spend"
+C02135,Michigan,Small Business,3,"Lapsed, low spend"
+C02136,North Carolina,Small Business,2,No purchases
+C02137,Washington,Consumer,4,"Lapsed, low spend"
+C02138,New York,Consumer,1,"Active, low spend"
+C02139,Quebec,Consumer,5,No purchases
+C02140,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C02141,Massachusetts,Small Business,1,"Lapsed, high spend"
+C02142,Florida,Consumer,2,"Active, low spend"
+C02143,Florida,Consumer,2,"Lapsed, high spend"
+C02144,Pennsylvania,Small Business,1,No purchases
+C02145,Georgia,Consumer,2,"Lapsed, low spend"
+C02146,Ohio,Consumer,3,"Lapsed, high spend"
+C02147,Florida,Corporate,2,"Lapsed, high spend"
+C02148,New York,Consumer,1,No purchases
+C02149,North Carolina,Consumer,2,"Active, high spend"
+C02150,Florida,Consumer,2,"Active, high spend"
+C02151,Michigan,Small Business,3,"Lapsed, low spend"
+C02152,Washington,Consumer,4,"Active, high spend"
+C02153,New York,Consumer,1,"Lapsed, high spend"
+C02154,Washington,Consumer,4,"Lapsed, high spend"
+C02155,Ohio,Consumer,3,"Lapsed, high spend"
+C02156,Washington,Consumer,4,"Lapsed, low spend"
+C02157,Colorado,Corporate,4,No purchases
+C02158,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C02159,Pennsylvania,Corporate,1,No purchases
+C02160,California,Consumer,4,No purchases
+C02161,New York,Small Business,1,No purchases
+C02162,Pennsylvania,Consumer,1,No purchases
+C02163,Massachusetts,Consumer,1,No purchases
+C02164,Ontario,Consumer,5,"Lapsed, high spend"
+C02165,Ohio,Consumer,3,"Lapsed, low spend"
+C02166,California,Small Business,4,"Lapsed, low spend"
+C02167,Quebec,Consumer,5,"Lapsed, low spend"
+C02168,Florida,Consumer,2,"Active, low spend"
+C02169,California,Consumer,4,"Lapsed, low spend"
+C02170,Ohio,Consumer,3,"Active, low spend"
+C02171,Florida,Small Business,2,"Lapsed, low spend"
+C02172,New York,Small Business,1,"Lapsed, low spend"
+C02173,Georgia,Consumer,2,No purchases
+C02174,Ontario,Consumer,5,"Lapsed, low spend"
+C02175,Illinois,Consumer,3,"Lapsed, high spend"
+C02176,Georgia,Corporate,2,"Lapsed, high spend"
+C02177,Quebec,Corporate,5,"Active, high spend"
+C02178,New York,Small Business,1,"Active, low spend"
+C02179,Massachusetts,Consumer,1,No purchases
+C02180,Ohio,Corporate,3,No purchases
+C02181,North Carolina,Consumer,2,"Active, high spend"
+C02182,California,Consumer,4,"Lapsed, high spend"
+C02183,Pennsylvania,Corporate,1,"Lapsed, low spend"
+C02184,Illinois,Consumer,3,"Lapsed, low spend"
+C02185,Washington,Consumer,4,"Lapsed, low spend"
+C02186,Quebec,Small Business,5,"Lapsed, low spend"
+C02187,Illinois,Consumer,3,No purchases
+C02188,Michigan,Small Business,3,"Active, high spend"
+C02189,Ontario,Consumer,5,No purchases
+C02190,North Carolina,Consumer,2,"Lapsed, low spend"
+C02191,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C02192,Colorado,Small Business,4,"Active, high spend"
+C02193,Illinois,Consumer,3,"Lapsed, low spend"
+C02194,Colorado,Consumer,4,No purchases
+C02195,North Carolina,Consumer,2,"Lapsed, high spend"
+C02196,Unknown,Corporate,0,"Lapsed, high spend"
+C02197,Washington,Consumer,4,No purchases
+C02198,Georgia,Consumer,2,"Lapsed, low spend"
+C02199,New York,Small Business,1,No purchases
+C02200,Michigan,Small Business,3,No purchases
+C02201,Florida,Corporate,2,"Lapsed, high spend"
+C02202,Colorado,Corporate,4,"Lapsed, low spend"
+C02203,Washington,Consumer,4,"Active, low spend"
+C02204,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C02205,Washington,Small Business,4,"Lapsed, high spend"
+C02206,New York,Small Business,1,"Lapsed, low spend"
+C02207,British Columbia,Consumer,5,"Active, low spend"
+C02208,Washington,Consumer,4,"Lapsed, high spend"
+C02209,Colorado,Consumer,4,"Active, high spend"
+C02210,Ontario,Small Business,5,"Lapsed, low spend"
+C02211,Ontario,Small Business,5,"Active, high spend"
+C02212,Quebec,Small Business,5,No purchases
+C02213,Pennsylvania,Consumer,1,"Active, low spend"
+C02214,New York,Consumer,1,"Lapsed, high spend"
+C02215,North Carolina,Small Business,2,"Lapsed, low spend"
+C02216,Georgia,Consumer,2,"Lapsed, high spend"
+C02217,Ontario,Corporate,5,"Active, high spend"
+C02218,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C02219,California,Consumer,4,"Active, low spend"
+C02220,Quebec,Consumer,5,"Active, high spend"
+C02221,New York,Small Business,1,"Lapsed, high spend"
+C02222,Massachusetts,Small Business,1,No purchases
+C02223,New York,Consumer,1,"Active, high spend"
+C02224,Massachusetts,Small Business,1,"Lapsed, high spend"
+C02225,Georgia,Corporate,2,"Lapsed, high spend"
+C02226,North Carolina,Consumer,2,"Lapsed, high spend"
+C02227,Michigan,Small Business,3,"Lapsed, low spend"
+C02228,New York,Small Business,1,"Active, low spend"
+C02229,Massachusetts,Consumer,1,"Lapsed, low spend"
+C02230,California,Consumer,4,"Lapsed, low spend"
+C02231,Washington,Consumer,4,No purchases
+C02232,Ontario,Consumer,5,"Lapsed, low spend"
+C02233,Washington,Consumer,4,"Lapsed, high spend"
+C02234,Quebec,Consumer,5,"Lapsed, low spend"
+C02235,Unknown,Consumer,0,"Lapsed, low spend"
+C02236,Washington,Small Business,4,"Active, low spend"
+C02237,North Carolina,Consumer,2,"Active, low spend"
+C02238,Massachusetts,Consumer,1,"Lapsed, low spend"
+C02239,North Carolina,Consumer,2,"Lapsed, low spend"
+C02240,Florida,Small Business,2,No purchases
+C02241,Michigan,Small Business,3,No purchases
+C02242,California,Small Business,4,"Lapsed, low spend"
+C02243,California,Small Business,4,"Lapsed, low spend"
+C02244,Illinois,Consumer,3,"Active, low spend"
+C02245,California,Consumer,4,No purchases
+C02246,Ohio,Small Business,3,"Lapsed, high spend"
+C02247,California,Consumer,4,"Lapsed, high spend"
+C02248,Unknown,Corporate,0,"Lapsed, high spend"
+C02249,Georgia,Consumer,2,"Active, high spend"
+C02250,Ohio,Consumer,3,"Lapsed, low spend"
+C02251,Washington,Consumer,4,No purchases
+C02252,North Carolina,Consumer,2,No purchases
+C02253,Georgia,Corporate,2,"Active, low spend"
+C02254,Ohio,Small Business,3,"Active, low spend"
+C02255,California,Consumer,4,No purchases
+C02256,Illinois,Consumer,3,"Active, high spend"
+C02257,Pennsylvania,Small Business,1,"Active, low spend"
+C02258,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C02259,Washington,Consumer,4,No purchases
+C02260,Washington,Small Business,4,"Lapsed, high spend"
+C02261,Quebec,Small Business,5,"Lapsed, low spend"
+C02262,Illinois,Consumer,3,"Lapsed, low spend"
+C02263,Ohio,Consumer,3,"Lapsed, high spend"
+C02264,New York,Small Business,1,"Lapsed, high spend"
+C02265,California,Consumer,4,"Lapsed, high spend"
+C02266,California,Consumer,4,"Active, high spend"
+C02267,North Carolina,Consumer,2,"Lapsed, low spend"
+C02268,Michigan,Consumer,3,"Lapsed, high spend"
+C02269,Pennsylvania,Small Business,1,"Lapsed, high spend"
+C02270,Washington,Corporate,4,"Lapsed, high spend"
+C02271,Georgia,Consumer,2,"Lapsed, low spend"
+C02272,Massachusetts,Consumer,1,"Lapsed, low spend"
+C02273,Pennsylvania,Consumer,1,"Active, high spend"
+C02274,Florida,Small Business,2,"Active, high spend"
+C02275,Colorado,Small Business,4,"Active, high spend"
+C02276,Ohio,Consumer,3,"Active, low spend"
+C02277,Illinois,Corporate,3,No purchases
+C02278,Washington,Consumer,4,"Lapsed, low spend"
+C02279,Washington,Small Business,4,No purchases
+C02280,California,Small Business,4,No purchases
+C02281,Massachusetts,Consumer,1,"Active, low spend"
+C02282,Washington,Small Business,4,"Lapsed, high spend"
+C02283,Washington,Consumer,4,"Active, low spend"
+C02284,Massachusetts,Corporate,1,"Active, high spend"
+C02285,Quebec,Consumer,5,"Active, high spend"
+C02286,California,Consumer,4,"Active, high spend"
+C02287,New York,Small Business,1,"Lapsed, low spend"
+C02288,New York,Consumer,1,"Lapsed, low spend"
+C02289,Colorado,Small Business,4,"Lapsed, high spend"
+C02290,Illinois,Consumer,3,"Lapsed, low spend"
+C02291,Ohio,Small Business,3,No purchases
+C02292,Washington,Consumer,4,No purchases
+C02293,New York,Corporate,1,"Lapsed, low spend"
+C02294,Quebec,Consumer,5,"Lapsed, high spend"
+C02295,North Carolina,Consumer,2,"Active, low spend"
+C02296,Massachusetts,Consumer,1,"Active, high spend"
+C02297,Illinois,Small Business,3,No purchases
+C02298,Colorado,Small Business,4,No purchases
+C02299,Massachusetts,Consumer,1,"Lapsed, high spend"
+C02300,Florida,Consumer,2,"Lapsed, low spend"
+C02301,North Carolina,Consumer,2,"Active, low spend"
+C02302,Washington,Corporate,4,No purchases
+C02303,Michigan,Consumer,3,No purchases
+C02304,Ontario,Consumer,5,"Lapsed, low spend"
+C02305,Colorado,Corporate,4,"Lapsed, low spend"
+C02306,Colorado,Consumer,4,"Lapsed, low spend"
+C02307,Michigan,Consumer,3,No purchases
+C02308,Pennsylvania,Consumer,1,No purchases
+C02309,New York,Small Business,1,"Lapsed, low spend"
+C02310,Illinois,Small Business,3,"Lapsed, high spend"
+C02311,Ohio,Small Business,3,"Lapsed, high spend"
+C02312,Massachusetts,Consumer,1,No purchases
+C02313,Florida,Small Business,2,No purchases
+C02314,Michigan,Consumer,3,"Lapsed, low spend"
+C02315,Georgia,Small Business,2,"Lapsed, high spend"
+C02316,Ohio,Small Business,3,No purchases
+C02317,Ohio,Consumer,3,"Active, low spend"
+C02318,Massachusetts,Consumer,1,"Lapsed, high spend"
+C02319,Massachusetts,Small Business,1,"Lapsed, low spend"
+C02320,Washington,Consumer,4,"Lapsed, high spend"
+C02321,North Carolina,Small Business,2,"Active, high spend"
+C02322,Florida,Consumer,2,No purchases
+C02323,New York,Consumer,1,"Lapsed, high spend"
+C02324,British Columbia,Consumer,5,No purchases
+C02325,Massachusetts,Corporate,1,"Lapsed, high spend"
+C02326,Pennsylvania,Small Business,1,"Lapsed, high spend"
+C02327,Illinois,Corporate,3,No purchases
+C02328,North Carolina,Corporate,2,"Active, high spend"
+C02329,Massachusetts,Consumer,1,"Lapsed, low spend"
+C02330,Georgia,Consumer,2,No purchases
+C02331,Washington,Consumer,4,"Lapsed, high spend"
+C02332,Illinois,Consumer,3,"Lapsed, low spend"
+C02333,California,Consumer,4,"Lapsed, low spend"
+C02334,Illinois,Small Business,3,"Lapsed, low spend"
+C02335,British Columbia,Consumer,5,No purchases
+C02336,North Carolina,Consumer,2,"Lapsed, low spend"
+C02337,Colorado,Small Business,4,No purchases
+C02338,Colorado,Consumer,4,No purchases
+C02339,British Columbia,Small Business,5,"Lapsed, low spend"
+C02340,Washington,Small Business,4,"Lapsed, low spend"
+C02341,California,Consumer,4,"Active, low spend"
+C02342,Colorado,Consumer,4,No purchases
+C02343,Ohio,Corporate,3,"Lapsed, high spend"
+C02344,British Columbia,Small Business,5,No purchases
+C02345,California,Consumer,4,"Lapsed, low spend"
+C02346,North Carolina,Consumer,2,"Active, high spend"
+C02347,Washington,Small Business,4,"Active, low spend"
+C02348,Michigan,Small Business,3,No purchases
+C02349,Colorado,Small Business,4,"Active, low spend"
+C02350,Massachusetts,Consumer,1,"Lapsed, low spend"
+C02351,Michigan,Consumer,3,No purchases
+C02352,Massachusetts,Small Business,1,"Lapsed, high spend"
+C02353,Massachusetts,Consumer,1,"Lapsed, high spend"
+C02354,Colorado,Consumer,4,"Lapsed, high spend"
+C02355,Quebec,Consumer,5,"Active, low spend"
+C02356,California,Small Business,4,"Active, low spend"
+C02357,Florida,Small Business,2,No purchases
+C02358,Georgia,Consumer,2,"Lapsed, high spend"
+C02359,Illinois,Consumer,3,"Lapsed, low spend"
+C02360,Ontario,Consumer,5,"Active, high spend"
+C02361,British Columbia,Consumer,5,"Lapsed, low spend"
+C02362,Colorado,Consumer,4,"Lapsed, low spend"
+C02363,Illinois,Consumer,3,No purchases
+C02364,Quebec,Consumer,5,No purchases
+C02365,California,Small Business,4,"Active, high spend"
+C02366,Florida,Consumer,2,"Active, low spend"
+C02367,British Columbia,Consumer,5,"Active, high spend"
+C02368,North Carolina,Consumer,2,No purchases
+C02369,California,Small Business,4,"Lapsed, high spend"
+C02370,California,Corporate,4,"Lapsed, high spend"
+C02371,Pennsylvania,Small Business,1,"Lapsed, high spend"
+C02372,Illinois,Consumer,3,"Active, high spend"
+C02373,Massachusetts,Small Business,1,"Active, high spend"
+C02374,California,Consumer,4,"Active, low spend"
+C02375,Ontario,Consumer,5,No purchases
+C02376,Georgia,Consumer,2,"Lapsed, low spend"
+C02377,Florida,Consumer,2,"Lapsed, low spend"
+C02378,Pennsylvania,Consumer,1,"Active, high spend"
+C02379,Quebec,Consumer,5,"Lapsed, high spend"
+C02380,Georgia,Consumer,2,"Lapsed, high spend"
+C02381,Pennsylvania,Corporate,1,"Lapsed, high spend"
+C02382,Pennsylvania,Consumer,1,No purchases
+C02383,Florida,Consumer,2,No purchases
+C02384,New York,Small Business,1,"Lapsed, low spend"
+C02385,Unknown,Small Business,0,"Lapsed, low spend"
+C02386,Michigan,Consumer,3,"Lapsed, low spend"
+C02387,New York,Small Business,1,"Lapsed, low spend"
+C02388,Washington,Consumer,4,No purchases
+C02389,Massachusetts,Consumer,1,No purchases
+C02390,Pennsylvania,Small Business,1,"Lapsed, high spend"
+C02391,New York,Consumer,1,"Active, high spend"
+C02392,Washington,Consumer,4,"Lapsed, low spend"
+C02393,British Columbia,Corporate,5,No purchases
+C02394,Colorado,Consumer,4,"Active, high spend"
+C02395,British Columbia,Small Business,5,"Lapsed, high spend"
+C02396,Washington,Consumer,4,"Lapsed, high spend"
+C02397,California,Consumer,4,No purchases
+C02398,Georgia,Consumer,2,"Lapsed, low spend"
+C02399,Michigan,Consumer,3,"Lapsed, low spend"
+C02400,North Carolina,Small Business,2,"Lapsed, high spend"
+C02401,New York,Small Business,1,"Lapsed, high spend"
+C02402,New York,Consumer,1,"Lapsed, high spend"
+C02403,Washington,Consumer,4,"Lapsed, high spend"
+C02404,Massachusetts,Consumer,1,No purchases
+C02405,Ontario,Small Business,5,No purchases
+C02406,Ohio,Consumer,3,No purchases
+C02407,Ohio,Consumer,3,"Lapsed, low spend"
+C02408,California,Consumer,4,"Lapsed, low spend"
+C02409,California,Consumer,4,"Active, low spend"
+C02410,Colorado,Consumer,4,"Active, low spend"
+C02411,Quebec,Consumer,5,"Active, low spend"
+C02412,Quebec,Small Business,5,"Lapsed, low spend"
+C02413,Ohio,Consumer,3,No purchases
+C02414,Illinois,Consumer,3,No purchases
+C02415,Florida,Consumer,2,"Lapsed, low spend"
+C02416,Pennsylvania,Small Business,1,No purchases
+C02417,Michigan,Consumer,3,"Lapsed, low spend"
+C02418,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C02419,New York,Consumer,1,"Lapsed, high spend"
+C02420,North Carolina,Corporate,2,"Lapsed, high spend"
+C02421,Massachusetts,Corporate,1,No purchases
+C02422,Quebec,Consumer,5,"Lapsed, high spend"
+C02423,Michigan,Small Business,3,No purchases
+C02424,Florida,Consumer,2,"Active, high spend"
+C02425,Georgia,Small Business,2,No purchases
+C02426,Florida,Consumer,2,"Lapsed, low spend"
+C02427,Florida,Consumer,2,"Lapsed, low spend"
+C02428,Georgia,Small Business,2,"Active, low spend"
+C02429,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C02430,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C02431,British Columbia,Consumer,5,No purchases
+C02432,California,Consumer,4,"Lapsed, low spend"
+C02433,New York,Small Business,1,No purchases
+C02434,New York,Corporate,1,"Lapsed, high spend"
+C02435,Unknown,Small Business,0,"Lapsed, low spend"
+C02436,Ohio,Consumer,3,"Active, high spend"
+C02437,Illinois,Corporate,3,"Active, low spend"
+C02438,Florida,Small Business,2,"Active, low spend"
+C02439,Illinois,Consumer,3,No purchases
+C02440,Pennsylvania,Corporate,1,"Lapsed, high spend"
+C02441,Ohio,Small Business,3,"Active, high spend"
+C02442,Washington,Small Business,4,"Lapsed, low spend"
+C02443,California,Small Business,4,"Lapsed, low spend"
+C02444,New York,Small Business,1,No purchases
+C02445,New York,Small Business,1,"Active, low spend"
+C02446,Pennsylvania,Small Business,1,"Active, high spend"
+C02447,Michigan,Small Business,3,"Lapsed, low spend"
+C02448,Illinois,Consumer,3,"Lapsed, high spend"
+C02449,British Columbia,Consumer,5,No purchases
+C02450,Ontario,Consumer,5,"Active, low spend"
+C02451,Colorado,Small Business,4,No purchases
+C02452,Florida,Consumer,2,"Lapsed, high spend"
+C02453,Ohio,Consumer,3,"Active, low spend"
+C02454,Unknown,Consumer,0,No purchases
+C02455,Ontario,Consumer,5,"Lapsed, low spend"
+C02456,Pennsylvania,Consumer,1,No purchases
+C02457,Washington,Consumer,4,"Lapsed, low spend"
+C02458,Washington,Consumer,4,No purchases
+C02459,Washington,Consumer,4,"Lapsed, low spend"
+C02460,Michigan,Consumer,3,"Lapsed, low spend"
+C02461,Ontario,Consumer,5,"Lapsed, low spend"
+C02462,Ontario,Consumer,5,No purchases
+C02463,Ontario,Consumer,5,"Active, high spend"
+C02464,Quebec,Consumer,5,"Lapsed, high spend"
+C02465,North Carolina,Small Business,2,"Lapsed, high spend"
+C02466,California,Consumer,4,No purchases
+C02467,Michigan,Small Business,3,No purchases
+C02468,Florida,Consumer,2,"Active, high spend"
+C02469,Quebec,Corporate,5,"Lapsed, high spend"
+C02470,Unknown,Small Business,0,No purchases
+C02471,Florida,Small Business,2,"Lapsed, low spend"
+C02472,Unknown,Small Business,0,"Lapsed, high spend"
+C02473,Ohio,Corporate,3,"Lapsed, high spend"
+C02474,Illinois,Consumer,3,"Lapsed, low spend"
+C02475,Ohio,Consumer,3,No purchases
+C02476,New York,Small Business,1,No purchases
+C02477,Colorado,Small Business,4,No purchases
+C02478,Georgia,Consumer,2,"Active, low spend"
+C02479,North Carolina,Consumer,2,"Active, low spend"
+C02480,New York,Consumer,1,"Active, high spend"
+C02481,Colorado,Small Business,4,"Lapsed, high spend"
+C02482,Quebec,Consumer,5,No purchases
+C02483,British Columbia,Consumer,5,No purchases
+C02484,British Columbia,Consumer,5,"Lapsed, low spend"
+C02485,New York,Consumer,1,"Lapsed, high spend"
+C02486,California,Consumer,4,"Lapsed, low spend"
+C02487,California,Consumer,4,"Active, low spend"
+C02488,Illinois,Small Business,3,"Lapsed, high spend"
+C02489,Ohio,Consumer,3,"Lapsed, low spend"
+C02490,California,Small Business,4,"Lapsed, high spend"
+C02491,North Carolina,Consumer,2,No purchases
+C02492,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C02493,California,Small Business,4,"Lapsed, high spend"
+C02494,Quebec,Consumer,5,"Active, low spend"
+C02495,New York,Consumer,1,"Lapsed, low spend"
+C02496,Massachusetts,Consumer,1,"Active, low spend"
+C02497,Washington,Corporate,4,"Active, low spend"
+C02498,North Carolina,Consumer,2,"Lapsed, low spend"
+C02499,California,Consumer,4,"Lapsed, high spend"
+C02500,British Columbia,Small Business,5,No purchases
+C02501,New York,Consumer,1,"Lapsed, low spend"
+C02502,Georgia,Consumer,2,"Lapsed, high spend"
+C02503,California,Small Business,4,"Lapsed, high spend"
+C02504,California,Consumer,4,"Lapsed, high spend"
+C02505,Michigan,Consumer,3,No purchases
+C02506,Ohio,Corporate,3,No purchases
+C02507,Pennsylvania,Small Business,1,"Active, low spend"
+C02508,Pennsylvania,Small Business,1,"Active, low spend"
+C02509,North Carolina,Consumer,2,No purchases
+C02510,Washington,Consumer,4,"Lapsed, low spend"
+C02511,Colorado,Consumer,4,"Lapsed, high spend"
+C02512,California,Corporate,4,"Active, high spend"
+C02513,Pennsylvania,Consumer,1,"Active, low spend"
+C02514,Colorado,Consumer,4,"Active, high spend"
+C02515,California,Small Business,4,"Lapsed, high spend"
+C02516,Georgia,Consumer,2,"Lapsed, high spend"
+C02517,Illinois,Corporate,3,"Active, high spend"
+C02518,Illinois,Corporate,3,No purchases
+C02519,Massachusetts,Consumer,1,"Lapsed, low spend"
+C02520,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C02521,Ohio,Consumer,3,No purchases
+C02522,Massachusetts,Small Business,1,"Lapsed, low spend"
+C02523,North Carolina,Small Business,2,"Lapsed, high spend"
+C02524,California,Small Business,4,"Lapsed, low spend"
+C02525,Quebec,Consumer,5,No purchases
+C02526,British Columbia,Consumer,5,"Lapsed, high spend"
+C02527,Michigan,Consumer,3,"Active, high spend"
+C02528,Illinois,Consumer,3,"Lapsed, low spend"
+C02529,Washington,Small Business,4,No purchases
+C02530,Washington,Consumer,4,"Lapsed, low spend"
+C02531,Massachusetts,Consumer,1,"Lapsed, high spend"
+C02532,Washington,Small Business,4,"Lapsed, high spend"
+C02533,Michigan,Consumer,3,No purchases
+C02534,Colorado,Corporate,4,"Active, high spend"
+C02535,Ontario,Consumer,5,No purchases
+C02536,British Columbia,Consumer,5,No purchases
+C02537,Massachusetts,Small Business,1,No purchases
+C02538,Washington,Small Business,4,"Lapsed, high spend"
+C02539,Massachusetts,Corporate,1,No purchases
+C02540,Michigan,Corporate,3,"Lapsed, high spend"
+C02541,Massachusetts,Consumer,1,"Active, low spend"
+C02542,Washington,Corporate,4,No purchases
+C02543,Ontario,Small Business,5,"Active, high spend"
+C02544,Illinois,Consumer,3,No purchases
+C02545,British Columbia,Consumer,5,"Lapsed, high spend"
+C02546,Georgia,Small Business,2,"Lapsed, low spend"
+C02547,Washington,Consumer,4,No purchases
+C02548,New York,Corporate,1,No purchases
+C02549,New York,Consumer,1,"Lapsed, high spend"
+C02550,Colorado,Small Business,4,No purchases
+C02551,Illinois,Consumer,3,"Lapsed, high spend"
+C02552,Georgia,Consumer,2,No purchases
+C02553,North Carolina,Consumer,2,"Lapsed, low spend"
+C02554,Ohio,Consumer,3,No purchases
+C02555,British Columbia,Consumer,5,No purchases
+C02556,Michigan,Corporate,3,"Lapsed, high spend"
+C02557,Florida,Small Business,2,"Active, high spend"
+C02558,Colorado,Consumer,4,"Lapsed, low spend"
+C02559,California,Corporate,4,"Lapsed, low spend"
+C02560,Ohio,Consumer,3,"Active, low spend"
+C02561,Colorado,Corporate,4,"Active, low spend"
+C02562,Colorado,Consumer,4,No purchases
+C02563,North Carolina,Consumer,2,"Lapsed, high spend"
+C02564,Ohio,Small Business,3,"Lapsed, high spend"
+C02565,Michigan,Consumer,3,No purchases
+C02566,California,Consumer,4,"Active, low spend"
+C02567,Colorado,Corporate,4,No purchases
+C02568,Michigan,Corporate,3,"Active, low spend"
+C02569,Florida,Small Business,2,"Lapsed, low spend"
+C02570,Pennsylvania,Small Business,1,"Lapsed, high spend"
+C02571,Massachusetts,Consumer,1,"Lapsed, high spend"
+C02572,Colorado,Consumer,4,No purchases
+C02573,Ohio,Small Business,3,No purchases
+C02574,Georgia,Small Business,2,No purchases
+C02575,British Columbia,Small Business,5,No purchases
+C02576,New York,Small Business,1,"Active, low spend"
+C02577,California,Small Business,4,No purchases
+C02578,Illinois,Consumer,3,No purchases
+C02579,Quebec,Consumer,5,"Active, low spend"
+C02580,Georgia,Corporate,2,"Lapsed, low spend"
+C02581,Ontario,Consumer,5,"Lapsed, low spend"
+C02582,Ohio,Small Business,3,No purchases
+C02583,New York,Corporate,1,"Lapsed, low spend"
+C02584,North Carolina,Consumer,2,"Lapsed, high spend"
+C02585,Quebec,Consumer,5,"Active, high spend"
+C02586,Washington,Consumer,4,"Lapsed, high spend"
+C02587,Washington,Small Business,4,"Lapsed, low spend"
+C02588,Florida,Small Business,2,"Active, low spend"
+C02589,Michigan,Consumer,3,"Active, low spend"
+C02590,Colorado,Consumer,4,"Lapsed, high spend"
+C02591,California,Consumer,4,No purchases
+C02592,California,Consumer,4,"Active, low spend"
+C02593,Illinois,Consumer,3,"Lapsed, low spend"
+C02594,Michigan,Small Business,3,"Lapsed, high spend"
+C02595,North Carolina,Consumer,2,"Lapsed, low spend"
+C02596,Illinois,Corporate,3,No purchases
+C02597,Colorado,Consumer,4,"Lapsed, high spend"
+C02598,British Columbia,Small Business,5,"Lapsed, low spend"
+C02599,New York,Corporate,1,"Lapsed, high spend"
+C02600,Washington,Corporate,4,No purchases
+C02601,North Carolina,Consumer,2,No purchases
+C02602,Georgia,Small Business,2,No purchases
+C02603,Michigan,Small Business,3,"Lapsed, low spend"
+C02604,Washington,Consumer,4,No purchases
+C02605,New York,Small Business,1,"Lapsed, high spend"
+C02606,Pennsylvania,Consumer,1,No purchases
+C02607,Michigan,Corporate,3,"Lapsed, high spend"
+C02608,New York,Corporate,1,"Active, high spend"
+C02609,Washington,Small Business,4,"Lapsed, high spend"
+C02610,Washington,Consumer,4,"Lapsed, low spend"
+C02611,Ohio,Consumer,3,No purchases
+C02612,Ontario,Small Business,5,No purchases
+C02613,California,Small Business,4,"Active, low spend"
+C02614,California,Consumer,4,"Lapsed, low spend"
+C02615,North Carolina,Consumer,2,No purchases
+C02616,Michigan,Consumer,3,"Lapsed, low spend"
+C02617,Ohio,Consumer,3,"Lapsed, low spend"
+C02618,Washington,Small Business,4,"Lapsed, high spend"
+C02619,California,Consumer,4,"Lapsed, high spend"
+C02620,North Carolina,Small Business,2,"Lapsed, high spend"
+C02621,Pennsylvania,Small Business,1,"Active, low spend"
+C02622,Massachusetts,Consumer,1,No purchases
+C02623,Washington,Consumer,4,"Active, low spend"
+C02624,Michigan,Small Business,3,"Active, high spend"
+C02625,Illinois,Small Business,3,"Lapsed, high spend"
+C02626,Washington,Small Business,4,"Active, low spend"
+C02627,Ohio,Consumer,3,"Lapsed, high spend"
+C02628,Massachusetts,Small Business,1,"Active, low spend"
+C02629,Pennsylvania,Small Business,1,"Lapsed, high spend"
+C02630,Massachusetts,Small Business,1,"Lapsed, high spend"
+C02631,Georgia,Small Business,2,"Active, low spend"
+C02632,Washington,Small Business,4,"Lapsed, high spend"
+C02633,Illinois,Consumer,3,"Active, low spend"
+C02634,Massachusetts,Small Business,1,"Lapsed, low spend"
+C02635,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C02636,Colorado,Consumer,4,"Lapsed, low spend"
+C02637,Illinois,Consumer,3,"Active, low spend"
+C02638,Colorado,Small Business,4,"Lapsed, high spend"
+C02639,Illinois,Consumer,3,"Active, high spend"
+C02640,Quebec,Consumer,5,"Lapsed, high spend"
+C02641,Georgia,Corporate,2,"Lapsed, low spend"
+C02642,Quebec,Consumer,5,No purchases
+C02643,Georgia,Consumer,2,"Lapsed, high spend"
+C02644,Colorado,Small Business,4,"Lapsed, high spend"
+C02645,Colorado,Small Business,4,No purchases
+C02646,British Columbia,Small Business,5,"Active, high spend"
+C02647,Pennsylvania,Small Business,1,No purchases
+C02648,Georgia,Consumer,2,"Lapsed, high spend"
+C02649,North Carolina,Consumer,2,"Lapsed, high spend"
+C02650,Pennsylvania,Small Business,1,"Lapsed, high spend"
+C02651,British Columbia,Small Business,5,"Lapsed, high spend"
+C02652,Colorado,Consumer,4,"Active, low spend"
+C02653,Colorado,Consumer,4,"Lapsed, low spend"
+C02654,Unknown,Small Business,0,"Lapsed, high spend"
+C02655,Michigan,Consumer,3,"Active, low spend"
+C02656,North Carolina,Consumer,2,"Active, high spend"
+C02657,New York,Consumer,1,"Lapsed, high spend"
+C02658,Ontario,Consumer,5,"Lapsed, high spend"
+C02659,New York,Consumer,1,"Lapsed, high spend"
+C02660,Pennsylvania,Small Business,1,"Lapsed, low spend"
+C02661,Pennsylvania,Small Business,1,"Lapsed, high spend"
+C02662,Washington,Corporate,4,No purchases
+C02663,Michigan,Consumer,3,"Lapsed, high spend"
+C02664,California,Consumer,4,"Active, low spend"
+C02665,Florida,Consumer,2,No purchases
+C02666,Florida,Consumer,2,No purchases
+C02667,Florida,Consumer,2,"Lapsed, low spend"
+C02668,Colorado,Consumer,4,"Active, high spend"
+C02669,Florida,Small Business,2,"Active, low spend"
+C02670,Colorado,Consumer,4,"Active, low spend"
+C02671,British Columbia,Consumer,5,"Lapsed, low spend"
+C02672,Georgia,Consumer,2,"Lapsed, high spend"
+C02673,Massachusetts,Consumer,1,No purchases
+C02674,Unknown,Consumer,0,"Lapsed, high spend"
+C02675,Massachusetts,Consumer,1,"Active, high spend"
+C02676,New York,Consumer,1,No purchases
+C02677,Washington,Small Business,4,"Active, low spend"
+C02678,Ontario,Consumer,5,"Lapsed, low spend"
+C02679,New York,Consumer,1,No purchases
+C02680,Ontario,Corporate,5,"Lapsed, high spend"
+C02681,California,Consumer,4,"Active, low spend"
+C02682,Michigan,Consumer,3,No purchases
+C02683,New York,Consumer,1,"Lapsed, high spend"
+C02684,Quebec,Consumer,5,No purchases
+C02685,Georgia,Consumer,2,No purchases
+C02686,Florida,Consumer,2,No purchases
+C02687,Ontario,Consumer,5,"Lapsed, high spend"
+C02688,New York,Consumer,1,"Lapsed, low spend"
+C02689,New York,Consumer,1,"Lapsed, low spend"
+C02690,Georgia,Consumer,2,"Active, low spend"
+C02691,Massachusetts,Consumer,1,"Active, low spend"
+C02692,North Carolina,Corporate,2,"Lapsed, high spend"
+C02693,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C02694,California,Consumer,4,"Active, low spend"
+C02695,New York,Consumer,1,No purchases
+C02696,North Carolina,Consumer,2,"Active, high spend"
+C02697,California,Consumer,4,"Lapsed, low spend"
+C02698,Ohio,Consumer,3,"Lapsed, low spend"
+C02699,Pennsylvania,Consumer,1,"Active, low spend"
+C02700,Colorado,Consumer,4,No purchases
+C02701,Colorado,Small Business,4,"Active, low spend"
+C02702,Ohio,Consumer,3,"Lapsed, low spend"
+C02703,Colorado,Consumer,4,"Lapsed, high spend"
+C02704,British Columbia,Small Business,5,"Lapsed, high spend"
+C02705,Quebec,Corporate,5,"Lapsed, low spend"
+C02706,California,Corporate,4,"Lapsed, high spend"
+C02707,Florida,Corporate,2,"Lapsed, low spend"
+C02708,Washington,Consumer,4,"Active, high spend"
+C02709,Georgia,Small Business,2,"Lapsed, high spend"
+C02710,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C02711,Ohio,Consumer,3,"Lapsed, low spend"
+C02712,California,Consumer,4,"Lapsed, low spend"
+C02713,North Carolina,Consumer,2,"Lapsed, low spend"
+C02714,Pennsylvania,Small Business,1,"Lapsed, high spend"
+C02715,Colorado,Small Business,4,"Lapsed, high spend"
+C02716,Massachusetts,Consumer,1,"Lapsed, low spend"
+C02717,Washington,Consumer,4,"Lapsed, high spend"
+C02718,Ohio,Consumer,3,No purchases
+C02719,North Carolina,Small Business,2,"Lapsed, low spend"
+C02720,Georgia,Consumer,2,"Lapsed, low spend"
+C02721,New York,Small Business,1,"Lapsed, low spend"
+C02722,California,Small Business,4,"Lapsed, low spend"
+C02723,Colorado,Small Business,4,"Lapsed, low spend"
+C02724,Michigan,Small Business,3,"Lapsed, low spend"
+C02725,California,Consumer,4,"Lapsed, low spend"
+C02726,Colorado,Consumer,4,"Lapsed, high spend"
+C02727,New York,Consumer,1,"Active, high spend"
+C02728,Michigan,Consumer,3,No purchases
+C02729,Ohio,Consumer,3,"Lapsed, low spend"
+C02730,Ontario,Small Business,5,"Lapsed, low spend"
+C02731,Washington,Consumer,4,No purchases
+C02732,Washington,Consumer,4,"Lapsed, low spend"
+C02733,North Carolina,Corporate,2,"Lapsed, high spend"
+C02734,Washington,Small Business,4,"Lapsed, low spend"
+C02735,Unknown,Consumer,0,"Lapsed, low spend"
+C02736,Michigan,Consumer,3,"Lapsed, high spend"
+C02737,California,Consumer,4,"Active, high spend"
+C02738,Florida,Consumer,2,"Active, high spend"
+C02739,Colorado,Consumer,4,"Lapsed, low spend"
+C02740,Illinois,Consumer,3,"Active, high spend"
+C02741,Washington,Consumer,4,No purchases
+C02742,Illinois,Corporate,3,"Lapsed, low spend"
+C02743,Georgia,Consumer,2,"Active, low spend"
+C02744,California,Corporate,4,No purchases
+C02745,New York,Consumer,1,"Lapsed, low spend"
+C02746,Florida,Small Business,2,"Lapsed, high spend"
+C02747,Colorado,Consumer,4,"Lapsed, low spend"
+C02748,North Carolina,Corporate,2,"Active, low spend"
+C02749,New York,Consumer,1,"Lapsed, low spend"
+C02750,California,Consumer,4,No purchases
+C02751,California,Small Business,4,No purchases
+C02752,Ohio,Consumer,3,"Lapsed, high spend"
+C02753,Pennsylvania,Consumer,1,No purchases
+C02754,Quebec,Small Business,5,No purchases
+C02755,North Carolina,Consumer,2,"Lapsed, low spend"
+C02756,Ohio,Corporate,3,No purchases
+C02757,Georgia,Consumer,2,"Lapsed, low spend"
+C02758,Quebec,Consumer,5,"Lapsed, high spend"
+C02759,California,Consumer,4,"Lapsed, high spend"
+C02760,Ontario,Small Business,5,"Active, low spend"
+C02761,New York,Consumer,1,No purchases
+C02762,Michigan,Corporate,3,No purchases
+C02763,Ohio,Consumer,3,No purchases
+C02764,California,Consumer,4,"Active, low spend"
+C02765,Massachusetts,Consumer,1,"Lapsed, low spend"
+C02766,Massachusetts,Consumer,1,No purchases
+C02767,Illinois,Consumer,3,"Lapsed, high spend"
+C02768,California,Consumer,4,"Lapsed, low spend"
+C02769,California,Small Business,4,No purchases
+C02770,Florida,Consumer,2,"Lapsed, high spend"
+C02771,Ohio,Consumer,3,"Active, low spend"
+C02772,Quebec,Small Business,5,"Lapsed, high spend"
+C02773,Florida,Consumer,2,"Lapsed, low spend"
+C02774,Colorado,Consumer,4,"Lapsed, low spend"
+C02775,North Carolina,Consumer,2,No purchases
+C02776,Pennsylvania,Consumer,1,"Active, low spend"
+C02777,Michigan,Consumer,3,"Lapsed, high spend"
+C02778,Ohio,Corporate,3,"Active, high spend"
+C02779,British Columbia,Consumer,5,"Active, high spend"
+C02780,Michigan,Small Business,3,No purchases
+C02781,British Columbia,Consumer,5,"Lapsed, low spend"
+C02782,North Carolina,Consumer,2,"Lapsed, low spend"
+C02783,Washington,Consumer,4,"Active, high spend"
+C02784,Michigan,Small Business,3,No purchases
+C02785,Georgia,Consumer,2,"Lapsed, low spend"
+C02786,Massachusetts,Consumer,1,"Active, high spend"
+C02787,North Carolina,Corporate,2,"Active, low spend"
+C02788,California,Consumer,4,No purchases
+C02789,Quebec,Consumer,5,"Lapsed, low spend"
+C02790,Ontario,Corporate,5,No purchases
+C02791,Washington,Consumer,4,"Lapsed, high spend"
+C02792,New York,Consumer,1,No purchases
+C02793,Colorado,Consumer,4,"Lapsed, high spend"
+C02794,New York,Small Business,1,"Lapsed, low spend"
+C02795,Illinois,Consumer,3,No purchases
+C02796,Ontario,Consumer,5,"Lapsed, low spend"
+C02797,Massachusetts,Consumer,1,No purchases
+C02798,Ohio,Consumer,3,"Active, low spend"
+C02799,Pennsylvania,Small Business,1,No purchases
+C02800,Georgia,Consumer,2,"Active, high spend"
+C02801,Ontario,Consumer,5,"Lapsed, high spend"
+C02802,Florida,Consumer,2,"Lapsed, low spend"
+C02803,North Carolina,Consumer,2,"Lapsed, low spend"
+C02804,Colorado,Consumer,4,No purchases
+C02805,Massachusetts,Small Business,1,"Active, high spend"
+C02806,Illinois,Consumer,3,"Lapsed, low spend"
+C02807,Georgia,Small Business,2,No purchases
+C02808,Colorado,Corporate,4,"Lapsed, high spend"
+C02809,Pennsylvania,Small Business,1,"Lapsed, high spend"
+C02810,Illinois,Consumer,3,No purchases
+C02811,Colorado,Small Business,4,"Lapsed, high spend"
+C02812,Colorado,Consumer,4,"Active, high spend"
+C02813,California,Consumer,4,No purchases
+C02814,New York,Small Business,1,No purchases
+C02815,Quebec,Consumer,5,No purchases
+C02816,Colorado,Consumer,4,"Active, low spend"
+C02817,California,Consumer,4,"Lapsed, low spend"
+C02818,Georgia,Consumer,2,"Active, high spend"
+C02819,Florida,Consumer,2,"Active, high spend"
+C02820,Washington,Corporate,4,"Lapsed, low spend"
+C02821,Colorado,Consumer,4,"Lapsed, high spend"
+C02822,Massachusetts,Consumer,1,"Lapsed, low spend"
+C02823,New York,Small Business,1,"Lapsed, high spend"
+C02824,New York,Small Business,1,No purchases
+C02825,Washington,Corporate,4,"Lapsed, low spend"
+C02826,Massachusetts,Consumer,1,"Lapsed, low spend"
+C02827,Illinois,Consumer,3,"Lapsed, low spend"
+C02828,Michigan,Corporate,3,No purchases
+C02829,Massachusetts,Small Business,1,"Active, low spend"
+C02830,North Carolina,Consumer,2,"Lapsed, high spend"
+C02831,British Columbia,Consumer,5,"Lapsed, low spend"
+C02832,Ohio,Consumer,3,No purchases
+C02833,California,Corporate,4,"Active, high spend"
+C02834,Ontario,Small Business,5,"Lapsed, high spend"
+C02835,Ontario,Consumer,5,"Active, high spend"
+C02836,Ohio,Small Business,3,"Lapsed, high spend"
+C02837,New York,Consumer,1,"Active, low spend"
+C02838,Michigan,Consumer,3,"Lapsed, high spend"
+C02839,North Carolina,Small Business,2,"Active, low spend"
+C02840,Pennsylvania,Small Business,1,"Lapsed, low spend"
+C02841,Ontario,Small Business,5,No purchases
+C02842,North Carolina,Small Business,2,"Lapsed, high spend"
+C02843,Florida,Small Business,2,No purchases
+C02844,North Carolina,Small Business,2,"Lapsed, low spend"
+C02845,Colorado,Consumer,4,No purchases
+C02846,New York,Small Business,1,"Lapsed, low spend"
+C02847,Massachusetts,Small Business,1,No purchases
+C02848,Florida,Consumer,2,No purchases
+C02849,New York,Consumer,1,No purchases
+C02850,New York,Corporate,1,"Lapsed, low spend"
+C02851,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C02852,Ontario,Small Business,5,"Lapsed, high spend"
+C02853,New York,Consumer,1,"Lapsed, low spend"
+C02854,California,Small Business,4,No purchases
+C02855,Washington,Consumer,4,"Active, low spend"
+C02856,Ohio,Consumer,3,No purchases
+C02857,Washington,Small Business,4,No purchases
+C02858,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C02859,British Columbia,Small Business,5,No purchases
+C02860,Colorado,Consumer,4,"Lapsed, high spend"
+C02861,Colorado,Consumer,4,"Lapsed, high spend"
+C02862,Unknown,Consumer,0,"Lapsed, low spend"
+C02863,Florida,Consumer,2,"Lapsed, high spend"
+C02864,Michigan,Consumer,3,No purchases
+C02865,Unknown,Small Business,0,"Lapsed, low spend"
+C02866,Illinois,Consumer,3,"Lapsed, low spend"
+C02867,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C02868,Ohio,Consumer,3,"Active, high spend"
+C02869,Florida,Consumer,2,"Active, high spend"
+C02870,Michigan,Consumer,3,"Active, high spend"
+C02871,Pennsylvania,Small Business,1,"Active, low spend"
+C02872,Massachusetts,Small Business,1,No purchases
+C02873,Georgia,Consumer,2,"Lapsed, low spend"
+C02874,Massachusetts,Small Business,1,"Active, high spend"
+C02875,Florida,Consumer,2,"Lapsed, high spend"
+C02876,Ontario,Corporate,5,"Lapsed, high spend"
+C02877,Michigan,Small Business,3,No purchases
+C02878,New York,Small Business,1,"Lapsed, high spend"
+C02879,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C02880,Unknown,Consumer,0,"Lapsed, high spend"
+C02881,North Carolina,Small Business,2,"Active, low spend"
+C02882,Pennsylvania,Small Business,1,"Active, low spend"
+C02883,Michigan,Consumer,3,"Active, high spend"
+C02884,North Carolina,Small Business,2,"Active, high spend"
+C02885,Illinois,Consumer,3,"Lapsed, low spend"
+C02886,California,Consumer,4,"Active, high spend"
+C02887,Colorado,Small Business,4,No purchases
+C02888,Colorado,Consumer,4,"Lapsed, high spend"
+C02889,Washington,Consumer,4,"Active, low spend"
+C02890,Illinois,Consumer,3,No purchases
+C02891,Massachusetts,Corporate,1,"Lapsed, low spend"
+C02892,Massachusetts,Consumer,1,"Lapsed, low spend"
+C02893,Pennsylvania,Consumer,1,No purchases
+C02894,Ohio,Consumer,3,"Active, low spend"
+C02895,Colorado,Consumer,4,"Active, low spend"
+C02896,Washington,Corporate,4,"Active, low spend"
+C02897,Illinois,Consumer,3,"Lapsed, low spend"
+C02898,Michigan,Consumer,3,"Lapsed, high spend"
+C02899,Georgia,Corporate,2,No purchases
+C02900,Michigan,Consumer,3,No purchases
+C02901,North Carolina,Consumer,2,"Active, high spend"
+C02902,Pennsylvania,Small Business,1,No purchases
+C02903,Unknown,Corporate,0,"Active, low spend"
+C02904,Washington,Consumer,4,"Active, high spend"
+C02905,Quebec,Consumer,5,No purchases
+C02906,Quebec,Consumer,5,No purchases
+C02907,Washington,Consumer,4,"Active, low spend"
+C02908,British Columbia,Consumer,5,"Lapsed, low spend"
+C02909,Massachusetts,Consumer,1,"Lapsed, high spend"
+C02910,Quebec,Small Business,5,"Lapsed, low spend"
+C02911,Florida,Small Business,2,"Lapsed, high spend"
+C02912,Colorado,Consumer,4,No purchases
+C02913,Pennsylvania,Small Business,1,No purchases
+C02914,North Carolina,Consumer,2,"Lapsed, high spend"
+C02915,North Carolina,Corporate,2,No purchases
+C02916,Illinois,Small Business,3,No purchases
+C02917,Illinois,Consumer,3,"Lapsed, high spend"
+C02918,New York,Consumer,1,"Lapsed, low spend"
+C02919,Michigan,Corporate,3,"Lapsed, high spend"
+C02920,Unknown,Consumer,0,"Lapsed, low spend"
+C02921,Florida,Consumer,2,No purchases
+C02922,Colorado,Small Business,4,"Active, low spend"
+C02923,New York,Consumer,1,"Lapsed, low spend"
+C02924,North Carolina,Corporate,2,"Lapsed, low spend"
+C02925,California,Corporate,4,"Lapsed, high spend"
+C02926,North Carolina,Small Business,2,"Lapsed, low spend"
+C02927,North Carolina,Consumer,2,"Lapsed, high spend"
+C02928,New York,Small Business,1,No purchases
+C02929,Washington,Consumer,4,No purchases
+C02930,Colorado,Consumer,4,No purchases
+C02931,Florida,Consumer,2,"Active, low spend"
+C02932,Quebec,Consumer,5,"Lapsed, low spend"
+C02933,Massachusetts,Small Business,1,"Lapsed, low spend"
+C02934,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C02935,Illinois,Consumer,3,"Lapsed, low spend"
+C02936,California,Small Business,4,No purchases
+C02937,Massachusetts,Consumer,1,No purchases
+C02938,California,Consumer,4,No purchases
+C02939,British Columbia,Consumer,5,No purchases
+C02940,California,Corporate,4,"Active, low spend"
+C02941,Ohio,Consumer,3,"Active, low spend"
+C02942,Pennsylvania,Consumer,1,No purchases
+C02943,Illinois,Small Business,3,No purchases
+C02944,Ohio,Consumer,3,"Lapsed, high spend"
+C02945,Ohio,Consumer,3,"Active, high spend"
+C02946,Georgia,Consumer,2,"Lapsed, high spend"
+C02947,Washington,Small Business,4,"Active, low spend"
+C02948,Ohio,Consumer,3,"Lapsed, high spend"
+C02949,Georgia,Corporate,2,"Lapsed, high spend"
+C02950,Colorado,Consumer,4,"Lapsed, low spend"
+C02951,Colorado,Corporate,4,No purchases
+C02952,Massachusetts,Small Business,1,No purchases
+C02953,Ohio,Consumer,3,No purchases
+C02954,Pennsylvania,Small Business,1,"Lapsed, low spend"
+C02955,Michigan,Consumer,3,"Active, high spend"
+C02956,Florida,Consumer,2,"Lapsed, high spend"
+C02957,Michigan,Consumer,3,"Lapsed, high spend"
+C02958,California,Consumer,4,No purchases
+C02959,California,Consumer,4,"Lapsed, low spend"
+C02960,Washington,Consumer,4,"Lapsed, high spend"
+C02961,New York,Consumer,1,"Lapsed, high spend"
+C02962,Massachusetts,Corporate,1,"Active, high spend"
+C02963,Massachusetts,Small Business,1,No purchases
+C02964,New York,Consumer,1,No purchases
+C02965,Georgia,Small Business,2,"Lapsed, high spend"
+C02966,New York,Small Business,1,"Active, high spend"
+C02967,Pennsylvania,Corporate,1,"Active, high spend"
+C02968,Washington,Corporate,4,"Lapsed, low spend"
+C02969,Ohio,Consumer,3,"Lapsed, low spend"
+C02970,California,Consumer,4,"Active, low spend"
+C02971,California,Corporate,4,No purchases
+C02972,Florida,Consumer,2,"Lapsed, high spend"
+C02973,Georgia,Corporate,2,"Lapsed, high spend"
+C02974,Ohio,Small Business,3,"Lapsed, low spend"
+C02975,Illinois,Consumer,3,"Active, low spend"
+C02976,Illinois,Consumer,3,"Active, low spend"
+C02977,Florida,Consumer,2,"Active, low spend"
+C02978,New York,Consumer,1,"Active, high spend"
+C02979,Florida,Corporate,2,"Active, low spend"
+C02980,Washington,Consumer,4,No purchases
+C02981,California,Consumer,4,"Lapsed, low spend"
+C02982,Washington,Small Business,4,"Lapsed, high spend"
+C02983,Colorado,Small Business,4,"Lapsed, low spend"
+C02984,Colorado,Consumer,4,No purchases
+C02985,Quebec,Consumer,5,"Active, high spend"
+C02986,Ohio,Consumer,3,No purchases
+C02987,Georgia,Consumer,2,No purchases
+C02988,British Columbia,Consumer,5,"Lapsed, low spend"
+C02989,Illinois,Consumer,3,"Lapsed, low spend"
+C02990,Ohio,Consumer,3,"Lapsed, high spend"
+C02991,Georgia,Consumer,2,"Lapsed, low spend"
+C02992,California,Corporate,4,"Active, low spend"
+C02993,Colorado,Corporate,4,No purchases
+C02994,Colorado,Consumer,4,No purchases
+C02995,Michigan,Consumer,3,"Lapsed, high spend"
+C02996,Florida,Consumer,2,No purchases
+C02997,Colorado,Small Business,4,"Lapsed, low spend"
+C02998,New York,Consumer,1,"Lapsed, high spend"
+C02999,Massachusetts,Consumer,1,No purchases
+C03000,Florida,Consumer,2,No purchases
+C03001,California,Corporate,4,No purchases
+C03002,Illinois,Consumer,3,No purchases
+C03003,Massachusetts,Consumer,1,"Lapsed, low spend"
+C03004,Colorado,Consumer,4,No purchases
+C03005,Ohio,Consumer,3,"Lapsed, low spend"
+C03006,New York,Small Business,1,"Active, low spend"
+C03007,Washington,Consumer,4,"Lapsed, low spend"
+C03008,New York,Small Business,1,"Lapsed, high spend"
+C03009,New York,Consumer,1,No purchases
+C03010,Ontario,Small Business,5,"Lapsed, high spend"
+C03011,Florida,Consumer,2,No purchases
+C03012,Pennsylvania,Corporate,1,"Lapsed, low spend"
+C03013,New York,Corporate,1,No purchases
+C03014,Pennsylvania,Small Business,1,No purchases
+C03015,California,Consumer,4,No purchases
+C03016,Florida,Consumer,2,"Lapsed, high spend"
+C03017,Florida,Consumer,2,No purchases
+C03018,Georgia,Consumer,2,"Active, low spend"
+C03019,California,Small Business,4,"Active, low spend"
+C03020,Colorado,Corporate,4,"Lapsed, high spend"
+C03021,Illinois,Consumer,3,"Lapsed, low spend"
+C03022,California,Consumer,4,"Lapsed, low spend"
+C03023,Massachusetts,Corporate,1,"Lapsed, low spend"
+C03024,Ohio,Consumer,3,"Lapsed, high spend"
+C03025,Colorado,Consumer,4,No purchases
+C03026,Massachusetts,Corporate,1,"Lapsed, low spend"
+C03027,New York,Consumer,1,"Lapsed, high spend"
+C03028,North Carolina,Consumer,2,"Lapsed, high spend"
+C03029,Georgia,Consumer,2,"Active, low spend"
+C03030,California,Consumer,4,"Lapsed, high spend"
+C03031,Pennsylvania,Small Business,1,No purchases
+C03032,Michigan,Consumer,3,"Lapsed, low spend"
+C03033,New York,Consumer,1,"Lapsed, high spend"
+C03034,New York,Corporate,1,"Lapsed, high spend"
+C03035,Colorado,Consumer,4,"Active, high spend"
+C03036,New York,Corporate,1,"Lapsed, high spend"
+C03037,Michigan,Consumer,3,"Lapsed, high spend"
+C03038,Michigan,Small Business,3,"Lapsed, high spend"
+C03039,Georgia,Consumer,2,"Lapsed, high spend"
+C03040,Unknown,Consumer,0,"Lapsed, low spend"
+C03041,Quebec,Small Business,5,"Lapsed, low spend"
+C03042,Massachusetts,Small Business,1,"Lapsed, low spend"
+C03043,Ohio,Corporate,3,No purchases
+C03044,Massachusetts,Consumer,1,"Lapsed, low spend"
+C03045,Florida,Small Business,2,"Lapsed, high spend"
+C03046,Pennsylvania,Consumer,1,No purchases
+C03047,Massachusetts,Corporate,1,"Lapsed, low spend"
+C03048,California,Small Business,4,"Active, low spend"
+C03049,Georgia,Consumer,2,No purchases
+C03050,Washington,Consumer,4,No purchases
+C03051,New York,Consumer,1,No purchases
+C03052,Quebec,Consumer,5,"Lapsed, low spend"
+C03053,Ontario,Consumer,5,No purchases
+C03054,Florida,Small Business,2,"Active, high spend"
+C03055,Quebec,Corporate,5,No purchases
+C03056,Quebec,Corporate,5,"Lapsed, high spend"
+C03057,Georgia,Consumer,2,"Lapsed, low spend"
+C03058,Georgia,Consumer,2,"Lapsed, high spend"
+C03059,New York,Consumer,1,"Lapsed, low spend"
+C03060,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C03061,Massachusetts,Consumer,1,No purchases
+C03062,Michigan,Consumer,3,"Lapsed, high spend"
+C03063,British Columbia,Consumer,5,"Active, low spend"
+C03064,Washington,Corporate,4,"Active, high spend"
+C03065,California,Consumer,4,"Lapsed, low spend"
+C03066,British Columbia,Small Business,5,"Lapsed, low spend"
+C03067,Florida,Corporate,2,"Active, high spend"
+C03068,Colorado,Small Business,4,"Lapsed, high spend"
+C03069,California,Small Business,4,"Active, low spend"
+C03070,Pennsylvania,Consumer,1,No purchases
+C03071,Massachusetts,Consumer,1,"Active, low spend"
+C03072,Ohio,Corporate,3,"Lapsed, low spend"
+C03073,British Columbia,Small Business,5,"Lapsed, low spend"
+C03074,New York,Small Business,1,"Active, low spend"
+C03075,Pennsylvania,Consumer,1,No purchases
+C03076,New York,Small Business,1,"Lapsed, high spend"
+C03077,Pennsylvania,Corporate,1,No purchases
+C03078,Michigan,Consumer,3,"Lapsed, high spend"
+C03079,Unknown,Small Business,0,"Lapsed, low spend"
+C03080,California,Consumer,4,No purchases
+C03081,Florida,Consumer,2,No purchases
+C03082,Colorado,Corporate,4,"Lapsed, high spend"
+C03083,California,Consumer,4,"Lapsed, low spend"
+C03084,Colorado,Consumer,4,"Lapsed, high spend"
+C03085,Florida,Consumer,2,"Lapsed, low spend"
+C03086,North Carolina,Consumer,2,No purchases
+C03087,Ohio,Small Business,3,"Lapsed, high spend"
+C03088,Washington,Small Business,4,"Lapsed, low spend"
+C03089,Colorado,Consumer,4,"Active, high spend"
+C03090,Washington,Consumer,4,"Active, high spend"
+C03091,Colorado,Small Business,4,"Lapsed, low spend"
+C03092,Washington,Small Business,4,"Lapsed, low spend"
+C03093,Pennsylvania,Corporate,1,"Active, high spend"
+C03094,Ontario,Consumer,5,"Lapsed, low spend"
+C03095,Washington,Consumer,4,"Lapsed, low spend"
+C03096,Illinois,Small Business,3,"Lapsed, high spend"
+C03097,Pennsylvania,Corporate,1,No purchases
+C03098,California,Consumer,4,"Active, low spend"
+C03099,California,Consumer,4,No purchases
+C03100,Colorado,Consumer,4,"Lapsed, low spend"
+C03101,Florida,Consumer,2,"Active, low spend"
+C03102,Illinois,Consumer,3,"Active, high spend"
+C03103,New York,Consumer,1,No purchases
+C03104,North Carolina,Small Business,2,No purchases
+C03105,Massachusetts,Small Business,1,"Lapsed, low spend"
+C03106,Colorado,Consumer,4,"Lapsed, high spend"
+C03107,Georgia,Consumer,2,"Lapsed, high spend"
+C03108,Florida,Small Business,2,"Lapsed, low spend"
+C03109,Illinois,Consumer,3,"Lapsed, high spend"
+C03110,North Carolina,Consumer,2,"Active, low spend"
+C03111,British Columbia,Consumer,5,No purchases
+C03112,Unknown,Consumer,0,No purchases
+C03113,British Columbia,Consumer,5,No purchases
+C03114,Pennsylvania,Small Business,1,"Active, low spend"
+C03115,Illinois,Consumer,3,No purchases
+C03116,Quebec,Small Business,5,"Active, high spend"
+C03117,Georgia,Consumer,2,"Active, low spend"
+C03118,British Columbia,Consumer,5,"Lapsed, high spend"
+C03119,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C03120,Colorado,Consumer,4,"Lapsed, high spend"
+C03121,Colorado,Corporate,4,"Lapsed, low spend"
+C03122,Colorado,Small Business,4,No purchases
+C03123,North Carolina,Consumer,2,"Lapsed, high spend"
+C03124,Georgia,Consumer,2,"Lapsed, low spend"
+C03125,Florida,Consumer,2,"Active, low spend"
+C03126,Florida,Consumer,2,"Active, high spend"
+C03127,Ohio,Consumer,3,"Active, low spend"
+C03128,New York,Small Business,1,No purchases
+C03129,Georgia,Small Business,2,"Lapsed, low spend"
+C03130,Illinois,Small Business,3,"Active, high spend"
+C03131,Georgia,Consumer,2,"Active, low spend"
+C03132,Massachusetts,Corporate,1,No purchases
+C03133,New York,Small Business,1,"Active, low spend"
+C03134,Colorado,Consumer,4,"Active, low spend"
+C03135,Ontario,Consumer,5,No purchases
+C03136,Massachusetts,Consumer,1,No purchases
+C03137,Colorado,Consumer,4,"Lapsed, high spend"
+C03138,Colorado,Small Business,4,"Lapsed, high spend"
+C03139,Illinois,Consumer,3,"Active, high spend"
+C03140,Georgia,Small Business,2,"Lapsed, low spend"
+C03141,Florida,Consumer,2,"Lapsed, high spend"
+C03142,Quebec,Consumer,5,No purchases
+C03143,Washington,Consumer,4,No purchases
+C03144,Quebec,Consumer,5,"Lapsed, low spend"
+C03145,North Carolina,Small Business,2,"Active, high spend"
+C03146,Ohio,Small Business,3,"Lapsed, high spend"
+C03147,Washington,Consumer,4,"Lapsed, high spend"
+C03148,Florida,Small Business,2,"Lapsed, low spend"
+C03149,Michigan,Consumer,3,"Active, high spend"
+C03150,Georgia,Consumer,2,No purchases
+C03151,Georgia,Small Business,2,"Lapsed, low spend"
+C03152,Georgia,Small Business,2,"Active, low spend"
+C03153,Georgia,Consumer,2,"Active, low spend"
+C03154,Quebec,Consumer,5,"Lapsed, low spend"
+C03155,British Columbia,Corporate,5,"Active, low spend"
+C03156,New York,Corporate,1,No purchases
+C03157,New York,Small Business,1,No purchases
+C03158,Colorado,Consumer,4,"Active, low spend"
+C03159,Georgia,Consumer,2,No purchases
+C03160,Illinois,Consumer,3,"Active, high spend"
+C03161,Massachusetts,Consumer,1,No purchases
+C03162,New York,Consumer,1,"Active, low spend"
+C03163,Ontario,Small Business,5,"Lapsed, low spend"
+C03164,Massachusetts,Small Business,1,"Lapsed, low spend"
+C03165,Washington,Small Business,4,"Lapsed, low spend"
+C03166,Michigan,Corporate,3,"Lapsed, high spend"
+C03167,Massachusetts,Small Business,1,"Active, low spend"
+C03168,Colorado,Consumer,4,"Lapsed, high spend"
+C03169,New York,Small Business,1,"Lapsed, low spend"
+C03170,Florida,Corporate,2,No purchases
+C03171,Massachusetts,Consumer,1,No purchases
+C03172,North Carolina,Consumer,2,"Active, high spend"
+C03173,Georgia,Consumer,2,"Lapsed, high spend"
+C03174,Massachusetts,Corporate,1,"Lapsed, low spend"
+C03175,Georgia,Small Business,2,"Lapsed, low spend"
+C03176,Georgia,Corporate,2,No purchases
+C03177,North Carolina,Consumer,2,"Lapsed, low spend"
+C03178,Florida,Consumer,2,No purchases
+C03179,Ohio,Consumer,3,"Lapsed, low spend"
+C03180,Quebec,Small Business,5,"Lapsed, high spend"
+C03181,Illinois,Consumer,3,"Active, low spend"
+C03182,Pennsylvania,Small Business,1,"Active, high spend"
+C03183,Ontario,Consumer,5,"Lapsed, low spend"
+C03184,New York,Corporate,1,"Lapsed, low spend"
+C03185,New York,Consumer,1,No purchases
+C03186,Colorado,Small Business,4,"Lapsed, low spend"
+C03187,Colorado,Consumer,4,No purchases
+C03188,New York,Consumer,1,No purchases
+C03189,Massachusetts,Corporate,1,"Active, high spend"
+C03190,Illinois,Consumer,3,No purchases
+C03191,Illinois,Consumer,3,"Active, high spend"
+C03192,Illinois,Small Business,3,"Lapsed, high spend"
+C03193,Illinois,Corporate,3,"Active, low spend"
+C03194,Colorado,Consumer,4,"Active, high spend"
+C03195,California,Small Business,4,"Lapsed, low spend"
+C03196,Florida,Corporate,2,No purchases
+C03197,Massachusetts,Consumer,1,"Lapsed, high spend"
+C03198,Colorado,Consumer,4,No purchases
+C03199,Colorado,Small Business,4,No purchases
+C03200,British Columbia,Consumer,5,No purchases
+C03201,Quebec,Small Business,5,"Active, low spend"
+C03202,Washington,Consumer,4,"Lapsed, high spend"
+C03203,Illinois,Consumer,3,"Active, low spend"
+C03204,British Columbia,Consumer,5,"Lapsed, low spend"
+C03205,Michigan,Consumer,3,"Active, low spend"
+C03206,Pennsylvania,Small Business,1,No purchases
+C03207,Colorado,Consumer,4,"Lapsed, high spend"
+C03208,Washington,Small Business,4,No purchases
+C03209,Colorado,Consumer,4,No purchases
+C03210,Michigan,Consumer,3,"Lapsed, high spend"
+C03211,Georgia,Small Business,2,"Lapsed, low spend"
+C03212,Quebec,Consumer,5,"Lapsed, low spend"
+C03213,North Carolina,Small Business,2,No purchases
+C03214,Georgia,Small Business,2,No purchases
+C03215,Colorado,Consumer,4,"Lapsed, high spend"
+C03216,Colorado,Consumer,4,"Lapsed, high spend"
+C03217,California,Small Business,4,No purchases
+C03218,Washington,Consumer,4,"Lapsed, high spend"
+C03219,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C03220,British Columbia,Small Business,5,"Active, low spend"
+C03221,Florida,Consumer,2,"Lapsed, high spend"
+C03222,Colorado,Corporate,4,"Lapsed, high spend"
+C03223,New York,Consumer,1,"Lapsed, low spend"
+C03224,North Carolina,Corporate,2,No purchases
+C03225,California,Corporate,4,No purchases
+C03226,Massachusetts,Small Business,1,"Active, high spend"
+C03227,Illinois,Consumer,3,"Lapsed, high spend"
+C03228,North Carolina,Consumer,2,"Active, high spend"
+C03229,Pennsylvania,Small Business,1,"Active, high spend"
+C03230,Quebec,Consumer,5,No purchases
+C03231,Illinois,Consumer,3,"Lapsed, high spend"
+C03232,Colorado,Consumer,4,No purchases
+C03233,British Columbia,Corporate,5,"Lapsed, high spend"
+C03234,Massachusetts,Consumer,1,No purchases
+C03235,Georgia,Consumer,2,"Active, low spend"
+C03236,California,Consumer,4,"Lapsed, high spend"
+C03237,Ohio,Consumer,3,"Lapsed, low spend"
+C03238,Illinois,Corporate,3,No purchases
+C03239,Washington,Consumer,4,"Active, low spend"
+C03240,Georgia,Consumer,2,"Active, low spend"
+C03241,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C03242,Pennsylvania,Consumer,1,No purchases
+C03243,Quebec,Consumer,5,"Active, high spend"
+C03244,Ontario,Small Business,5,"Lapsed, low spend"
+C03245,North Carolina,Consumer,2,"Active, high spend"
+C03246,Florida,Corporate,2,No purchases
+C03247,Ohio,Corporate,3,"Active, high spend"
+C03248,Colorado,Consumer,4,"Lapsed, low spend"
+C03249,Georgia,Small Business,2,"Lapsed, low spend"
+C03250,Washington,Small Business,4,"Lapsed, high spend"
+C03251,North Carolina,Consumer,2,"Lapsed, high spend"
+C03252,Colorado,Consumer,4,"Lapsed, low spend"
+C03253,Washington,Consumer,4,"Active, high spend"
+C03254,North Carolina,Consumer,2,"Active, high spend"
+C03255,Michigan,Corporate,3,"Lapsed, low spend"
+C03256,Michigan,Consumer,3,"Lapsed, low spend"
+C03257,Ontario,Consumer,5,No purchases
+C03258,Colorado,Small Business,4,No purchases
+C03259,Unknown,Consumer,0,"Lapsed, low spend"
+C03260,North Carolina,Consumer,2,No purchases
+C03261,California,Consumer,4,"Lapsed, high spend"
+C03262,New York,Consumer,1,"Lapsed, high spend"
+C03263,Michigan,Consumer,3,"Lapsed, low spend"
+C03264,New York,Small Business,1,"Active, low spend"
+C03265,Massachusetts,Small Business,1,"Active, low spend"
+C03266,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C03267,Florida,Small Business,2,No purchases
+C03268,Massachusetts,Consumer,1,"Lapsed, low spend"
+C03269,Colorado,Small Business,4,"Lapsed, high spend"
+C03270,Florida,Consumer,2,No purchases
+C03271,Washington,Corporate,4,"Lapsed, high spend"
+C03272,Ontario,Small Business,5,"Lapsed, low spend"
+C03273,Quebec,Consumer,5,"Lapsed, high spend"
+C03274,Florida,Consumer,2,"Active, high spend"
+C03275,Georgia,Small Business,2,No purchases
+C03276,Washington,Corporate,4,No purchases
+C03277,California,Consumer,4,"Active, low spend"
+C03278,Pennsylvania,Consumer,1,No purchases
+C03279,British Columbia,Consumer,5,"Active, low spend"
+C03280,Massachusetts,Consumer,1,"Lapsed, high spend"
+C03281,Washington,Small Business,4,"Lapsed, high spend"
+C03282,Quebec,Small Business,5,"Lapsed, low spend"
+C03283,British Columbia,Consumer,5,"Lapsed, low spend"
+C03284,Florida,Consumer,2,"Lapsed, high spend"
+C03285,British Columbia,Small Business,5,"Active, low spend"
+C03286,Florida,Consumer,2,No purchases
+C03287,Michigan,Consumer,3,"Lapsed, high spend"
+C03288,North Carolina,Consumer,2,"Active, high spend"
+C03289,Florida,Corporate,2,"Active, low spend"
+C03290,Pennsylvania,Small Business,1,No purchases
+C03291,Unknown,Consumer,0,"Lapsed, low spend"
+C03292,California,Consumer,4,"Lapsed, high spend"
+C03293,Ontario,Corporate,5,"Lapsed, low spend"
+C03294,Ohio,Consumer,3,"Lapsed, low spend"
+C03295,Illinois,Consumer,3,"Lapsed, high spend"
+C03296,Washington,Corporate,4,No purchases
+C03297,Ontario,Consumer,5,"Lapsed, high spend"
+C03298,Massachusetts,Corporate,1,"Lapsed, high spend"
+C03299,Colorado,Small Business,4,"Lapsed, low spend"
+C03300,Colorado,Consumer,4,No purchases
+C03301,Pennsylvania,Consumer,1,"Active, low spend"
+C03302,Unknown,Consumer,0,"Lapsed, low spend"
+C03303,New York,Small Business,1,"Lapsed, low spend"
+C03304,Illinois,Consumer,3,No purchases
+C03305,New York,Consumer,1,"Lapsed, low spend"
+C03306,Georgia,Consumer,2,"Lapsed, high spend"
+C03307,Florida,Small Business,2,"Lapsed, high spend"
+C03308,Illinois,Corporate,3,"Active, low spend"
+C03309,Georgia,Consumer,2,"Lapsed, high spend"
+C03310,California,Consumer,4,"Active, high spend"
+C03311,Washington,Consumer,4,"Lapsed, high spend"
+C03312,Pennsylvania,Consumer,1,No purchases
+C03313,Ohio,Consumer,3,"Lapsed, high spend"
+C03314,British Columbia,Consumer,5,"Lapsed, high spend"
+C03315,Washington,Corporate,4,"Lapsed, low spend"
+C03316,New York,Corporate,1,"Active, low spend"
+C03317,Florida,Consumer,2,No purchases
+C03318,New York,Consumer,1,No purchases
+C03319,Quebec,Consumer,5,"Active, low spend"
+C03320,Michigan,Consumer,3,"Active, high spend"
+C03321,New York,Consumer,1,"Active, low spend"
+C03322,Quebec,Corporate,5,"Lapsed, high spend"
+C03323,New York,Small Business,1,"Lapsed, high spend"
+C03324,Washington,Consumer,4,"Active, low spend"
+C03325,Michigan,Consumer,3,"Lapsed, low spend"
+C03326,Ohio,Corporate,3,"Active, low spend"
+C03327,North Carolina,Consumer,2,"Lapsed, low spend"
+C03328,Washington,Consumer,4,"Active, high spend"
+C03329,Ohio,Consumer,3,"Lapsed, high spend"
+C03330,Colorado,Consumer,4,"Lapsed, low spend"
+C03331,Pennsylvania,Consumer,1,"Active, low spend"
+C03332,Ohio,Consumer,3,No purchases
+C03333,Florida,Corporate,2,"Active, high spend"
+C03334,Colorado,Small Business,4,No purchases
+C03335,British Columbia,Consumer,5,"Active, high spend"
+C03336,British Columbia,Consumer,5,"Lapsed, low spend"
+C03337,North Carolina,Consumer,2,"Active, low spend"
+C03338,British Columbia,Corporate,5,"Lapsed, low spend"
+C03339,Pennsylvania,Corporate,1,No purchases
+C03340,Ohio,Consumer,3,"Active, low spend"
+C03341,Ohio,Consumer,3,"Active, high spend"
+C03342,Washington,Corporate,4,"Lapsed, high spend"
+C03343,Pennsylvania,Consumer,1,No purchases
+C03344,New York,Consumer,1,"Active, low spend"
+C03345,Ontario,Consumer,5,"Lapsed, low spend"
+C03346,Florida,Corporate,2,"Active, high spend"
+C03347,Massachusetts,Consumer,1,No purchases
+C03348,Massachusetts,Consumer,1,No purchases
+C03349,Georgia,Consumer,2,"Lapsed, low spend"
+C03350,Ontario,Consumer,5,"Lapsed, low spend"
+C03351,Massachusetts,Consumer,1,No purchases
+C03352,Washington,Consumer,4,"Lapsed, high spend"
+C03353,Massachusetts,Consumer,1,"Lapsed, low spend"
+C03354,Washington,Consumer,4,"Lapsed, low spend"
+C03355,Pennsylvania,Consumer,1,No purchases
+C03356,New York,Consumer,1,"Lapsed, high spend"
+C03357,Georgia,Consumer,2,"Active, high spend"
+C03358,British Columbia,Consumer,5,"Lapsed, high spend"
+C03359,Ohio,Small Business,3,"Lapsed, high spend"
+C03360,British Columbia,Consumer,5,"Active, high spend"
+C03361,Georgia,Small Business,2,"Active, low spend"
+C03362,Pennsylvania,Consumer,1,"Active, high spend"
+C03363,Ontario,Small Business,5,No purchases
+C03364,Pennsylvania,Corporate,1,No purchases
+C03365,Florida,Consumer,2,"Active, high spend"
+C03366,Florida,Consumer,2,"Lapsed, low spend"
+C03367,Washington,Consumer,4,"Active, high spend"
+C03368,Michigan,Small Business,3,"Lapsed, high spend"
+C03369,Florida,Consumer,2,"Lapsed, low spend"
+C03370,Ohio,Consumer,3,"Lapsed, high spend"
+C03371,Colorado,Consumer,4,No purchases
+C03372,Ontario,Consumer,5,No purchases
+C03373,Michigan,Consumer,3,No purchases
+C03374,British Columbia,Consumer,5,No purchases
+C03375,New York,Corporate,1,"Lapsed, high spend"
+C03376,New York,Corporate,1,No purchases
+C03377,Michigan,Consumer,3,"Active, low spend"
+C03378,Colorado,Corporate,4,"Active, low spend"
+C03379,Colorado,Corporate,4,"Lapsed, high spend"
+C03380,California,Consumer,4,No purchases
+C03381,Ontario,Consumer,5,No purchases
+C03382,New York,Consumer,1,"Active, low spend"
+C03383,Georgia,Consumer,2,"Lapsed, low spend"
+C03384,Ontario,Consumer,5,No purchases
+C03385,Colorado,Consumer,4,"Lapsed, low spend"
+C03386,Florida,Consumer,2,"Lapsed, high spend"
+C03387,Massachusetts,Consumer,1,No purchases
+C03388,Washington,Consumer,4,"Lapsed, high spend"
+C03389,Quebec,Consumer,5,No purchases
+C03390,California,Consumer,4,"Lapsed, low spend"
+C03391,Florida,Small Business,2,"Lapsed, low spend"
+C03392,Washington,Consumer,4,"Lapsed, high spend"
+C03393,Washington,Corporate,4,"Lapsed, low spend"
+C03394,California,Corporate,4,"Active, low spend"
+C03395,New York,Small Business,1,"Lapsed, high spend"
+C03396,Massachusetts,Small Business,1,No purchases
+C03397,Washington,Consumer,4,"Lapsed, high spend"
+C03398,Colorado,Consumer,4,"Active, low spend"
+C03399,Massachusetts,Small Business,1,"Lapsed, low spend"
+C03400,Florida,Consumer,2,No purchases
+C03401,Florida,Consumer,2,"Lapsed, low spend"
+C03402,Pennsylvania,Small Business,1,"Lapsed, high spend"
+C03403,British Columbia,Corporate,5,"Lapsed, high spend"
+C03404,North Carolina,Consumer,2,"Lapsed, low spend"
+C03405,Florida,Consumer,2,"Lapsed, high spend"
+C03406,Washington,Consumer,4,"Lapsed, high spend"
+C03407,Georgia,Corporate,2,"Active, high spend"
+C03408,Georgia,Small Business,2,"Lapsed, low spend"
+C03409,Florida,Consumer,2,"Lapsed, low spend"
+C03410,Pennsylvania,Consumer,1,No purchases
+C03411,Georgia,Consumer,2,"Lapsed, high spend"
+C03412,New York,Small Business,1,No purchases
+C03413,Ohio,Consumer,3,"Active, high spend"
+C03414,Georgia,Consumer,2,"Lapsed, high spend"
+C03415,Michigan,Consumer,3,"Lapsed, high spend"
+C03416,Pennsylvania,Consumer,1,No purchases
+C03417,Georgia,Consumer,2,"Active, low spend"
+C03418,Washington,Small Business,4,"Active, low spend"
+C03419,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C03420,Massachusetts,Consumer,1,"Lapsed, high spend"
+C03421,Washington,Consumer,4,"Lapsed, low spend"
+C03422,New York,Small Business,1,"Lapsed, low spend"
+C03423,Ohio,Consumer,3,"Lapsed, low spend"
+C03424,Florida,Consumer,2,"Lapsed, high spend"
+C03425,Washington,Corporate,4,No purchases
+C03426,Quebec,Small Business,5,"Lapsed, low spend"
+C03427,North Carolina,Consumer,2,"Lapsed, high spend"
+C03428,Colorado,Consumer,4,No purchases
+C03429,Washington,Consumer,4,"Lapsed, high spend"
+C03430,New York,Consumer,1,"Active, low spend"
+C03431,Illinois,Small Business,3,"Lapsed, low spend"
+C03432,Illinois,Consumer,3,No purchases
+C03433,Illinois,Consumer,3,"Active, low spend"
+C03434,Washington,Small Business,4,No purchases
+C03435,Quebec,Consumer,5,"Lapsed, low spend"
+C03436,Colorado,Consumer,4,"Lapsed, low spend"
+C03437,New York,Consumer,1,"Active, high spend"
+C03438,North Carolina,Small Business,2,"Lapsed, high spend"
+C03439,Illinois,Small Business,3,"Lapsed, low spend"
+C03440,New York,Consumer,1,"Lapsed, low spend"
+C03441,Pennsylvania,Corporate,1,No purchases
+C03442,Colorado,Small Business,4,"Lapsed, low spend"
+C03443,Washington,Small Business,4,No purchases
+C03444,Quebec,Consumer,5,No purchases
+C03445,Colorado,Consumer,4,"Lapsed, low spend"
+C03446,Florida,Small Business,2,"Active, low spend"
+C03447,California,Small Business,4,"Active, high spend"
+C03448,Pennsylvania,Consumer,1,No purchases
+C03449,New York,Consumer,1,"Lapsed, low spend"
+C03450,British Columbia,Consumer,5,"Lapsed, low spend"
+C03451,British Columbia,Small Business,5,"Lapsed, low spend"
+C03452,Michigan,Small Business,3,"Lapsed, high spend"
+C03453,Massachusetts,Small Business,1,"Lapsed, low spend"
+C03454,Michigan,Small Business,3,No purchases
+C03455,New York,Consumer,1,"Lapsed, high spend"
+C03456,Georgia,Consumer,2,No purchases
+C03457,Quebec,Consumer,5,"Lapsed, high spend"
+C03458,Michigan,Consumer,3,No purchases
+C03459,British Columbia,Small Business,5,"Lapsed, high spend"
+C03460,Washington,Consumer,4,No purchases
+C03461,Illinois,Small Business,3,No purchases
+C03462,British Columbia,Consumer,5,"Lapsed, high spend"
+C03463,Colorado,Small Business,4,"Lapsed, low spend"
+C03464,California,Consumer,4,"Lapsed, low spend"
+C03465,Illinois,Corporate,3,"Lapsed, low spend"
+C03466,Ohio,Consumer,3,"Lapsed, low spend"
+C03467,Illinois,Consumer,3,"Lapsed, high spend"
+C03468,Illinois,Consumer,3,"Active, low spend"
+C03469,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C03470,Georgia,Consumer,2,"Lapsed, high spend"
+C03471,Massachusetts,Consumer,1,"Lapsed, high spend"
+C03472,California,Corporate,4,"Lapsed, high spend"
+C03473,Washington,Small Business,4,"Active, high spend"
+C03474,California,Small Business,4,"Lapsed, low spend"
+C03475,Colorado,Consumer,4,"Lapsed, low spend"
+C03476,Illinois,Consumer,3,"Lapsed, high spend"
+C03477,Illinois,Corporate,3,"Lapsed, high spend"
+C03478,California,Small Business,4,No purchases
+C03479,Pennsylvania,Small Business,1,"Active, high spend"
+C03480,Michigan,Consumer,3,"Active, low spend"
+C03481,Michigan,Consumer,3,"Active, high spend"
+C03482,Georgia,Small Business,2,"Lapsed, high spend"
+C03483,British Columbia,Small Business,5,No purchases
+C03484,New York,Small Business,1,"Lapsed, low spend"
+C03485,Georgia,Consumer,2,"Lapsed, low spend"
+C03486,Massachusetts,Consumer,1,"Lapsed, low spend"
+C03487,Ontario,Corporate,5,"Active, high spend"
+C03488,Ohio,Corporate,3,No purchases
+C03489,Ohio,Consumer,3,"Active, low spend"
+C03490,North Carolina,Consumer,2,"Lapsed, high spend"
+C03491,Pennsylvania,Small Business,1,"Active, low spend"
+C03492,Florida,Small Business,2,"Lapsed, low spend"
+C03493,Massachusetts,Consumer,1,No purchases
+C03494,North Carolina,Consumer,2,"Lapsed, high spend"
+C03495,North Carolina,Small Business,2,"Active, low spend"
+C03496,Massachusetts,Consumer,1,"Lapsed, low spend"
+C03497,New York,Consumer,1,"Lapsed, low spend"
+C03498,Michigan,Small Business,3,"Lapsed, high spend"
+C03499,Florida,Consumer,2,No purchases
+C03500,Ontario,Consumer,5,"Lapsed, low spend"
+C03501,Colorado,Consumer,4,"Lapsed, low spend"
+C03502,California,Small Business,4,"Lapsed, low spend"
+C03503,Georgia,Consumer,2,"Active, high spend"
+C03504,British Columbia,Consumer,5,"Lapsed, low spend"
+C03505,British Columbia,Consumer,5,"Active, low spend"
+C03506,Washington,Consumer,4,"Active, low spend"
+C03507,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C03508,Washington,Corporate,4,No purchases
+C03509,Michigan,Consumer,3,"Lapsed, high spend"
+C03510,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C03511,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C03512,Florida,Small Business,2,"Active, high spend"
+C03513,Washington,Small Business,4,"Active, low spend"
+C03514,Colorado,Small Business,4,No purchases
+C03515,Illinois,Consumer,3,"Active, low spend"
+C03516,Massachusetts,Small Business,1,"Active, low spend"
+C03517,Pennsylvania,Consumer,1,No purchases
+C03518,Pennsylvania,Small Business,1,"Lapsed, high spend"
+C03519,Colorado,Consumer,4,No purchases
+C03520,British Columbia,Consumer,5,"Lapsed, high spend"
+C03521,North Carolina,Small Business,2,No purchases
+C03522,Quebec,Small Business,5,No purchases
+C03523,Quebec,Consumer,5,"Active, low spend"
+C03524,Ohio,Corporate,3,"Lapsed, low spend"
+C03525,Georgia,Consumer,2,"Lapsed, high spend"
+C03526,California,Small Business,4,"Active, low spend"
+C03527,Ontario,Small Business,5,No purchases
+C03528,Colorado,Small Business,4,"Active, high spend"
+C03529,Illinois,Corporate,3,No purchases
+C03530,Pennsylvania,Consumer,1,"Active, low spend"
+C03531,British Columbia,Consumer,5,No purchases
+C03532,Quebec,Consumer,5,No purchases
+C03533,Ohio,Consumer,3,No purchases
+C03534,Massachusetts,Consumer,1,"Lapsed, low spend"
+C03535,Georgia,Small Business,2,"Lapsed, low spend"
+C03536,Florida,Small Business,2,"Lapsed, low spend"
+C03537,British Columbia,Small Business,5,No purchases
+C03538,Colorado,Consumer,4,No purchases
+C03539,Quebec,Consumer,5,"Lapsed, high spend"
+C03540,Washington,Consumer,4,"Lapsed, high spend"
+C03541,Illinois,Corporate,3,"Lapsed, high spend"
+C03542,Illinois,Consumer,3,No purchases
+C03543,Ontario,Small Business,5,"Active, low spend"
+C03544,Washington,Small Business,4,"Lapsed, low spend"
+C03545,Ohio,Consumer,3,"Active, high spend"
+C03546,Illinois,Consumer,3,"Lapsed, low spend"
+C03547,Georgia,Corporate,2,No purchases
+C03548,Colorado,Consumer,4,No purchases
+C03549,Ontario,Corporate,5,"Lapsed, high spend"
+C03550,California,Corporate,4,No purchases
+C03551,Ontario,Consumer,5,"Active, low spend"
+C03552,Quebec,Consumer,5,"Active, low spend"
+C03553,North Carolina,Consumer,2,No purchases
+C03554,Ohio,Consumer,3,"Active, high spend"
+C03555,Michigan,Corporate,3,"Lapsed, low spend"
+C03556,British Columbia,Small Business,5,"Lapsed, low spend"
+C03557,Colorado,Corporate,4,"Lapsed, low spend"
+C03558,Massachusetts,Consumer,1,"Lapsed, low spend"
+C03559,New York,Consumer,1,"Lapsed, high spend"
+C03560,Washington,Consumer,4,No purchases
+C03561,Colorado,Small Business,4,"Active, high spend"
+C03562,Washington,Small Business,4,No purchases
+C03563,Ohio,Consumer,3,"Active, high spend"
+C03564,Ohio,Consumer,3,No purchases
+C03565,Quebec,Consumer,5,"Lapsed, low spend"
+C03566,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C03567,Ohio,Consumer,3,"Active, high spend"
+C03568,Ohio,Consumer,3,No purchases
+C03569,Florida,Consumer,2,"Lapsed, low spend"
+C03570,New York,Small Business,1,No purchases
+C03571,Ohio,Small Business,3,"Lapsed, high spend"
+C03572,Quebec,Consumer,5,"Active, high spend"
+C03573,North Carolina,Small Business,2,"Lapsed, low spend"
+C03574,North Carolina,Consumer,2,"Lapsed, low spend"
+C03575,Colorado,Consumer,4,"Active, low spend"
+C03576,Illinois,Consumer,3,"Active, high spend"
+C03577,Michigan,Small Business,3,"Active, high spend"
+C03578,North Carolina,Consumer,2,"Lapsed, high spend"
+C03579,California,Small Business,4,"Lapsed, low spend"
+C03580,California,Small Business,4,"Active, high spend"
+C03581,Washington,Small Business,4,"Lapsed, high spend"
+C03582,Illinois,Consumer,3,No purchases
+C03583,Massachusetts,Consumer,1,"Lapsed, high spend"
+C03584,New York,Small Business,1,"Active, low spend"
+C03585,Ontario,Consumer,5,"Lapsed, low spend"
+C03586,Michigan,Consumer,3,No purchases
+C03587,New York,Consumer,1,"Lapsed, low spend"
+C03588,Michigan,Small Business,3,"Lapsed, low spend"
+C03589,Colorado,Consumer,4,"Lapsed, high spend"
+C03590,Michigan,Small Business,3,"Lapsed, low spend"
+C03591,California,Consumer,4,"Lapsed, low spend"
+C03592,Michigan,Consumer,3,"Active, low spend"
+C03593,Illinois,Corporate,3,No purchases
+C03594,Quebec,Consumer,5,"Lapsed, low spend"
+C03595,Massachusetts,Small Business,1,No purchases
+C03596,Massachusetts,Small Business,1,"Active, high spend"
+C03597,Ohio,Consumer,3,"Active, low spend"
+C03598,North Carolina,Consumer,2,No purchases
+C03599,Michigan,Consumer,3,"Lapsed, high spend"
+C03600,Michigan,Corporate,3,No purchases
+C03601,Colorado,Corporate,4,"Lapsed, high spend"
+C03602,California,Consumer,4,"Active, low spend"
+C03603,New York,Consumer,1,"Lapsed, low spend"
+C03604,Michigan,Consumer,3,"Lapsed, low spend"
+C03605,Colorado,Consumer,4,"Lapsed, low spend"
+C03606,North Carolina,Corporate,2,"Lapsed, low spend"
+C03607,British Columbia,Consumer,5,"Lapsed, high spend"
+C03608,Illinois,Consumer,3,"Active, low spend"
+C03609,Illinois,Consumer,3,"Lapsed, high spend"
+C03610,North Carolina,Small Business,2,"Lapsed, high spend"
+C03611,California,Consumer,4,"Lapsed, high spend"
+C03612,Florida,Corporate,2,"Lapsed, low spend"
+C03613,Washington,Consumer,4,No purchases
+C03614,New York,Corporate,1,"Lapsed, high spend"
+C03615,British Columbia,Consumer,5,"Lapsed, high spend"
+C03616,Florida,Consumer,2,"Lapsed, high spend"
+C03617,Colorado,Consumer,4,"Active, low spend"
+C03618,Massachusetts,Small Business,1,"Lapsed, high spend"
+C03619,California,Consumer,4,"Active, low spend"
+C03620,California,Small Business,4,"Lapsed, low spend"
+C03621,Washington,Consumer,4,No purchases
+C03622,Colorado,Consumer,4,"Lapsed, low spend"
+C03623,Pennsylvania,Consumer,1,"Active, low spend"
+C03624,Washington,Consumer,4,No purchases
+C03625,Michigan,Small Business,3,"Lapsed, high spend"
+C03626,Georgia,Small Business,2,No purchases
+C03627,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C03628,Pennsylvania,Consumer,1,"Active, low spend"
+C03629,Illinois,Consumer,3,"Active, high spend"
+C03630,Florida,Consumer,2,No purchases
+C03631,Colorado,Consumer,4,"Lapsed, high spend"
+C03632,British Columbia,Consumer,5,"Lapsed, low spend"
+C03633,California,Consumer,4,"Active, high spend"
+C03634,North Carolina,Small Business,2,"Active, high spend"
+C03635,Ohio,Small Business,3,No purchases
+C03636,British Columbia,Small Business,5,"Active, high spend"
+C03637,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C03638,Pennsylvania,Consumer,1,"Active, low spend"
+C03639,New York,Small Business,1,"Lapsed, high spend"
+C03640,Ontario,Consumer,5,"Active, low spend"
+C03641,Florida,Consumer,2,No purchases
+C03642,Ohio,Corporate,3,No purchases
+C03643,Massachusetts,Consumer,1,"Active, high spend"
+C03644,Washington,Consumer,4,"Active, low spend"
+C03645,Colorado,Corporate,4,No purchases
+C03646,Georgia,Consumer,2,No purchases
+C03647,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C03648,Ontario,Consumer,5,No purchases
+C03649,Washington,Consumer,4,No purchases
+C03650,North Carolina,Small Business,2,"Lapsed, low spend"
+C03651,California,Consumer,4,No purchases
+C03652,Ohio,Consumer,3,No purchases
+C03653,Massachusetts,Consumer,1,"Active, low spend"
+C03654,Massachusetts,Small Business,1,No purchases
+C03655,Colorado,Consumer,4,"Lapsed, low spend"
+C03656,British Columbia,Consumer,5,No purchases
+C03657,Michigan,Corporate,3,No purchases
+C03658,Georgia,Consumer,2,"Lapsed, low spend"
+C03659,Washington,Small Business,4,"Lapsed, low spend"
+C03660,Colorado,Consumer,4,No purchases
+C03661,Michigan,Corporate,3,No purchases
+C03662,Georgia,Consumer,2,"Lapsed, high spend"
+C03663,Florida,Corporate,2,"Active, high spend"
+C03664,Washington,Small Business,4,No purchases
+C03665,Ohio,Corporate,3,"Lapsed, low spend"
+C03666,Ohio,Consumer,3,"Lapsed, high spend"
+C03667,California,Consumer,4,"Lapsed, low spend"
+C03668,Illinois,Small Business,3,No purchases
+C03669,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C03670,Washington,Consumer,4,"Lapsed, low spend"
+C03671,Michigan,Consumer,3,"Active, low spend"
+C03672,Quebec,Consumer,5,"Lapsed, high spend"
+C03673,Ohio,Consumer,3,No purchases
+C03674,New York,Corporate,1,"Lapsed, low spend"
+C03675,Florida,Consumer,2,"Active, high spend"
+C03676,Colorado,Consumer,4,No purchases
+C03677,California,Consumer,4,"Lapsed, high spend"
+C03678,Colorado,Consumer,4,No purchases
+C03679,Florida,Consumer,2,"Lapsed, high spend"
+C03680,British Columbia,Small Business,5,No purchases
+C03681,Georgia,Consumer,2,No purchases
+C03682,New York,Small Business,1,"Active, low spend"
+C03683,California,Consumer,4,"Lapsed, high spend"
+C03684,California,Small Business,4,"Lapsed, high spend"
+C03685,North Carolina,Consumer,2,No purchases
+C03686,North Carolina,Consumer,2,"Active, low spend"
+C03687,Georgia,Consumer,2,"Lapsed, high spend"
+C03688,Massachusetts,Consumer,1,"Lapsed, high spend"
+C03689,Ohio,Consumer,3,"Lapsed, high spend"
+C03690,Pennsylvania,Small Business,1,No purchases
+C03691,North Carolina,Consumer,2,"Active, low spend"
+C03692,Georgia,Consumer,2,"Lapsed, low spend"
+C03693,Ohio,Consumer,3,"Lapsed, high spend"
+C03694,Georgia,Consumer,2,No purchases
+C03695,Washington,Consumer,4,"Lapsed, high spend"
+C03696,Ohio,Consumer,3,No purchases
+C03697,Quebec,Consumer,5,No purchases
+C03698,Washington,Consumer,4,"Active, low spend"
+C03699,Florida,Consumer,2,"Lapsed, low spend"
+C03700,New York,Corporate,1,"Active, high spend"
+C03701,Massachusetts,Corporate,1,"Lapsed, low spend"
+C03702,Michigan,Consumer,3,"Lapsed, low spend"
+C03703,North Carolina,Consumer,2,"Active, high spend"
+C03704,North Carolina,Consumer,2,"Active, high spend"
+C03705,North Carolina,Corporate,2,"Lapsed, low spend"
+C03706,Illinois,Consumer,3,"Active, low spend"
+C03707,Georgia,Consumer,2,"Active, low spend"
+C03708,New York,Small Business,1,"Active, high spend"
+C03709,Massachusetts,Corporate,1,"Lapsed, low spend"
+C03710,British Columbia,Consumer,5,"Lapsed, high spend"
+C03711,Colorado,Corporate,4,"Lapsed, high spend"
+C03712,Georgia,Consumer,2,No purchases
+C03713,Michigan,Consumer,3,"Lapsed, low spend"
+C03714,California,Small Business,4,No purchases
+C03715,Washington,Small Business,4,"Lapsed, low spend"
+C03716,Florida,Small Business,2,No purchases
+C03717,New York,Consumer,1,"Lapsed, low spend"
+C03718,Washington,Consumer,4,"Active, low spend"
+C03719,California,Consumer,4,"Lapsed, low spend"
+C03720,California,Consumer,4,"Active, low spend"
+C03721,Washington,Small Business,4,"Lapsed, high spend"
+C03722,New York,Corporate,1,"Active, high spend"
+C03723,Massachusetts,Consumer,1,No purchases
+C03724,Georgia,Consumer,2,"Lapsed, high spend"
+C03725,Ohio,Corporate,3,"Active, high spend"
+C03726,Colorado,Small Business,4,"Lapsed, low spend"
+C03727,Massachusetts,Consumer,1,"Lapsed, low spend"
+C03728,New York,Small Business,1,"Active, high spend"
+C03729,Pennsylvania,Consumer,1,"Lapsed, low spend"
+C03730,New York,Consumer,1,"Lapsed, low spend"
+C03731,North Carolina,Consumer,2,No purchases
+C03732,Massachusetts,Corporate,1,No purchases
+C03733,California,Consumer,4,No purchases
+C03734,British Columbia,Small Business,5,No purchases
+C03735,Florida,Small Business,2,No purchases
+C03736,New York,Consumer,1,"Active, low spend"
+C03737,Washington,Corporate,4,"Lapsed, high spend"
+C03738,North Carolina,Consumer,2,"Active, low spend"
+C03739,Georgia,Consumer,2,"Active, high spend"
+C03740,California,Corporate,4,No purchases
+C03741,North Carolina,Consumer,2,"Active, low spend"
+C03742,Washington,Consumer,4,"Lapsed, low spend"
+C03743,New York,Consumer,1,"Lapsed, high spend"
+C03744,Washington,Consumer,4,No purchases
+C03745,Michigan,Consumer,3,No purchases
+C03746,Massachusetts,Consumer,1,No purchases
+C03747,Illinois,Small Business,3,"Lapsed, low spend"
+C03748,Quebec,Consumer,5,"Active, high spend"
+C03749,Quebec,Small Business,5,"Lapsed, low spend"
+C03750,Georgia,Small Business,2,"Active, low spend"
+C03751,California,Small Business,4,"Lapsed, high spend"
+C03752,New York,Consumer,1,No purchases
+C03753,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C03754,Ohio,Small Business,3,No purchases
+C03755,Illinois,Consumer,3,"Lapsed, low spend"
+C03756,Colorado,Consumer,4,No purchases
+C03757,Quebec,Small Business,5,No purchases
+C03758,New York,Small Business,1,"Lapsed, low spend"
+C03759,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C03760,Colorado,Consumer,4,"Active, low spend"
+C03761,Massachusetts,Consumer,1,"Lapsed, low spend"
+C03762,Colorado,Small Business,4,"Lapsed, low spend"
+C03763,Massachusetts,Small Business,1,"Active, high spend"
+C03764,California,Consumer,4,No purchases
+C03765,Quebec,Small Business,5,"Active, high spend"
+C03766,Illinois,Consumer,3,"Active, high spend"
+C03767,Georgia,Consumer,2,"Lapsed, low spend"
+C03768,Illinois,Consumer,3,"Active, low spend"
+C03769,New York,Consumer,1,"Active, high spend"
+C03770,Massachusetts,Consumer,1,"Active, high spend"
+C03771,New York,Consumer,1,No purchases
+C03772,Colorado,Consumer,4,No purchases
+C03773,California,Small Business,4,"Lapsed, high spend"
+C03774,Colorado,Consumer,4,"Lapsed, high spend"
+C03775,Ohio,Consumer,3,"Active, low spend"
+C03776,Michigan,Small Business,3,"Lapsed, low spend"
+C03777,Georgia,Consumer,2,No purchases
+C03778,Washington,Consumer,4,"Lapsed, high spend"
+C03779,Florida,Small Business,2,"Lapsed, low spend"
+C03780,Florida,Corporate,2,"Lapsed, high spend"
+C03781,California,Small Business,4,"Lapsed, low spend"
+C03782,Pennsylvania,Consumer,1,No purchases
+C03783,Florida,Consumer,2,No purchases
+C03784,California,Consumer,4,"Active, low spend"
+C03785,Pennsylvania,Corporate,1,No purchases
+C03786,Michigan,Consumer,3,"Lapsed, high spend"
+C03787,California,Small Business,4,"Lapsed, low spend"
+C03788,Ohio,Small Business,3,"Lapsed, high spend"
+C03789,New York,Consumer,1,"Lapsed, low spend"
+C03790,Washington,Consumer,4,"Lapsed, low spend"
+C03791,Illinois,Small Business,3,"Active, low spend"
+C03792,New York,Consumer,1,"Active, low spend"
+C03793,Quebec,Consumer,5,"Lapsed, low spend"
+C03794,North Carolina,Consumer,2,No purchases
+C03795,New York,Corporate,1,No purchases
+C03796,New York,Small Business,1,No purchases
+C03797,California,Consumer,4,"Lapsed, high spend"
+C03798,Pennsylvania,Consumer,1,No purchases
+C03799,Quebec,Consumer,5,"Lapsed, high spend"
+C03800,Ohio,Consumer,3,No purchases
+C03801,Georgia,Consumer,2,"Active, high spend"
+C03802,Michigan,Small Business,3,"Lapsed, high spend"
+C03803,Massachusetts,Corporate,1,"Active, high spend"
+C03804,California,Small Business,4,"Lapsed, low spend"
+C03805,Illinois,Consumer,3,"Active, low spend"
+C03806,Georgia,Consumer,2,No purchases
+C03807,Michigan,Consumer,3,"Lapsed, high spend"
+C03808,Massachusetts,Consumer,1,"Lapsed, high spend"
+C03809,Pennsylvania,Consumer,1,No purchases
+C03810,California,Small Business,4,"Lapsed, high spend"
+C03811,Ohio,Consumer,3,"Lapsed, low spend"
+C03812,New York,Consumer,1,"Lapsed, low spend"
+C03813,Illinois,Consumer,3,"Lapsed, low spend"
+C03814,Illinois,Consumer,3,No purchases
+C03815,New York,Corporate,1,"Lapsed, high spend"
+C03816,Massachusetts,Consumer,1,"Active, low spend"
+C03817,Florida,Corporate,2,No purchases
+C03818,Ohio,Consumer,3,"Lapsed, high spend"
+C03819,Illinois,Small Business,3,"Active, low spend"
+C03820,North Carolina,Consumer,2,No purchases
+C03821,Illinois,Corporate,3,"Lapsed, high spend"
+C03822,New York,Consumer,1,"Lapsed, high spend"
+C03823,Massachusetts,Corporate,1,"Lapsed, low spend"
+C03824,Colorado,Consumer,4,"Active, low spend"
+C03825,Illinois,Small Business,3,"Active, high spend"
+C03826,Ohio,Small Business,3,No purchases
+C03827,Colorado,Small Business,4,"Lapsed, low spend"
+C03828,Colorado,Small Business,4,"Lapsed, low spend"
+C03829,Colorado,Consumer,4,No purchases
+C03830,New York,Small Business,1,No purchases
+C03831,Michigan,Consumer,3,"Lapsed, low spend"
+C03832,California,Corporate,4,No purchases
+C03833,Quebec,Consumer,5,"Lapsed, low spend"
+C03834,Michigan,Small Business,3,"Lapsed, low spend"
+C03835,California,Consumer,4,"Lapsed, high spend"
+C03836,Quebec,Small Business,5,"Lapsed, low spend"
+C03837,California,Consumer,4,"Lapsed, low spend"
+C03838,Washington,Small Business,4,"Lapsed, high spend"
+C03839,Washington,Consumer,4,No purchases
+C03840,California,Small Business,4,"Lapsed, low spend"
+C03841,North Carolina,Consumer,2,"Lapsed, low spend"
+C03842,Michigan,Consumer,3,"Active, low spend"
+C03843,Ohio,Consumer,3,No purchases
+C03844,Illinois,Consumer,3,"Lapsed, low spend"
+C03845,Massachusetts,Consumer,1,No purchases
+C03846,Quebec,Consumer,5,"Lapsed, low spend"
+C03847,Unknown,Consumer,0,"Lapsed, low spend"
+C03848,Illinois,Small Business,3,"Active, high spend"
+C03849,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C03850,Quebec,Small Business,5,"Active, low spend"
+C03851,Illinois,Consumer,3,No purchases
+C03852,California,Consumer,4,"Lapsed, high spend"
+C03853,Ohio,Consumer,3,No purchases
+C03854,Colorado,Consumer,4,No purchases
+C03855,Georgia,Consumer,2,"Lapsed, low spend"
+C03856,British Columbia,Consumer,5,No purchases
+C03857,British Columbia,Small Business,5,"Lapsed, high spend"
+C03858,Illinois,Consumer,3,"Active, low spend"
+C03859,North Carolina,Consumer,2,"Active, high spend"
+C03860,Ohio,Consumer,3,"Lapsed, high spend"
+C03861,Ontario,Small Business,5,No purchases
+C03862,Quebec,Corporate,5,"Active, low spend"
+C03863,Massachusetts,Consumer,1,No purchases
+C03864,Colorado,Consumer,4,No purchases
+C03865,Pennsylvania,Corporate,1,"Lapsed, low spend"
+C03866,Georgia,Corporate,2,No purchases
+C03867,Washington,Corporate,4,"Active, low spend"
+C03868,New York,Consumer,1,"Lapsed, low spend"
+C03869,Ohio,Consumer,3,"Active, high spend"
+C03870,North Carolina,Consumer,2,"Lapsed, high spend"
+C03871,New York,Consumer,1,"Lapsed, high spend"
+C03872,Ohio,Consumer,3,"Lapsed, high spend"
+C03873,Florida,Corporate,2,"Lapsed, high spend"
+C03874,Georgia,Small Business,2,"Lapsed, low spend"
+C03875,Ohio,Consumer,3,"Lapsed, low spend"
+C03876,British Columbia,Small Business,5,No purchases
+C03877,Georgia,Small Business,2,"Active, low spend"
+C03878,Georgia,Corporate,2,"Lapsed, low spend"
+C03879,Illinois,Consumer,3,"Active, low spend"
+C03880,Colorado,Consumer,4,No purchases
+C03881,Massachusetts,Consumer,1,"Lapsed, low spend"
+C03882,Massachusetts,Small Business,1,"Lapsed, low spend"
+C03883,Michigan,Consumer,3,"Active, low spend"
+C03884,Massachusetts,Consumer,1,No purchases
+C03885,Illinois,Consumer,3,"Active, high spend"
+C03886,Florida,Small Business,2,No purchases
+C03887,California,Consumer,4,No purchases
+C03888,Pennsylvania,Small Business,1,"Lapsed, low spend"
+C03889,Colorado,Consumer,4,"Lapsed, low spend"
+C03890,Ontario,Small Business,5,"Active, low spend"
+C03891,British Columbia,Consumer,5,"Lapsed, low spend"
+C03892,Ohio,Consumer,3,"Active, low spend"
+C03893,New York,Consumer,1,"Lapsed, low spend"
+C03894,New York,Consumer,1,No purchases
+C03895,Washington,Consumer,4,"Lapsed, high spend"
+C03896,Colorado,Small Business,4,"Lapsed, low spend"
+C03897,British Columbia,Small Business,5,"Lapsed, low spend"
+C03898,Illinois,Small Business,3,"Active, high spend"
+C03899,Ontario,Small Business,5,"Lapsed, high spend"
+C03900,California,Small Business,4,No purchases
+C03901,Georgia,Consumer,2,"Lapsed, low spend"
+C03902,Washington,Consumer,4,"Lapsed, low spend"
+C03903,Illinois,Consumer,3,No purchases
+C03904,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C03905,Massachusetts,Consumer,1,"Lapsed, low spend"
+C03906,North Carolina,Small Business,2,"Lapsed, low spend"
+C03907,Florida,Corporate,2,"Active, high spend"
+C03908,North Carolina,Consumer,2,No purchases
+C03909,Colorado,Small Business,4,No purchases
+C03910,Michigan,Consumer,3,"Lapsed, high spend"
+C03911,California,Small Business,4,"Lapsed, low spend"
+C03912,Georgia,Small Business,2,"Active, low spend"
+C03913,Michigan,Consumer,3,No purchases
+C03914,Massachusetts,Small Business,1,"Lapsed, low spend"
+C03915,Georgia,Consumer,2,No purchases
+C03916,North Carolina,Small Business,2,No purchases
+C03917,North Carolina,Consumer,2,"Lapsed, low spend"
+C03918,British Columbia,Consumer,5,No purchases
+C03919,Pennsylvania,Small Business,1,"Lapsed, high spend"
+C03920,Illinois,Small Business,3,"Lapsed, high spend"
+C03921,Michigan,Small Business,3,No purchases
+C03922,Michigan,Consumer,3,"Active, low spend"
+C03923,Florida,Consumer,2,"Lapsed, high spend"
+C03924,Washington,Small Business,4,No purchases
+C03925,Washington,Consumer,4,No purchases
+C03926,California,Small Business,4,No purchases
+C03927,Washington,Consumer,4,No purchases
+C03928,Pennsylvania,Consumer,1,"Lapsed, high spend"
+C03929,North Carolina,Small Business,2,No purchases
+C03930,Illinois,Small Business,3,No purchases
+C03931,Washington,Small Business,4,"Lapsed, low spend"
+C03932,Washington,Consumer,4,"Active, high spend"
+C03933,Illinois,Consumer,3,No purchases
+C03934,Washington,Consumer,4,"Lapsed, low spend"
+C03935,North Carolina,Consumer,2,"Lapsed, low spend"
+C03936,Massachusetts,Small Business,1,"Active, high spend"
+C03937,Michigan,Corporate,3,"Active, low spend"
+C03938,Pennsylvania,Consumer,1,"Active, high spend"
+C03939,California,Small Business,4,"Lapsed, low spend"
+C03940,California,Corporate,4,No purchases
+C03941,North Carolina,Consumer,2,"Lapsed, low spend"
+C03942,Colorado,Corporate,4,"Lapsed, low spend"
+C03943,Florida,Small Business,2,No purchases
+C03944,New York,Consumer,1,"Active, high spend"
+C03945,Quebec,Small Business,5,"Lapsed, high spend"
+C03946,Pennsylvania,Corporate,1,No purchases
+C03947,Michigan,Consumer,3,No purchases
+C03948,New York,Consumer,1,"Lapsed, low spend"
+C03949,Ohio,Consumer,3,"Lapsed, low spend"
+C03950,Washington,Consumer,4,"Lapsed, low spend"
+C03951,Georgia,Small Business,2,No purchases
+C03952,Unknown,Consumer,0,No purchases
+C03953,New York,Small Business,1,"Lapsed, low spend"
+C03954,Washington,Consumer,4,"Lapsed, low spend"
+C03955,Ontario,Small Business,5,No purchases
+C03956,Quebec,Consumer,5,No purchases
+C03957,New York,Consumer,1,"Active, low spend"
+C03958,Michigan,Consumer,3,"Active, high spend"
+C03959,Colorado,Consumer,4,No purchases
+C03960,Illinois,Consumer,3,"Active, low spend"
+C03961,Illinois,Consumer,3,"Active, low spend"
+C03962,North Carolina,Consumer,2,"Lapsed, high spend"
+C03963,Ohio,Consumer,3,No purchases
+C03964,Pennsylvania,Consumer,1,No purchases
+C03965,California,Consumer,4,No purchases
+C03966,Washington,Consumer,4,"Lapsed, high spend"
+C03967,New York,Corporate,1,No purchases
+C03968,Massachusetts,Small Business,1,"Active, high spend"
+C03969,North Carolina,Consumer,2,"Lapsed, low spend"
+C03970,Colorado,Small Business,4,No purchases
+C03971,Massachusetts,Consumer,1,No purchases
+C03972,Pennsylvania,Small Business,1,"Lapsed, low spend"
+C03973,Ohio,Small Business,3,"Lapsed, high spend"
+C03974,Illinois,Corporate,3,"Active, low spend"
+C03975,British Columbia,Consumer,5,"Active, high spend"
+C03976,Colorado,Small Business,4,"Lapsed, low spend"
+C03977,North Carolina,Consumer,2,No purchases
+C03978,North Carolina,Consumer,2,"Lapsed, high spend"
+C03979,Pennsylvania,Small Business,1,"Active, low spend"
+C03980,Washington,Consumer,4,"Lapsed, low spend"
+C03981,Ohio,Consumer,3,"Lapsed, high spend"
+C03982,Florida,Small Business,2,"Active, low spend"
+C03983,Ontario,Consumer,5,"Lapsed, high spend"
+C03984,California,Consumer,4,"Lapsed, high spend"
+C03985,Georgia,Consumer,2,No purchases
+C03986,British Columbia,Consumer,5,"Active, low spend"
+C03987,Colorado,Small Business,4,"Lapsed, low spend"
+C03988,Michigan,Small Business,3,No purchases
+C03989,New York,Small Business,1,"Lapsed, low spend"
+C03990,Georgia,Small Business,2,"Lapsed, low spend"
+C03991,Ohio,Small Business,3,"Active, high spend"
+C03992,North Carolina,Small Business,2,"Active, low spend"
+C03993,New York,Small Business,1,"Lapsed, high spend"
+C03994,Colorado,Small Business,4,"Lapsed, high spend"
+C03995,Michigan,Small Business,3,"Lapsed, low spend"
+C03996,New York,Consumer,1,"Active, high spend"
+C03997,New York,Consumer,1,"Active, low spend"
+C03998,Colorado,Consumer,4,"Lapsed, low spend"
+C03999,Florida,Consumer,2,"Active, high spend"
+C04000,Washington,Consumer,4,No purchases

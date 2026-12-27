@@ -1,0 +1,41 @@
+/// SYNTHETIC. Marked date table, extended to cover the forecast.
+table Dim_Date
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: Date
+
+	column Year
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Year
+
+	column MonthNo
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: MonthNo
+
+	column Month
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Month
+		sortByColumn: MonthNo
+
+	column YearMonth
+		dataType: string
+		summarizeBy: none
+		sourceColumn: YearMonth
+
+	partition Dim_Date = m
+		mode: import
+		source =
+				let
+				    Source = fnCalendar(#date(FirstYear, 1, 1), #date(LastYear + 1, 2, 28)),
+				    Selected = Table.SelectColumns(Source, {"Date", "Year", "MonthNo", "Month", "YearMonth"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"Date", type date}, {"Year", Int64.Type}, {"MonthNo", Int64.Type}, {"Month", type text}, {"YearMonth", type text}}, "en-US")
+				in
+				    Typed

@@ -1,0 +1,39 @@
+relationship Fact_Sales_order_date_Dim_Date
+	fromColumn: Fact_Sales.order_date
+	toColumn: Dim_Date.Date
+
+relationship Fact_Sales_product_id_Dim_Product
+	fromColumn: Fact_Sales.product_id
+	toColumn: Dim_Product.product_id
+
+relationship Fact_Sales_customer_id_Dim_Customer
+	fromColumn: Fact_Sales.customer_id
+	toColumn: Dim_Customer.customer_id
+
+relationship Fact_Sales_region_id_Dim_Region
+	fromColumn: Fact_Sales.region_id
+	toColumn: Dim_Region.region_id
+
+relationship Fact_Marketing_month_Dim_Date
+	fromColumn: Fact_Marketing.month
+	toColumn: Dim_Date.Date
+
+relationship Fact_Marketing_region_id_Dim_Region
+	fromColumn: Fact_Marketing.region_id
+	toColumn: Dim_Region.region_id
+
+relationship Fact_Target_month_Dim_Date
+	fromColumn: Fact_Target.month
+	toColumn: Dim_Date.Date
+
+relationship Fact_Target_region_id_Dim_Region
+	fromColumn: Fact_Target.region_id
+	toColumn: Dim_Region.region_id
+
+relationship Fact_Forecast_month_Dim_Date
+	fromColumn: Fact_Forecast.month
+	toColumn: Dim_Date.Date
+
+relationship Real_Invoice_invoice_date_Real_Date
+	fromColumn: Real_Invoice.invoice_date
+	toColumn: Real_Date.Date

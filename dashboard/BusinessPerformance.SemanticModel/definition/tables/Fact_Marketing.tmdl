@@ -1,0 +1,39 @@
+/// SYNTHETIC. Campaign spend and conversions.
+table Fact_Marketing
+
+	column month
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: month
+
+	column region_id
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: region_id
+
+	column channel
+		dataType: string
+		summarizeBy: none
+		sourceColumn: channel
+
+	column spend
+		dataType: double
+		summarizeBy: none
+		sourceColumn: spend
+
+	column conversions
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: conversions
+
+	partition Fact_Marketing = m
+		mode: import
+		source =
+				let
+				    Source = fnLoadCsv("synthetic\marketing.csv"),
+				    Selected = Table.SelectColumns(Source, {"month", "region_id", "channel", "spend", "conversions"}),
+				    Typed = Table.TransformColumnTypes(Selected, {{"month", type date}, {"region_id", Int64.Type}, {"channel", type text}, {"spend", type number}, {"conversions", Int64.Type}}, "en-US")
+				in
+				    Typed
