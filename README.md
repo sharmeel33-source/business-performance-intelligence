@@ -129,7 +129,7 @@ The patterns were built into the simulation; they show what the system can revea
 - Net profit covers product cost and marketing only, and is blank when filtered by product or customer.
 - Lifetime value is historical profit, not a prediction.
 - In the REAL data, the first cohort (December 2009) includes customers who already bought before the data starts, and lines without a customer ID cannot be used for customer analysis.
-- The slicers and the KPI switch were exercised in Power BI Desktop 2.161 by an automated script. The `.pbix` file has not been saved, and the report has not been published to the Power BI service. This project has no drill-through.
+- The slicers and the KPI switch were exercised in Power BI Desktop 2.161 by an automated script. The owner has also checked the loaded report by hand. A `.pbix` file is not included, and the report has not been published to the Power BI service. This project has no drill-through.
 
 ## Project ownership
 Owner and maintainer: Mohammed Sharmeel
