@@ -29,6 +29,7 @@
               },
               "queryRef": "Real_Cohort.cohort_month",
               "nativeQueryRef": "cohort_month",
+              "displayName": "Cohort month",
               "active": true
             }
           ]
@@ -48,6 +49,7 @@
               },
               "queryRef": "Real_Cohort.months_since",
               "nativeQueryRef": "months_since",
+              "displayName": "Months since",
               "active": true
             }
           ]

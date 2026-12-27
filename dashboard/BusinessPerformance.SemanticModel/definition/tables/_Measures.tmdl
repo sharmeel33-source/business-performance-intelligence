@@ -63,8 +63,9 @@ table _Measures
 			    "Gross Profit", [Gross Profit],
 			    "Orders", [Orders],
 			    "Average Order Value", [Average Order Value])
-		formatString: #,0.0
 		displayFolder: Sales
+
+		formatStringDefinition = IF(SELECTEDVALUE(KPI_Selector[KPI]) = "Average Order Value", "#,0.00", "#,0")
 
 	/// Previous month.
 	measure 'Revenue PM' = IF(HASONEVALUE(Dim_Date[YearMonth]), CALCULATE([Revenue], DATEADD(Dim_Date[Date], -1, MONTH)))
@@ -104,7 +105,7 @@ table _Measures
 		displayFolder: Time comparison
 
 	/// 1 = most profitable product.
-	measure 'Product Profit Rank' = IF(HASONEVALUE(Dim_Product[product_name]), RANKX(ALL(Dim_Product[product_name]), [Gross Profit], , DESC))
+	measure 'Product Profit Rank' = IF(HASONEVALUE(Dim_Product[product_name]), RANKX(ALLSELECTED(Dim_Product[product_name], Dim_Product[category]), [Gross Profit], , DESC))
 		formatString: #,0
 		displayFolder: Products
 
@@ -116,7 +117,7 @@ table _Measures
 	/// Gross profit, only for the ten weakest products.
 	measure 'Bottom 10 Product Profit' =
 			IF(HASONEVALUE(Dim_Product[product_name])
-			    && RANKX(ALL(Dim_Product[product_name]), [Gross Profit], , ASC) <= 10, [Gross Profit])
+			    && RANKX(ALLSELECTED(Dim_Product[product_name], Dim_Product[category]), [Gross Profit], , ASC) <= 10, [Gross Profit])
 		formatString: #,0
 		displayFolder: Products
 

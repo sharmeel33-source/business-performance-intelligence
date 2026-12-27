@@ -43,11 +43,11 @@ def recommendations(results: dict) -> list[dict]:
          "query": "category_comparison"},
         {"action": "Keep the active, high-spending customers with a loyalty offer.",
          "evidence": f"{len(active):,} customers ({len(active) / len(segments):.1%}) bring "
-                     f"{active.monetary.sum() / segments.monetary.sum():.1%} of revenue.",
+                     f"{active.monetary.sum() / segments.monetary.sum():.1%} of revenue (all years, 2023-2026).",
          "query": "K-means segments"},
         {"action": "Run a win-back campaign for high spenders who stopped buying.",
          "evidence": f"{len(lapsed):,} lapsed high-spend customers were worth "
-                     f"{lapsed.monetary.sum():,.0f} USD of past revenue.",
+                     f"{lapsed.monetary.sum():,.0f} USD of revenue over 2023-2026.",
          "query": "K-means segments"},
         {"action": "Review whether the weakest products should stay in the range.",
          "evidence": f"The bottom 10 products earned {bottom.gross_profit.sum():,.0f} USD gross profit in 12 months.",

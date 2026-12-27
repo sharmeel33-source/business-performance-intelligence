@@ -11,12 +11,12 @@
  },
  {
   "action": "Keep the active, high-spending customers with a loyalty offer.",
-  "evidence": "434 customers (14.9%) bring 44.5% of revenue.",
+  "evidence": "434 customers (14.9%) bring 44.5% of revenue (all years, 2023-2026).",
   "query": "K-means segments"
  },
  {
   "action": "Run a win-back campaign for high spenders who stopped buying.",
-  "evidence": "923 lapsed high-spend customers were worth 6,086,177 USD of past revenue.",
+  "evidence": "923 lapsed high-spend customers were worth 6,086,177 USD of revenue over 2023-2026.",
   "query": "K-means segments"
  },
  {

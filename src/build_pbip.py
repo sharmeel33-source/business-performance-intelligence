@@ -56,7 +56,7 @@ def tables() -> list[Table]:
     out: list[Table] = []
 
     def add(name, columns, steps, final, description, **kwargs):
-        """Record one rule and how many rows it touched."""
+        """Wrap the steps in let/in, then select and type the model columns."""
         names = ", ".join(f'"{c[0]}"' for c in columns)
         m = (f"let\n{steps},\n    Selected = Table.SelectColumns({final}, {{{names}}}),\n"
              f"    Typed = {typed('Selected', columns)}\nin\n    Typed")
@@ -149,7 +149,8 @@ VAR Days = FILTER(VALUES(Dim_Date[Date]), Dim_Date[Date] <= LastSale)'''
                 "Revenue", [Revenue],
                 "Gross Profit", [Gross Profit],
                 "Orders", [Orders],
-                "Average Order Value", [Average Order Value])''', "dec", s, "KPI chosen in the slicer."),
+                "Average Order Value", [Average Order Value])''',
+         '=IF(SELECTEDVALUE(KPI_Selector[KPI]) = "Average Order Value", "#,0.00", "#,0")', s, "KPI chosen in the slicer."),
         ("Revenue PM", "IF(HASONEVALUE(Dim_Date[YearMonth]), CALCULATE([Revenue], DATEADD(Dim_Date[Date], -1, MONTH)))", "money", k, "Previous month."),
         ("Revenue MoM %", "IF(NOT ISBLANK([Revenue]) && NOT ISBLANK([Revenue PM]), DIVIDE([Revenue] - [Revenue PM], [Revenue PM]))", "pct", k, "Month-over-month growth."),
         ("Revenue PY", f"{past_days}\nRETURN\n    CALCULATE([Revenue], SAMEPERIODLASTYEAR(Days))", "money", k,
@@ -160,11 +161,11 @@ VAR Days = FILTER(VALUES(Dim_Date[Date]), Dim_Date[Date] <= LastSale)'''
             VAR PeriodEnd = MAX(Dim_Date[Date])
             RETURN
                 CALCULATE([Revenue], FILTER(ALL(Dim_Date), Dim_Date[Date] <= PeriodEnd))''', "money", k, "Running total since the start."),
-        ("Product Profit Rank", "IF(HASONEVALUE(Dim_Product[product_name]), RANKX(ALL(Dim_Product[product_name]), [Gross Profit], , DESC))", "int", p, "1 = most profitable product."),
+        ("Product Profit Rank", "IF(HASONEVALUE(Dim_Product[product_name]), RANKX(ALLSELECTED(Dim_Product[product_name], Dim_Product[category]), [Gross Profit], , DESC))", "int", p, "1 = most profitable product."),
         ("Top 10 Product Profit", "IF([Product Profit Rank] <= 10, [Gross Profit])", "money", p, "Gross profit, only for the ten best products."),
         ("Bottom 10 Product Profit", '''
             IF(HASONEVALUE(Dim_Product[product_name])
-                && RANKX(ALL(Dim_Product[product_name]), [Gross Profit], , ASC) <= 10, [Gross Profit])''', "money", p, "Gross profit, only for the ten weakest products."),
+                && RANKX(ALLSELECTED(Dim_Product[product_name], Dim_Product[category]), [Gross Profit], , ASC) <= 10, [Gross Profit])''', "money", p, "Gross profit, only for the ten weakest products."),
         ("Share of Gross Profit", "DIVIDE([Gross Profit], CALCULATE([Gross Profit], ALL(Dim_Product)))", "pct", p, "Share of all products."),
         ("Customers", "CALCULATE(DISTINCTCOUNT(Fact_Sales[customer_id]), Fact_Sales[is_sale] = TRUE())", "int", c, "Customers who bought."),
         ("Revenue per Customer", "DIVIDE([Revenue], [Customers])", "dec", c, "Average revenue per buying customer."),
@@ -235,7 +236,8 @@ def cards(items: list[tuple[str, str]], y: int = 76) -> list:
     """A row of KPI cards."""
     width = (1248 - 12 * (len(items) - 1)) // len(items)
     large = {"Revenue", "Revenue YTD", "Gross Profit", "Actual to Date Target", "Next Quarter Forecast", "Real Revenue"}
-    return [card((16 + i * (width + 12), y, width, 96), m, title, millions=m in large)
+    exact = {"Real Invoices"}
+    return [card((16 + i * (width + 12), y, width, 96), m, title, millions=m in large, exact=m in exact)
             for i, (m, title) in enumerate(items)]
 
 
@@ -245,14 +247,14 @@ def pages() -> list[Page]:
     known = ("Dim_Region.sales_region", "'Unknown'")
     ym = ("Dim_Date.YearMonth", "Ascending")
     executive = Page("executive", "1 Executive Summary", header("Executive Summary") + cards([
-        ("Revenue", "Revenue (USD)"), ("Net Profit", "Net profit (after marketing)"), ("Net Margin %", "Net margin"),
+        ("Revenue", "Revenue (USD)"), ("Net Profit", "Net profit (no category split)"), ("Net Margin %", "Net margin"),
         ("Orders", "Orders"), ("Average Order Value", "Average order value"), ("Revenue YoY %", "Revenue vs last year")]) + [
         visual("lineChart", (L, 184, 827, 260), {"Category": ["Dim_Date.YearMonth"], "Y": ["[Revenue]", "[Revenue PY]"]},
                "Revenue against the same month last year", sort=ym),
         visual("clusteredBarChart", (Rx, 184, W, 260), {"Category": ["Dim_Region.sales_region"],
                "Y": ["[Target Attainment %]"]}, "Target attainment by region", sort=("[Target Attainment %]", "Descending"),
                exclude=known),
-        slicer((L, 456, 200, 72), "KPI_Selector.KPI", "Choose a KPI"),
+        slicer((L, 456, 220, 72), "KPI_Selector.KPI", "Choose a KPI", selected="'Revenue'", single=True),
         visual("clusteredColumnChart", (L, 536, 617, 172), {"Category": ["Dim_Product.category"], "Y": ["[Selected KPI]"]},
                "Selected KPI by category", sort=("[Selected KPI]", "Descending")),
         visual("tableEx", (647, 456, 617, 252), {"Values": ["Dim_Region.sales_region", "[Revenue]", "[Gross Profit]",
@@ -284,8 +286,8 @@ def pages() -> list[Page]:
                "[Gross Profit]", "[Product Profit Rank]"]}, "All products ranked", sort=("[Gross Profit]", "Descending"))])
 
     customers = Page("customers", "4 Customer Analytics", header("Customer Analytics") + cards([
-        ("Customers", "Customers"), ("Repeat Rate %", "Repeat customers"), ("Revenue per Customer", "Revenue per customer"),
-        ("Avg Lifetime Value", "Lifetime gross profit"), ("Retention %", "Retention vs last year")]) + [
+        ("Customers", "Customers"), ("Repeat Rate %", "Repeat customer rate"), ("Revenue per Customer", "Revenue per customer"),
+        ("Avg Lifetime Value", "Avg lifetime gross profit"), ("Retention %", "Retention vs last year")]) + [
         visual("clusteredBarChart", (L, 184, W, 256), {"Category": ["Dim_Customer.cluster_name"],
                "Y": ["[Revenue]"]}, "Revenue by K-means segment", sort=("[Revenue]", "Descending")),
         visual("donutChart", (M, 184, W, 256), {"Category": ["Dim_Customer.segment"], "Y": ["[Revenue]"]},

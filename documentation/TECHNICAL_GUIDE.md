@@ -416,7 +416,7 @@ measure 'Retention %' =
 `dashboard/BusinessPerformance.SemanticModel/definition/tables/_Measures.tmdl`
 
 ```dax
-measure 'Product Profit Rank' = IF(HASONEVALUE(Dim_Product[product_name]), RANKX(ALL(Dim_Product[product_name]), [Gross Profit], , DESC))
+measure 'Product Profit Rank' = IF(HASONEVALUE(Dim_Product[product_name]), RANKX(ALLSELECTED(Dim_Product[product_name], Dim_Product[category]), [Gross Profit], , DESC))
 ```
 
 **What it does:** Ranks products by gross profit.

@@ -29,6 +29,7 @@
               },
               "queryRef": "Dim_Product.product_name",
               "nativeQueryRef": "product_name",
+              "displayName": "Product name",
               "active": true
             }
           ]

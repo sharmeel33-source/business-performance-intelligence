@@ -29,6 +29,7 @@
               },
               "queryRef": "Dim_Customer.segment",
               "nativeQueryRef": "segment",
+              "displayName": "Segment",
               "active": true
             }
           ]

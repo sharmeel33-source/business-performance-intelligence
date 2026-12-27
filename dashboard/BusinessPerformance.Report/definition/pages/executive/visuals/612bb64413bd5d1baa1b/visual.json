@@ -63,7 +63,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Net profit (after marketing)'"
+                  "Value": "'Net profit (no category split)'"
                 }
               }
             }

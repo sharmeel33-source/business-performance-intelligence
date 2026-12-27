@@ -92,8 +92,11 @@ Dashboard:
 
 ## Limitations
 - Synthetic findings are not evidence about any real business.
-- The forecast was tested on one 6-month window that does not include December, the peak month. Its range is approximate.
+- The forecast was tested on one 6-month window that does not include December, the peak month. The same window was used to choose between Holt-Winters and the baseline, so 4.9% is likely a little optimistic. The range is 1.96 times the typical fitting error, not a statistical prediction interval.
+- The customer clusters overlap: the silhouette score is 0.38 with four clusters. Treat them as a useful grouping, not as natural classes.
+- REAL revenue is gross: cancelled lines and returns are removed, not netted against the original sale. Exact duplicate rows are treated as errors, although some may be real repeat scans.
+- The recommendation text on page 6 is fixed when the report is generated and does not react to filters.
 - Net profit covers product cost and marketing only, and is blank when filtered by product or customer.
 - Lifetime value is historical profit, not a prediction.
 - In the REAL data, the first cohort (December 2009) includes customers who already bought before the data starts, and lines without a customer ID cannot be used for customer analysis.
-- Slicer interaction on the dashboard has not been tested by hand.
+- The slicers and the KPI switch were exercised in Power BI Desktop 2.161 by an automated script. The `.pbix` file has not been saved, and the report has not been published to the Power BI service. This project has no drill-through.

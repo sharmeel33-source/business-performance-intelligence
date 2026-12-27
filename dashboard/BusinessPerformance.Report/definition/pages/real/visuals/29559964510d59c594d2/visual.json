@@ -29,6 +29,7 @@
               },
               "queryRef": "Real_RFM.segment",
               "nativeQueryRef": "segment",
+              "displayName": "Segment",
               "active": true
             }
           ]

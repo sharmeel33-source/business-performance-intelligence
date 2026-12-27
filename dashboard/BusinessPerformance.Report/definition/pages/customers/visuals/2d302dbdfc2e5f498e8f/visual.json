@@ -28,7 +28,8 @@
                 }
               },
               "queryRef": "Dim_Customer.customer_id",
-              "nativeQueryRef": "customer_id"
+              "nativeQueryRef": "customer_id",
+              "displayName": "Customer ID"
             },
             {
               "field": {
@@ -42,7 +43,8 @@
                 }
               },
               "queryRef": "Dim_Customer.segment",
-              "nativeQueryRef": "segment"
+              "nativeQueryRef": "segment",
+              "displayName": "Segment"
             },
             {
               "field": {

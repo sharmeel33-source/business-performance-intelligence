@@ -29,6 +29,7 @@
               },
               "queryRef": "Dim_Product.category",
               "nativeQueryRef": "category",
+              "displayName": "Category",
               "active": true
             }
           ]

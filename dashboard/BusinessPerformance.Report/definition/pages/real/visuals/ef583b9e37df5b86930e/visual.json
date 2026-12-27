@@ -28,7 +28,8 @@
                 }
               },
               "queryRef": "Real_Quality.rule",
-              "nativeQueryRef": "rule"
+              "nativeQueryRef": "rule",
+              "displayName": "Rule"
             },
             {
               "field": {
@@ -42,7 +43,8 @@
                 }
               },
               "queryRef": "Real_Quality.rows",
-              "nativeQueryRef": "rows"
+              "nativeQueryRef": "rows",
+              "displayName": "Rows"
             },
             {
               "field": {
@@ -56,7 +58,8 @@
                 }
               },
               "queryRef": "Real_Quality.action",
-              "nativeQueryRef": "action"
+              "nativeQueryRef": "action",
+              "displayName": "Action"
             }
           ]
         }

@@ -28,7 +28,8 @@
                 }
               },
               "queryRef": "Dim_Region.sales_region",
-              "nativeQueryRef": "sales_region"
+              "nativeQueryRef": "sales_region",
+              "displayName": "Sales region"
             },
             {
               "field": {

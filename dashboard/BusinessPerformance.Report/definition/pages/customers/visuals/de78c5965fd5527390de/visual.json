@@ -63,7 +63,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Lifetime gross profit'"
+                  "Value": "'Avg lifetime gross profit'"
                 }
               }
             }

@@ -63,7 +63,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Repeat customers'"
+                  "Value": "'Repeat customer rate'"
                 }
               }
             }

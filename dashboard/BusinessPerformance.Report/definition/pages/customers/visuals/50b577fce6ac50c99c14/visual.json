@@ -29,6 +29,7 @@
               },
               "queryRef": "Dim_Customer.cluster_name",
               "nativeQueryRef": "cluster_name",
+              "displayName": "K-means segment",
               "active": true
             }
           ]

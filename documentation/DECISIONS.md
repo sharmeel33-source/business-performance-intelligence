@@ -16,6 +16,8 @@
 | Cluster names come from each cluster's own median spend and recency | So the names stay true if the data changes |
 | REAL data has its own tables, date table and page | Real and synthetic figures are never combined |
 | No profit on the REAL page | UCI has no costs |
+| REAL revenue is gross sales | Cancellations cannot always be matched to the sale they reverse |
+| Product rank covers every product shown | It follows the slicers, and does not restart inside a category column |
 | Cohort months with no returning customers are stored as zero | Leaving them out would raise the average retention |
 | Synthetic targets use a different ambition factor per region | So the report has regions above and below target to analyse |
 | No machine learning beyond segmentation and forecasting | Nothing else in the business questions needs it |

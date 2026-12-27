@@ -8,6 +8,7 @@ table Real_Quality
 
 	column rows
 		dataType: int64
+		formatString: #,0
 		summarizeBy: none
 		sourceColumn: rows
 

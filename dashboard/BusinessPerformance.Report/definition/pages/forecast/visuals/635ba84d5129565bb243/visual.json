@@ -29,6 +29,7 @@
               },
               "queryRef": "Fact_Forecast.month",
               "nativeQueryRef": "month",
+              "displayName": "Month",
               "active": true
             }
           ]
