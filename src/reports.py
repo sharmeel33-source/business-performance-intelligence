@@ -198,15 +198,15 @@ def write_all(results: dict, folder: Path) -> None:
     (folder / "query_results").mkdir(parents=True, exist_ok=True)
     for name, frame in results["queries"].items():
         frame.to_csv(folder / "query_results" / f"{name}.csv", index=False, lineterminator="\n")
-    results["k_scores"].to_csv(folder / "cluster_scores.csv", index=False, lineterminator="\n")
+    results["k_scores"].round(6).to_csv(folder / "cluster_scores.csv", index=False, lineterminator="\n")
     results["segments"].groupby("cluster_name").agg(
         customers=("customer_id", "count"), median_recency_days=("recency_days", "median"),
         median_orders=("frequency", "median"), median_revenue=("monetary", "median"),
         total_revenue=("monetary", "sum")).round(2).sort_values("median_revenue", ascending=False).to_csv(
         folder / "cluster_profile.csv", lineterminator="\n")
-    (folder / "forecast_scores.json").write_text(json.dumps(results["forecast_scores"], indent=1), encoding="utf-8")
+    (folder / "forecast_scores.json").write_text(json.dumps(results["forecast_scores"], indent=1), encoding="utf-8", newline="\n")
     advice = recommendations(results)
-    (folder / "recommendations.json").write_text(json.dumps(advice, indent=1), encoding="utf-8")
+    (folder / "recommendations.json").write_text(json.dumps(advice, indent=1), encoding="utf-8", newline="\n")
     quality_report(results["quality"], folder)
     excel_summary(results, folder / "business_summary.xlsx")
     pdf_report(results, advice, folder / "business_insights_report.pdf")
