@@ -247,7 +247,7 @@ def pages() -> list[Page]:
     known = ("Dim_Region.sales_region", "'Unknown'")
     ym = ("Dim_Date.YearMonth", "Ascending")
     executive = Page("executive", "1 Executive Summary", header("Executive Summary") + cards([
-        ("Revenue", "Revenue (USD)"), ("Net Profit", "Net profit (no category split)"), ("Net Margin %", "Net margin"),
+        ("Revenue", "Revenue (USD)"), ("Net Profit", "Net profit"), ("Net Margin %", "Net margin"),
         ("Orders", "Orders"), ("Average Order Value", "Average order value"), ("Revenue YoY %", "Revenue vs last year")]) + [
         visual("lineChart", (L, 184, 827, 260), {"Category": ["Dim_Date.YearMonth"], "Y": ["[Revenue]", "[Revenue PY]"]},
                "Revenue against the same month last year", sort=ym),
